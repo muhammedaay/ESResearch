@@ -1,0 +1,138 @@
+{
+  "schema_version": "1.0.0",
+  "id": "SYN-mat",
+  "mode": "teaching",
+  "synthetic": true,
+  "requests": [
+    "M07.predicted_mass",
+    "M07.predicted_basis",
+    "M07.weighed_mass",
+    "M07.basis",
+    "M07.thickness",
+    "M08.void"
+  ],
+  "inputs": {
+    "feed_flow": {
+      "origin": "assumed",
+      "verification": "verified",
+      "source": "SYN-mat-feed_flow",
+      "value": 1,
+      "kind": "feed_flow",
+      "unit": "mL/h",
+      "original": "1 mL/h",
+      "basis": "actual_feed_rate"
+    },
+    "feed_concentration": {
+      "origin": "assumed",
+      "verification": "verified",
+      "source": "SYN-mat-feed_concentration",
+      "value": 100,
+      "kind": "feed_concentration",
+      "unit": "kg/m³",
+      "original": "100 kg/m³",
+      "basis": "dry_mass_per_final_feed"
+    },
+    "feed_time": {
+      "origin": "assumed",
+      "verification": "verified",
+      "source": "SYN-mat-feed_time",
+      "value": 1,
+      "kind": "feed_time",
+      "unit": "h",
+      "original": "1 h",
+      "basis": "active_feed"
+    },
+    "capture": {
+      "origin": "assumed",
+      "verification": "verified",
+      "source": "SYN-mat-capture",
+      "value": 50,
+      "kind": "capture",
+      "unit": "%",
+      "original": "50 %",
+      "basis": "footprint_capture"
+    },
+    "dry_gross": {
+      "origin": "assumed",
+      "verification": "verified",
+      "source": "SYN-mat-dry_gross",
+      "value": 250,
+      "kind": "dry_gross",
+      "unit": "mg",
+      "original": "250 mg",
+      "basis": "dry_supported_mass"
+    },
+    "tare": {
+      "origin": "assumed",
+      "verification": "verified",
+      "source": "SYN-mat-tare",
+      "value": 200,
+      "kind": "tare",
+      "unit": "mg",
+      "original": "200 mg",
+      "basis": "support_mass"
+    },
+    "dry_mass": {
+      "origin": "assumed",
+      "verification": "verified",
+      "source": "SYN-mat-dry_mass",
+      "value": 50,
+      "kind": "dry_mass",
+      "unit": "mg",
+      "original": "50 mg",
+      "basis": "net_dry_mat"
+    },
+    "area": {
+      "origin": "assumed",
+      "verification": "verified",
+      "source": "SYN-mat-area",
+      "value": 0.01,
+      "kind": "area",
+      "unit": "m²",
+      "original": "0.01 m²",
+      "basis": "collection_footprint"
+    },
+    "solid_density": {
+      "origin": "assumed",
+      "verification": "verified",
+      "source": "SYN-mat-solid_density",
+      "value": 1000,
+      "kind": "solid_density",
+      "unit": "kg/m^3",
+      "original": "1000 kg/m^3",
+      "basis": "true_solid"
+    },
+    "void_fraction": {
+      "origin": "assumed",
+      "verification": "verified",
+      "source": "SYN-mat-void_fraction",
+      "value": 0.8,
+      "kind": "void_fraction",
+      "unit": "fraction",
+      "original": "0.8 fraction",
+      "basis": "dry_void"
+    },
+    "thickness": {
+      "origin": "assumed",
+      "verification": "verified",
+      "source": "SYN-mat-thickness",
+      "value": 25,
+      "kind": "thickness",
+      "unit": "µm",
+      "original": "25 µm",
+      "basis": "measured_envelope"
+    },
+    "conditioned": {
+      "origin": "assumed",
+      "verification": "verified",
+      "source": "SYN-mat-conditioned",
+      "value": true
+    },
+    "mat_present": {
+      "origin": "assumed",
+      "verification": "verified",
+      "source": "SYN-mat-mat_present",
+      "value": true
+    }
+  }
+}

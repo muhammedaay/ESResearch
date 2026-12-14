@@ -1,0 +1,110 @@
+{
+  "schema_version": "1.0.0",
+  "id": "SYN-jet",
+  "mode": "teaching",
+  "synthetic": true,
+  "requests": [
+    "M05.field",
+    "M05.ratio"
+  ],
+  "inputs": {
+    "voltage": {
+      "origin": "assumed",
+      "verification": "verified",
+      "source": "SYN-jet-voltage",
+      "value": 12,
+      "kind": "voltage",
+      "unit": "kV",
+      "original": "12 kV",
+      "basis": "potential_difference"
+    },
+    "gap": {
+      "origin": "assumed",
+      "verification": "verified",
+      "source": "SYN-jet-gap",
+      "value": 15,
+      "kind": "gap",
+      "unit": "cm",
+      "original": "15 cm",
+      "basis": "electrode_separation"
+    },
+    "test_current": {
+      "origin": "assumed",
+      "verification": "verified",
+      "source": "SYN-jet-test_current",
+      "value": 1,
+      "kind": "current",
+      "unit": "µA",
+      "original": "1 µA",
+      "basis": "jet_current_magnitude"
+    },
+    "ref_current": {
+      "origin": "assumed",
+      "verification": "verified",
+      "source": "SYN-jet-ref_current",
+      "value": 1,
+      "kind": "current",
+      "unit": "µA",
+      "original": "1 µA",
+      "basis": "jet_current_magnitude"
+    },
+    "test_flow": {
+      "origin": "assumed",
+      "verification": "verified",
+      "source": "SYN-jet-test_flow",
+      "value": 2,
+      "kind": "flow",
+      "unit": "mL/h",
+      "original": "2 mL/h",
+      "basis": "jet_volume_rate"
+    },
+    "ref_flow": {
+      "origin": "assumed",
+      "verification": "verified",
+      "source": "SYN-jet-ref_flow",
+      "value": 1,
+      "kind": "flow",
+      "unit": "mL/h",
+      "original": "1 mL/h",
+      "basis": "jet_volume_rate"
+    },
+    "test_tension": {
+      "origin": "assumed",
+      "verification": "verified",
+      "source": "SYN-jet-test_tension",
+      "value": 30,
+      "kind": "tension",
+      "unit": "mN/m",
+      "original": "30 mN/m",
+      "basis": "jet_solution"
+    },
+    "ref_tension": {
+      "origin": "assumed",
+      "verification": "verified",
+      "source": "SYN-jet-ref_tension",
+      "value": 30,
+      "kind": "tension",
+      "unit": "mN/m",
+      "original": "30 mN/m",
+      "basis": "jet_solution"
+    },
+    "comparable_jets": {
+      "origin": "assumed",
+      "verification": "verified",
+      "source": "SYN-jet-comparable_jets",
+      "value": true
+    },
+    "credible_current": {
+      "origin": "assumed",
+      "verification": "verified",
+      "source": "SYN-jet-credible_current",
+      "value": true
+    },
+    "same_medium": {
+      "origin": "assumed",
+      "verification": "verified",
+      "source": "SYN-jet-same_medium",
+      "value": true
+    }
+  }
+}

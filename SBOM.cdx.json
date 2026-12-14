@@ -1,0 +1,5586 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.5",
+  "version": 1,
+  "metadata": {
+    "component": {
+      "type": "application",
+      "name": "ESResearch",
+      "version": "1.0.0-rc.2"
+    }
+  },
+  "components": [
+    {
+      "type": "library",
+      "bom-ref": "mac:annotated-doc@0.0.7",
+      "name": "annotated-doc",
+      "version": "0.0.7",
+      "group": "mac",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "6bc31bbbec6dfaaedc1676dbc11dbda96fe22a2b5c400e9ebad113fec44a9dc6"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/mac/annotated-doc/annotated_doc-0.0.7.dist-info/licenses/LICENSE"
+        },
+        {
+          "name": "esresearch:use",
+          "value": "Installed from separate hash-pinned wheel. Not included in distribution ZIP."
+        }
+      ],
+      "purl": "pkg:pypi/annotated-doc@0.0.7"
+    },
+    {
+      "type": "library",
+      "bom-ref": "mac:annotated-types@0.8.0",
+      "name": "annotated-types",
+      "version": "0.8.0",
+      "group": "mac",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "f072f4d804ea359e4eaf198b1af7a8b0943881a87f31bb764f8bf219bb9419e0"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/mac/annotated-types/annotated_types-0.8.0.dist-info/licenses/LICENSE"
+        },
+        {
+          "name": "esresearch:use",
+          "value": "Installed from separate hash-pinned wheel. Not included in distribution ZIP."
+        }
+      ],
+      "purl": "pkg:pypi/annotated-types@0.8.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "mac:anyio@4.16.0",
+      "name": "anyio",
+      "version": "4.16.0",
+      "group": "mac",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "c66ae634e0b8228396b801741beb3294326d4b6102f7bba4041c0dfb58c29026"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/mac/anyio/anyio-4.16.0.dist-info/licenses/LICENSE"
+        },
+        {
+          "name": "esresearch:use",
+          "value": "Installed from separate hash-pinned wheel. Not included in distribution ZIP."
+        }
+      ],
+      "purl": "pkg:pypi/anyio@4.16.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "mac:click@8.5.1",
+      "name": "click",
+      "version": "8.5.1",
+      "group": "mac",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "8bb5376d2006950386f8c6427613334a2acadc5f559cb80e638d00b4df957e37"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/mac/click/click-8.5.1.dist-info/licenses/LICENSE.txt"
+        },
+        {
+          "name": "esresearch:use",
+          "value": "Installed from separate hash-pinned wheel. Not included in distribution ZIP."
+        }
+      ],
+      "purl": "pkg:pypi/click@8.5.1"
+    },
+    {
+      "type": "library",
+      "bom-ref": "mac:contourpy@1.4.0",
+      "name": "contourpy",
+      "version": "1.4.0",
+      "group": "mac",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "196759a3e4db60e1546167e361090ebb6d199aa3aafc9e34ea17a5ac3b23e814"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/mac/contourpy/contourpy-1.4.0.dist-info/licenses/LICENSE"
+        },
+        {
+          "name": "esresearch:use",
+          "value": "Installed from separate hash-pinned wheel. Not included in distribution ZIP."
+        }
+      ],
+      "purl": "pkg:pypi/contourpy@1.4.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "mac:cycler@0.12.1",
+      "name": "cycler",
+      "version": "0.12.1",
+      "group": "mac",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "85cef7cff222d8644161529808465972e51340599459b8ac3ccbac5a854e0d30"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD and bundled terms"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/mac/cycler/cycler-0.12.1.dist-info/LICENSE"
+        },
+        {
+          "name": "esresearch:use",
+          "value": "Installed from separate hash-pinned wheel. Not included in distribution ZIP."
+        }
+      ],
+      "purl": "pkg:pypi/cycler@0.12.1"
+    },
+    {
+      "type": "library",
+      "bom-ref": "mac:fastapi@0.135.4",
+      "name": "fastapi",
+      "version": "0.135.4",
+      "group": "mac",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "539d3531f8aba9b286ab44658344553f4a4adc218529137501e5d97be071a78b"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/mac/fastapi/fastapi-0.135.4.dist-info/licenses/LICENSE"
+        },
+        {
+          "name": "esresearch:use",
+          "value": "Installed from separate hash-pinned wheel. Not included in distribution ZIP."
+        }
+      ],
+      "purl": "pkg:pypi/fastapi@0.135.4"
+    },
+    {
+      "type": "library",
+      "bom-ref": "mac:flexcache@0.3",
+      "name": "flexcache",
+      "version": "0.3",
+      "group": "mac",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "d43c9fea82336af6e0115e308d9d33a185390b8346a017564611f1466dcd2e32"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/mac/flexcache/flexcache-0.3.dist-info/LICENSE"
+        },
+        {
+          "name": "esresearch:use",
+          "value": "Installed from separate hash-pinned wheel. Not included in distribution ZIP."
+        }
+      ],
+      "purl": "pkg:pypi/flexcache@0.3"
+    },
+    {
+      "type": "library",
+      "bom-ref": "mac:flexparser@0.4",
+      "name": "flexparser",
+      "version": "0.4",
+      "group": "mac",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "3738b456192dcb3e15620f324c447721023c0293f6af9955b481e91d00179846"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/mac/flexparser/flexparser-0.4.dist-info/LICENSE"
+        },
+        {
+          "name": "esresearch:use",
+          "value": "Installed from separate hash-pinned wheel. Not included in distribution ZIP."
+        }
+      ],
+      "purl": "pkg:pypi/flexparser@0.4"
+    },
+    {
+      "type": "library",
+      "bom-ref": "mac:fonttools@4.69.1",
+      "name": "fonttools",
+      "version": "4.69.1",
+      "group": "mac",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "c3b749eb66ee30072e35948cdc1b4653eb7dd8bbc155406acfea65e9579a0e1f"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/mac/fonttools/fonttools-4.69.1.dist-info/licenses/LICENSE"
+        },
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/mac/fonttools/fonttools-4.69.1.dist-info/licenses/LICENSE.external"
+        },
+        {
+          "name": "esresearch:use",
+          "value": "Installed from separate hash-pinned wheel. Not included in distribution ZIP."
+        }
+      ],
+      "purl": "pkg:pypi/fonttools@4.69.1"
+    },
+    {
+      "type": "library",
+      "bom-ref": "mac:h11@0.16.0",
+      "name": "h11",
+      "version": "0.16.0",
+      "group": "mac",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "63cf8bbe7522de3bf65932fda1d9c2772064ffb3dae62d55932da54b31cb6c86"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/mac/h11/h11-0.16.0.dist-info/licenses/LICENSE.txt"
+        },
+        {
+          "name": "esresearch:use",
+          "value": "Installed from separate hash-pinned wheel. Not included in distribution ZIP."
+        }
+      ],
+      "purl": "pkg:pypi/h11@0.16.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "mac:idna@3.22",
+      "name": "idna",
+      "version": "3.22",
+      "group": "mac",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "31a31af1332d71003834bba75d6ace36b5c68932a27e803d745d3fb0e78988e4"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/mac/idna/idna-3.22.dist-info/licenses/LICENSE.md"
+        },
+        {
+          "name": "esresearch:use",
+          "value": "Installed from separate hash-pinned wheel. Not included in distribution ZIP."
+        }
+      ],
+      "purl": "pkg:pypi/idna@3.22"
+    },
+    {
+      "type": "library",
+      "bom-ref": "mac:iniconfig@2.3.1",
+      "name": "iniconfig",
+      "version": "2.3.1",
+      "group": "mac",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "9121e2c1fdb355232495be3194c8dfe87ccc2d5dee45947b78e68f499790d7a7"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/mac/iniconfig/iniconfig-2.3.1.dist-info/licenses/LICENSE"
+        },
+        {
+          "name": "esresearch:use",
+          "value": "Installed from separate hash-pinned wheel. Not included in distribution ZIP."
+        }
+      ],
+      "purl": "pkg:pypi/iniconfig@2.3.1"
+    },
+    {
+      "type": "library",
+      "bom-ref": "mac:kiwisolver@1.5.1",
+      "name": "kiwisolver",
+      "version": "1.5.1",
+      "group": "mac",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "77a4c8187a5948d7f8795adb765a3c7b553d07d86d88e43038fc32fc1fb9a3f3"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD and bundled terms"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/mac/kiwisolver/kiwisolver-1.5.1.dist-info/licenses/LICENSE"
+        },
+        {
+          "name": "esresearch:use",
+          "value": "Installed from separate hash-pinned wheel. Not included in distribution ZIP."
+        }
+      ],
+      "purl": "pkg:pypi/kiwisolver@1.5.1"
+    },
+    {
+      "type": "library",
+      "bom-ref": "mac:matplotlib@3.10.8",
+      "name": "matplotlib",
+      "version": "3.10.8",
+      "group": "mac",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "56271f3dac49a88d7fca5060f004d9d22b865f743a12a23b1e937a0be4818ee1"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "Matplotlib and bundled terms"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/mac/matplotlib/matplotlib-3.10.8.dist-info/LICENSE"
+        },
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/mac/matplotlib/matplotlib/mpl-data/fonts/pdfcorefonts/readme.txt"
+        },
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/mac/matplotlib/matplotlib/mpl-data/fonts/ttf/LICENSE_DEJAVU"
+        },
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/mac/matplotlib/matplotlib/mpl-data/fonts/ttf/LICENSE_STIX"
+        },
+        {
+          "name": "esresearch:use",
+          "value": "Installed from separate hash-pinned wheel. Not included in distribution ZIP."
+        }
+      ],
+      "purl": "pkg:pypi/matplotlib@3.10.8"
+    },
+    {
+      "type": "library",
+      "bom-ref": "mac:numpy@2.5.5",
+      "name": "numpy",
+      "version": "2.5.5",
+      "group": "mac",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "e0cf407a83118faf0463ade48a4533982f1737c7c58aac29e08855f7d9ad2977"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause AND 0BSD AND MIT AND Zlib AND CC0-1.0"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/mac/numpy/numpy-2.5.5.dist-info/licenses/LICENSE.txt"
+        },
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/mac/numpy/numpy-2.5.5.dist-info/licenses/numpy/_core/include/numpy/libdivide/LICENSE.txt"
+        },
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/mac/numpy/numpy-2.5.5.dist-info/licenses/numpy/_core/src/common/pythoncapi-compat/COPYING"
+        },
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/mac/numpy/numpy-2.5.5.dist-info/licenses/numpy/_core/src/highway/LICENSE"
+        },
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/mac/numpy/numpy-2.5.5.dist-info/licenses/numpy/_core/src/multiarray/dragon4_LICENSE.txt"
+        },
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/mac/numpy/numpy-2.5.5.dist-info/licenses/numpy/_core/src/npysort/x86-simd-sort/LICENSE.md"
+        },
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/mac/numpy/numpy-2.5.5.dist-info/licenses/numpy/_core/src/umath/svml/LICENSE"
+        },
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/mac/numpy/numpy-2.5.5.dist-info/licenses/numpy/fft/pocketfft/LICENSE.md"
+        },
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/mac/numpy/numpy-2.5.5.dist-info/licenses/numpy/linalg/lapack_lite/LICENSE.txt"
+        },
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/mac/numpy/numpy-2.5.5.dist-info/licenses/numpy/ma/LICENSE"
+        },
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/mac/numpy/numpy-2.5.5.dist-info/licenses/numpy/random/LICENSE.md"
+        },
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/mac/numpy/numpy-2.5.5.dist-info/licenses/numpy/random/src/distributions/LICENSE.md"
+        },
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/mac/numpy/numpy-2.5.5.dist-info/licenses/numpy/random/src/mt19937/LICENSE.md"
+        },
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/mac/numpy/numpy-2.5.5.dist-info/licenses/numpy/random/src/pcg64/LICENSE.md"
+        },
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/mac/numpy/numpy-2.5.5.dist-info/licenses/numpy/random/src/philox/LICENSE.md"
+        },
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/mac/numpy/numpy-2.5.5.dist-info/licenses/numpy/random/src/sfc64/LICENSE.md"
+        },
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/mac/numpy/numpy-2.5.5.dist-info/licenses/numpy/random/src/splitmix64/LICENSE.md"
+        },
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/mac/numpy/numpy/_core/include/numpy/random/LICENSE.txt"
+        },
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/mac/numpy/numpy/ma/LICENSE"
+        },
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/mac/numpy/numpy/random/LICENSE.md"
+        },
+        {
+          "name": "esresearch:use",
+          "value": "Installed from separate hash-pinned wheel. Not included in distribution ZIP."
+        }
+      ],
+      "purl": "pkg:pypi/numpy@2.5.5"
+    },
+    {
+      "type": "library",
+      "bom-ref": "mac:packaging@26.4",
+      "name": "packaging",
+      "version": "26.4",
+      "group": "mac",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "81383611a09c1bc0b08b76e0fd5829d7c6824c65b27a6aee339da133f4233ea2"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "Apache-2.0 OR BSD-2-Clause"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/mac/packaging/packaging-26.4.dist-info/licenses/LICENSE"
+        },
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/mac/packaging/packaging-26.4.dist-info/licenses/LICENSE.APACHE"
+        },
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/mac/packaging/packaging-26.4.dist-info/licenses/LICENSE.BSD"
+        },
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/mac/packaging/packaging/licenses/__init__.py"
+        },
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/mac/packaging/packaging/licenses/_spdx.py"
+        },
+        {
+          "name": "esresearch:use",
+          "value": "Installed from separate hash-pinned wheel. Not included in distribution ZIP."
+        }
+      ],
+      "purl": "pkg:pypi/packaging@26.4"
+    },
+    {
+      "type": "library",
+      "bom-ref": "mac:pillow@13.0.0",
+      "name": "pillow",
+      "version": "13.0.0",
+      "group": "mac",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "f11a3c1358bb3c68012a7b1f41b223c3db9f7bfde90b481df028cfe1c3363313"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT-CMU"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/mac/pillow/pillow-13.0.0.dist-info/licenses/LICENSE"
+        },
+        {
+          "name": "esresearch:use",
+          "value": "Installed from separate hash-pinned wheel. Not included in distribution ZIP."
+        }
+      ],
+      "purl": "pkg:pypi/pillow@13.0.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "mac:pint@0.26.2",
+      "name": "pint",
+      "version": "0.26.2",
+      "group": "mac",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "c94124cdb19baa1a84bb65c8bb9a620a9636b9b9cd80f32f30ad7ff795ea2eb8"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/mac/pint/pint-0.26.2.dist-info/licenses/AUTHORS"
+        },
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/mac/pint/pint-0.26.2.dist-info/licenses/LICENSE"
+        },
+        {
+          "name": "esresearch:use",
+          "value": "Installed from separate hash-pinned wheel. Not included in distribution ZIP."
+        }
+      ],
+      "purl": "pkg:pypi/pint@0.26.2"
+    },
+    {
+      "type": "library",
+      "bom-ref": "mac:platformdirs@4.14.10",
+      "name": "platformdirs",
+      "version": "4.14.10",
+      "group": "mac",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "07e98f10d92bf06a67da3ed7c0ddaf972b44d2325294e42e63bf7ac56eb98207"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/mac/platformdirs/platformdirs-4.14.10.dist-info/licenses/LICENSE"
+        },
+        {
+          "name": "esresearch:use",
+          "value": "Installed from separate hash-pinned wheel. Not included in distribution ZIP."
+        }
+      ],
+      "purl": "pkg:pypi/platformdirs@4.14.10"
+    },
+    {
+      "type": "library",
+      "bom-ref": "mac:pluggy@1.7.0",
+      "name": "pluggy",
+      "version": "1.7.0",
+      "group": "mac",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "7dd7b0d8832ba3cb632c306926ded123429211b83641b35dc5c41ad2d34f9bec"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/mac/pluggy/pluggy-1.7.0.dist-info/licenses/LICENSE"
+        },
+        {
+          "name": "esresearch:use",
+          "value": "Installed from separate hash-pinned wheel. Not included in distribution ZIP."
+        }
+      ],
+      "purl": "pkg:pypi/pluggy@1.7.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "mac:pydantic@2.14.4",
+      "name": "pydantic",
+      "version": "2.14.4",
+      "group": "mac",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "653a2ad9f6d8858529c77c72717d0ea991d6c6837fe683246b2f4b2bbfc3fadc"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/mac/pydantic/pydantic-2.14.4.dist-info/licenses/LICENSE"
+        },
+        {
+          "name": "esresearch:use",
+          "value": "Installed from separate hash-pinned wheel. Not included in distribution ZIP."
+        }
+      ],
+      "purl": "pkg:pypi/pydantic@2.14.4"
+    },
+    {
+      "type": "library",
+      "bom-ref": "mac:pydantic-core@2.50.5",
+      "name": "pydantic-core",
+      "version": "2.50.5",
+      "group": "mac",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "639a51931869c0594d8723b2f529c547db1aa33dc9571d001dc205d896170c08"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/mac/pydantic-core/pydantic_core-2.50.5.dist-info/licenses/LICENSE"
+        },
+        {
+          "name": "esresearch:use",
+          "value": "Installed from separate hash-pinned wheel. Not included in distribution ZIP."
+        }
+      ],
+      "purl": "pkg:pypi/pydantic-core@2.50.5"
+    },
+    {
+      "type": "library",
+      "bom-ref": "mac:pygments@2.21.0",
+      "name": "pygments",
+      "version": "2.21.0",
+      "group": "mac",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "2363c69b61c4a97c838da3b130dcd6468f4848992b21a82f2a63ec34377137d9"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-2-Clause"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/mac/pygments/pygments-2.21.0.dist-info/licenses/AUTHORS"
+        },
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/mac/pygments/pygments-2.21.0.dist-info/licenses/LICENSE"
+        },
+        {
+          "name": "esresearch:use",
+          "value": "Installed from separate hash-pinned wheel. Not included in distribution ZIP."
+        }
+      ],
+      "purl": "pkg:pypi/pygments@2.21.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "mac:pyparsing@3.3.3",
+      "name": "pyparsing",
+      "version": "3.3.3",
+      "group": "mac",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "ece8c00a69cf01b45d0b1dedabb469c90d8caf996d4fda40f147627a122849a4"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/mac/pyparsing/pyparsing-3.3.3.dist-info/licenses/LICENSE"
+        },
+        {
+          "name": "esresearch:use",
+          "value": "Installed from separate hash-pinned wheel. Not included in distribution ZIP."
+        }
+      ],
+      "purl": "pkg:pypi/pyparsing@3.3.3"
+    },
+    {
+      "type": "library",
+      "bom-ref": "mac:pytest@9.2.0",
+      "name": "pytest",
+      "version": "9.2.0",
+      "group": "mac",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "07acdcf88ec174f907dc01af70bf52d49b014bbab03faeeade31c96b18c2e588"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/mac/pytest/pytest-9.2.0.dist-info/licenses/LICENSE"
+        },
+        {
+          "name": "esresearch:use",
+          "value": "Installed from separate hash-pinned wheel. Not included in distribution ZIP."
+        }
+      ],
+      "purl": "pkg:pypi/pytest@9.2.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "mac:python-dateutil@4.0.0",
+      "name": "python-dateutil",
+      "version": "4.0.0",
+      "group": "mac",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "a5e246f79eb80475e691bf93862cead98decd8a498cf53ba0516fcdc0f50dc1c"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/mac/python-dateutil/python_dateutil-4.0.0.dist-info/licenses/AUTHORS.md"
+        },
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/mac/python-dateutil/python_dateutil-4.0.0.dist-info/licenses/LICENSE"
+        },
+        {
+          "name": "esresearch:use",
+          "value": "Installed from separate hash-pinned wheel. Not included in distribution ZIP."
+        }
+      ],
+      "purl": "pkg:pypi/python-dateutil@4.0.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "mac:scipy@1.18.1",
+      "name": "scipy",
+      "version": "1.18.1",
+      "group": "mac",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "ea324d9dd34c38bfb9bec8ca4d1b407db97dbb74029f566b8e322b1b6fe56fe6"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause and bundled terms"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/mac/scipy/scipy-1.18.1.dist-info/LICENSE.txt"
+        },
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/mac/scipy/scipy/_lib/_uarray/LICENSE"
+        },
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/mac/scipy/scipy/fft/_duccfft/LICENSE.md"
+        },
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/mac/scipy/scipy/integrate/LICENSE_DOP"
+        },
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/mac/scipy/scipy/spatial/qhull_src/COPYING_QHULL.txt"
+        },
+        {
+          "name": "esresearch:use",
+          "value": "Installed from separate hash-pinned wheel. Not included in distribution ZIP."
+        }
+      ],
+      "purl": "pkg:pypi/scipy@1.18.1"
+    },
+    {
+      "type": "library",
+      "bom-ref": "mac:setuptools@84.1.0",
+      "name": "setuptools",
+      "version": "84.1.0",
+      "group": "mac",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "5231689c6ac8156cd155cfb98c3fd6fb252c3e7e9bd3d78b64d3c55f132624c9"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/mac/setuptools/setuptools-84.1.0.dist-info/licenses/LICENSE"
+        },
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/mac/setuptools/setuptools/_vendor/autocommand-2.2.2.dist-info/LICENSE"
+        },
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/mac/setuptools/setuptools/_vendor/backports.tarfile-1.2.0.dist-info/LICENSE"
+        },
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/mac/setuptools/setuptools/_vendor/importlib_metadata-8.7.1.dist-info/licenses/LICENSE"
+        },
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/mac/setuptools/setuptools/_vendor/jaraco.text-4.0.0.dist-info/LICENSE"
+        },
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/mac/setuptools/setuptools/_vendor/jaraco_context-6.1.0.dist-info/licenses/LICENSE"
+        },
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/mac/setuptools/setuptools/_vendor/jaraco_functools-4.4.0.dist-info/licenses/LICENSE"
+        },
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/mac/setuptools/setuptools/_vendor/more_itertools-10.8.0.dist-info/licenses/LICENSE"
+        },
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/mac/setuptools/setuptools/_vendor/packaging-26.0.dist-info/licenses/LICENSE"
+        },
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/mac/setuptools/setuptools/_vendor/packaging-26.0.dist-info/licenses/LICENSE.APACHE"
+        },
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/mac/setuptools/setuptools/_vendor/packaging-26.0.dist-info/licenses/LICENSE.BSD"
+        },
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/mac/setuptools/setuptools/_vendor/packaging/licenses/__init__.py"
+        },
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/mac/setuptools/setuptools/_vendor/packaging/licenses/_spdx.py"
+        },
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/mac/setuptools/setuptools/_vendor/platformdirs-4.4.0.dist-info/licenses/LICENSE"
+        },
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/mac/setuptools/setuptools/_vendor/tomli-2.4.0.dist-info/licenses/LICENSE"
+        },
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/mac/setuptools/setuptools/_vendor/wheel-0.46.3.dist-info/licenses/LICENSE.txt"
+        },
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/mac/setuptools/setuptools/_vendor/zipp-3.23.0.dist-info/licenses/LICENSE"
+        },
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/mac/setuptools/setuptools/config/NOTICE"
+        },
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/mac/setuptools/setuptools/config/_validate_pyproject/NOTICE"
+        },
+        {
+          "name": "esresearch:use",
+          "value": "Installed from separate hash-pinned wheel. Not included in distribution ZIP."
+        }
+      ],
+      "purl": "pkg:pypi/setuptools@84.1.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "mac:starlette@1.3.1",
+      "name": "starlette",
+      "version": "1.3.1",
+      "group": "mac",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "c7372aae11c3c3f26a42df7bd626cec2f47d03483d261d369516a615a53714c6"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/mac/starlette/starlette-1.3.1.dist-info/licenses/LICENSE.md"
+        },
+        {
+          "name": "esresearch:use",
+          "value": "Installed from separate hash-pinned wheel. Not included in distribution ZIP."
+        }
+      ],
+      "purl": "pkg:pypi/starlette@1.3.1"
+    },
+    {
+      "type": "library",
+      "bom-ref": "mac:typing-extensions@4.16.0",
+      "name": "typing-extensions",
+      "version": "4.16.0",
+      "group": "mac",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "481caa481374e813c1b176ada14e97f1f67a4539ce9cfeb3f350d78d6370c2e8"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "PSF-2.0"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/mac/typing-extensions/typing_extensions-4.16.0.dist-info/licenses/LICENSE"
+        },
+        {
+          "name": "esresearch:use",
+          "value": "Installed from separate hash-pinned wheel. Not included in distribution ZIP."
+        }
+      ],
+      "purl": "pkg:pypi/typing-extensions@4.16.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "mac:typing-inspection@0.4.5",
+      "name": "typing-inspection",
+      "version": "0.4.5",
+      "group": "mac",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "bc210535442b39e1bf2805e0c7a17dfd6a4ace760c84c7f7d16245d23a6b1c39"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/mac/typing-inspection/typing_inspection-0.4.5.dist-info/licenses/LICENSE"
+        },
+        {
+          "name": "esresearch:use",
+          "value": "Installed from separate hash-pinned wheel. Not included in distribution ZIP."
+        }
+      ],
+      "purl": "pkg:pypi/typing-inspection@0.4.5"
+    },
+    {
+      "type": "library",
+      "bom-ref": "mac:tzdata@2026.6",
+      "name": "tzdata",
+      "version": "2026.6",
+      "group": "mac",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "0a10eec6e13ef16b627fabed9a5f2ba61a62b1c67f327305f4e7e412a70b4aec"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "Apache-2.0"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/mac/tzdata/tzdata-2026.6.dist-info/licenses/LICENSE"
+        },
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/mac/tzdata/tzdata-2026.6.dist-info/licenses/licenses/LICENSE_APACHE"
+        },
+        {
+          "name": "esresearch:use",
+          "value": "Installed from separate hash-pinned wheel. Not included in distribution ZIP."
+        }
+      ],
+      "purl": "pkg:pypi/tzdata@2026.6"
+    },
+    {
+      "type": "library",
+      "bom-ref": "mac:uvicorn@0.40.0",
+      "name": "uvicorn",
+      "version": "0.40.0",
+      "group": "mac",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "c6c8f55bc8bf13eb6fa9ff87ad62308bbbc33d0b67f84293151efe87e0d5f2ee"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/mac/uvicorn/uvicorn-0.40.0.dist-info/licenses/LICENSE.md"
+        },
+        {
+          "name": "esresearch:use",
+          "value": "Installed from separate hash-pinned wheel. Not included in distribution ZIP."
+        }
+      ],
+      "purl": "pkg:pypi/uvicorn@0.40.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "windows:annotated-doc@0.0.7",
+      "name": "annotated-doc",
+      "version": "0.0.7",
+      "group": "windows",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "6bc31bbbec6dfaaedc1676dbc11dbda96fe22a2b5c400e9ebad113fec44a9dc6"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/windows/annotated-doc/annotated_doc-0.0.7.dist-info/licenses/LICENSE"
+        },
+        {
+          "name": "esresearch:use",
+          "value": "Installed from separate hash-pinned wheel. Not included in distribution ZIP."
+        }
+      ],
+      "purl": "pkg:pypi/annotated-doc@0.0.7"
+    },
+    {
+      "type": "library",
+      "bom-ref": "windows:annotated-types@0.8.0",
+      "name": "annotated-types",
+      "version": "0.8.0",
+      "group": "windows",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "f072f4d804ea359e4eaf198b1af7a8b0943881a87f31bb764f8bf219bb9419e0"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/windows/annotated-types/annotated_types-0.8.0.dist-info/licenses/LICENSE"
+        },
+        {
+          "name": "esresearch:use",
+          "value": "Installed from separate hash-pinned wheel. Not included in distribution ZIP."
+        }
+      ],
+      "purl": "pkg:pypi/annotated-types@0.8.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "windows:anyio@4.16.0",
+      "name": "anyio",
+      "version": "4.16.0",
+      "group": "windows",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "c66ae634e0b8228396b801741beb3294326d4b6102f7bba4041c0dfb58c29026"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/windows/anyio/anyio-4.16.0.dist-info/licenses/LICENSE"
+        },
+        {
+          "name": "esresearch:use",
+          "value": "Installed from separate hash-pinned wheel. Not included in distribution ZIP."
+        }
+      ],
+      "purl": "pkg:pypi/anyio@4.16.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "windows:click@8.5.1",
+      "name": "click",
+      "version": "8.5.1",
+      "group": "windows",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "8bb5376d2006950386f8c6427613334a2acadc5f559cb80e638d00b4df957e37"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/windows/click/click-8.5.1.dist-info/licenses/LICENSE.txt"
+        },
+        {
+          "name": "esresearch:use",
+          "value": "Installed from separate hash-pinned wheel. Not included in distribution ZIP."
+        }
+      ],
+      "purl": "pkg:pypi/click@8.5.1"
+    },
+    {
+      "type": "library",
+      "bom-ref": "windows:colorama@0.4.6",
+      "name": "colorama",
+      "version": "0.4.6",
+      "group": "windows",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "4f1d9991f5acc0ca119f9d443620b77f9d6b33703e51011c16baf57afb285fc6"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "See original notice"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/windows/colorama/colorama-0.4.6.dist-info/licenses/LICENSE.txt"
+        },
+        {
+          "name": "esresearch:use",
+          "value": "Installed from separate hash-pinned wheel. Not included in distribution ZIP."
+        }
+      ],
+      "purl": "pkg:pypi/colorama@0.4.6"
+    },
+    {
+      "type": "library",
+      "bom-ref": "windows:contourpy@1.4.0",
+      "name": "contourpy",
+      "version": "1.4.0",
+      "group": "windows",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "6507a016976a75a15aee47809a34605de6244ccc056e6164bf9fb14b27eecad4"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/windows/contourpy/contourpy-1.4.0.dist-info/licenses/LICENSE"
+        },
+        {
+          "name": "esresearch:use",
+          "value": "Installed from separate hash-pinned wheel. Not included in distribution ZIP."
+        }
+      ],
+      "purl": "pkg:pypi/contourpy@1.4.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "windows:cycler@0.12.1",
+      "name": "cycler",
+      "version": "0.12.1",
+      "group": "windows",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "85cef7cff222d8644161529808465972e51340599459b8ac3ccbac5a854e0d30"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD and bundled terms"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/windows/cycler/cycler-0.12.1.dist-info/LICENSE"
+        },
+        {
+          "name": "esresearch:use",
+          "value": "Installed from separate hash-pinned wheel. Not included in distribution ZIP."
+        }
+      ],
+      "purl": "pkg:pypi/cycler@0.12.1"
+    },
+    {
+      "type": "library",
+      "bom-ref": "windows:fastapi@0.135.4",
+      "name": "fastapi",
+      "version": "0.135.4",
+      "group": "windows",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "539d3531f8aba9b286ab44658344553f4a4adc218529137501e5d97be071a78b"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/windows/fastapi/fastapi-0.135.4.dist-info/licenses/LICENSE"
+        },
+        {
+          "name": "esresearch:use",
+          "value": "Installed from separate hash-pinned wheel. Not included in distribution ZIP."
+        }
+      ],
+      "purl": "pkg:pypi/fastapi@0.135.4"
+    },
+    {
+      "type": "library",
+      "bom-ref": "windows:flexcache@0.3",
+      "name": "flexcache",
+      "version": "0.3",
+      "group": "windows",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "d43c9fea82336af6e0115e308d9d33a185390b8346a017564611f1466dcd2e32"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/windows/flexcache/flexcache-0.3.dist-info/LICENSE"
+        },
+        {
+          "name": "esresearch:use",
+          "value": "Installed from separate hash-pinned wheel. Not included in distribution ZIP."
+        }
+      ],
+      "purl": "pkg:pypi/flexcache@0.3"
+    },
+    {
+      "type": "library",
+      "bom-ref": "windows:flexparser@0.4",
+      "name": "flexparser",
+      "version": "0.4",
+      "group": "windows",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "3738b456192dcb3e15620f324c447721023c0293f6af9955b481e91d00179846"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/windows/flexparser/flexparser-0.4.dist-info/LICENSE"
+        },
+        {
+          "name": "esresearch:use",
+          "value": "Installed from separate hash-pinned wheel. Not included in distribution ZIP."
+        }
+      ],
+      "purl": "pkg:pypi/flexparser@0.4"
+    },
+    {
+      "type": "library",
+      "bom-ref": "windows:fonttools@4.69.1",
+      "name": "fonttools",
+      "version": "4.69.1",
+      "group": "windows",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "a1dedfe496cf57d0ff5f3874aaa87f618a61062e39d9cb6a8b809b87a8fe2ee9"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/windows/fonttools/fonttools-4.69.1.dist-info/licenses/LICENSE"
+        },
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/windows/fonttools/fonttools-4.69.1.dist-info/licenses/LICENSE.external"
+        },
+        {
+          "name": "esresearch:use",
+          "value": "Installed from separate hash-pinned wheel. Not included in distribution ZIP."
+        }
+      ],
+      "purl": "pkg:pypi/fonttools@4.69.1"
+    },
+    {
+      "type": "library",
+      "bom-ref": "windows:h11@0.16.0",
+      "name": "h11",
+      "version": "0.16.0",
+      "group": "windows",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "63cf8bbe7522de3bf65932fda1d9c2772064ffb3dae62d55932da54b31cb6c86"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/windows/h11/h11-0.16.0.dist-info/licenses/LICENSE.txt"
+        },
+        {
+          "name": "esresearch:use",
+          "value": "Installed from separate hash-pinned wheel. Not included in distribution ZIP."
+        }
+      ],
+      "purl": "pkg:pypi/h11@0.16.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "windows:idna@3.22",
+      "name": "idna",
+      "version": "3.22",
+      "group": "windows",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "31a31af1332d71003834bba75d6ace36b5c68932a27e803d745d3fb0e78988e4"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/windows/idna/idna-3.22.dist-info/licenses/LICENSE.md"
+        },
+        {
+          "name": "esresearch:use",
+          "value": "Installed from separate hash-pinned wheel. Not included in distribution ZIP."
+        }
+      ],
+      "purl": "pkg:pypi/idna@3.22"
+    },
+    {
+      "type": "library",
+      "bom-ref": "windows:iniconfig@2.3.1",
+      "name": "iniconfig",
+      "version": "2.3.1",
+      "group": "windows",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "9121e2c1fdb355232495be3194c8dfe87ccc2d5dee45947b78e68f499790d7a7"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/windows/iniconfig/iniconfig-2.3.1.dist-info/licenses/LICENSE"
+        },
+        {
+          "name": "esresearch:use",
+          "value": "Installed from separate hash-pinned wheel. Not included in distribution ZIP."
+        }
+      ],
+      "purl": "pkg:pypi/iniconfig@2.3.1"
+    },
+    {
+      "type": "library",
+      "bom-ref": "windows:kiwisolver@1.5.1",
+      "name": "kiwisolver",
+      "version": "1.5.1",
+      "group": "windows",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "dc23390afe9f4ef9ac3bcc72a03a56eebbde03f4c571a32cb38f859cff9a6524"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD and bundled terms"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/windows/kiwisolver/kiwisolver-1.5.1.dist-info/licenses/LICENSE"
+        },
+        {
+          "name": "esresearch:use",
+          "value": "Installed from separate hash-pinned wheel. Not included in distribution ZIP."
+        }
+      ],
+      "purl": "pkg:pypi/kiwisolver@1.5.1"
+    },
+    {
+      "type": "library",
+      "bom-ref": "windows:matplotlib@3.10.8",
+      "name": "matplotlib",
+      "version": "3.10.8",
+      "group": "windows",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "e8ea3e2d4066083e264e75c829078f9e149fa119d27e19acd503de65e0b13149"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "Matplotlib and bundled terms"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/windows/matplotlib/matplotlib-3.10.8.dist-info/LICENSE"
+        },
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/windows/matplotlib/matplotlib/mpl-data/fonts/pdfcorefonts/readme.txt"
+        },
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/windows/matplotlib/matplotlib/mpl-data/fonts/ttf/LICENSE_DEJAVU"
+        },
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/windows/matplotlib/matplotlib/mpl-data/fonts/ttf/LICENSE_STIX"
+        },
+        {
+          "name": "esresearch:use",
+          "value": "Installed from separate hash-pinned wheel. Not included in distribution ZIP."
+        }
+      ],
+      "purl": "pkg:pypi/matplotlib@3.10.8"
+    },
+    {
+      "type": "library",
+      "bom-ref": "windows:numpy@2.5.5",
+      "name": "numpy",
+      "version": "2.5.5",
+      "group": "windows",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "e0608d1585557b68dcb6a70a41654f7536567960afad79d91752d2863b242b68"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause AND 0BSD AND MIT AND Zlib AND CC0-1.0"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/windows/numpy/numpy-2.5.5.dist-info/licenses/LICENSE.txt"
+        },
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/windows/numpy/numpy-2.5.5.dist-info/licenses/numpy/_core/include/numpy/libdivide/LICENSE.txt"
+        },
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/windows/numpy/numpy-2.5.5.dist-info/licenses/numpy/_core/src/common/pythoncapi-compat/COPYING"
+        },
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/windows/numpy/numpy-2.5.5.dist-info/licenses/numpy/_core/src/highway/LICENSE"
+        },
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/windows/numpy/numpy-2.5.5.dist-info/licenses/numpy/_core/src/multiarray/dragon4_LICENSE.txt"
+        },
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/windows/numpy/numpy-2.5.5.dist-info/licenses/numpy/_core/src/npysort/x86-simd-sort/LICENSE.md"
+        },
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/windows/numpy/numpy-2.5.5.dist-info/licenses/numpy/_core/src/umath/svml/LICENSE"
+        },
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/windows/numpy/numpy-2.5.5.dist-info/licenses/numpy/fft/pocketfft/LICENSE.md"
+        },
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/windows/numpy/numpy-2.5.5.dist-info/licenses/numpy/linalg/lapack_lite/LICENSE.txt"
+        },
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/windows/numpy/numpy-2.5.5.dist-info/licenses/numpy/ma/LICENSE"
+        },
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/windows/numpy/numpy-2.5.5.dist-info/licenses/numpy/random/LICENSE.md"
+        },
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/windows/numpy/numpy-2.5.5.dist-info/licenses/numpy/random/src/distributions/LICENSE.md"
+        },
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/windows/numpy/numpy-2.5.5.dist-info/licenses/numpy/random/src/mt19937/LICENSE.md"
+        },
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/windows/numpy/numpy-2.5.5.dist-info/licenses/numpy/random/src/pcg64/LICENSE.md"
+        },
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/windows/numpy/numpy-2.5.5.dist-info/licenses/numpy/random/src/philox/LICENSE.md"
+        },
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/windows/numpy/numpy-2.5.5.dist-info/licenses/numpy/random/src/sfc64/LICENSE.md"
+        },
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/windows/numpy/numpy-2.5.5.dist-info/licenses/numpy/random/src/splitmix64/LICENSE.md"
+        },
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/windows/numpy/numpy/_core/include/numpy/random/LICENSE.txt"
+        },
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/windows/numpy/numpy/ma/LICENSE"
+        },
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/windows/numpy/numpy/random/LICENSE.md"
+        },
+        {
+          "name": "esresearch:use",
+          "value": "Installed from separate hash-pinned wheel. Not included in distribution ZIP."
+        }
+      ],
+      "purl": "pkg:pypi/numpy@2.5.5"
+    },
+    {
+      "type": "library",
+      "bom-ref": "windows:packaging@26.4",
+      "name": "packaging",
+      "version": "26.4",
+      "group": "windows",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "81383611a09c1bc0b08b76e0fd5829d7c6824c65b27a6aee339da133f4233ea2"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "Apache-2.0 OR BSD-2-Clause"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/windows/packaging/packaging-26.4.dist-info/licenses/LICENSE"
+        },
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/windows/packaging/packaging-26.4.dist-info/licenses/LICENSE.APACHE"
+        },
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/windows/packaging/packaging-26.4.dist-info/licenses/LICENSE.BSD"
+        },
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/windows/packaging/packaging/licenses/__init__.py"
+        },
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/windows/packaging/packaging/licenses/_spdx.py"
+        },
+        {
+          "name": "esresearch:use",
+          "value": "Installed from separate hash-pinned wheel. Not included in distribution ZIP."
+        }
+      ],
+      "purl": "pkg:pypi/packaging@26.4"
+    },
+    {
+      "type": "library",
+      "bom-ref": "windows:pillow@13.0.0",
+      "name": "pillow",
+      "version": "13.0.0",
+      "group": "windows",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "9dda0788a9932776a75d8bcc020076edc308ce2508b51f6739a45e3158b3fc42"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT-CMU"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/windows/pillow/pillow-13.0.0.dist-info/licenses/LICENSE"
+        },
+        {
+          "name": "esresearch:use",
+          "value": "Installed from separate hash-pinned wheel. Not included in distribution ZIP."
+        }
+      ],
+      "purl": "pkg:pypi/pillow@13.0.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "windows:pint@0.26.2",
+      "name": "pint",
+      "version": "0.26.2",
+      "group": "windows",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "c94124cdb19baa1a84bb65c8bb9a620a9636b9b9cd80f32f30ad7ff795ea2eb8"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/windows/pint/pint-0.26.2.dist-info/licenses/AUTHORS"
+        },
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/windows/pint/pint-0.26.2.dist-info/licenses/LICENSE"
+        },
+        {
+          "name": "esresearch:use",
+          "value": "Installed from separate hash-pinned wheel. Not included in distribution ZIP."
+        }
+      ],
+      "purl": "pkg:pypi/pint@0.26.2"
+    },
+    {
+      "type": "library",
+      "bom-ref": "windows:platformdirs@4.14.10",
+      "name": "platformdirs",
+      "version": "4.14.10",
+      "group": "windows",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "07e98f10d92bf06a67da3ed7c0ddaf972b44d2325294e42e63bf7ac56eb98207"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/windows/platformdirs/platformdirs-4.14.10.dist-info/licenses/LICENSE"
+        },
+        {
+          "name": "esresearch:use",
+          "value": "Installed from separate hash-pinned wheel. Not included in distribution ZIP."
+        }
+      ],
+      "purl": "pkg:pypi/platformdirs@4.14.10"
+    },
+    {
+      "type": "library",
+      "bom-ref": "windows:pluggy@1.7.0",
+      "name": "pluggy",
+      "version": "1.7.0",
+      "group": "windows",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "7dd7b0d8832ba3cb632c306926ded123429211b83641b35dc5c41ad2d34f9bec"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/windows/pluggy/pluggy-1.7.0.dist-info/licenses/LICENSE"
+        },
+        {
+          "name": "esresearch:use",
+          "value": "Installed from separate hash-pinned wheel. Not included in distribution ZIP."
+        }
+      ],
+      "purl": "pkg:pypi/pluggy@1.7.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "windows:pydantic@2.14.4",
+      "name": "pydantic",
+      "version": "2.14.4",
+      "group": "windows",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "653a2ad9f6d8858529c77c72717d0ea991d6c6837fe683246b2f4b2bbfc3fadc"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/windows/pydantic/pydantic-2.14.4.dist-info/licenses/LICENSE"
+        },
+        {
+          "name": "esresearch:use",
+          "value": "Installed from separate hash-pinned wheel. Not included in distribution ZIP."
+        }
+      ],
+      "purl": "pkg:pypi/pydantic@2.14.4"
+    },
+    {
+      "type": "library",
+      "bom-ref": "windows:pydantic-core@2.50.5",
+      "name": "pydantic-core",
+      "version": "2.50.5",
+      "group": "windows",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "d34c0d4dd4a318f2be788a60a972c3a1ed5da0155a7c06d6dd810dc5d60ad704"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/windows/pydantic-core/pydantic_core-2.50.5.dist-info/licenses/LICENSE"
+        },
+        {
+          "name": "esresearch:use",
+          "value": "Installed from separate hash-pinned wheel. Not included in distribution ZIP."
+        }
+      ],
+      "purl": "pkg:pypi/pydantic-core@2.50.5"
+    },
+    {
+      "type": "library",
+      "bom-ref": "windows:pygments@2.21.0",
+      "name": "pygments",
+      "version": "2.21.0",
+      "group": "windows",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "2363c69b61c4a97c838da3b130dcd6468f4848992b21a82f2a63ec34377137d9"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-2-Clause"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/windows/pygments/pygments-2.21.0.dist-info/licenses/AUTHORS"
+        },
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/windows/pygments/pygments-2.21.0.dist-info/licenses/LICENSE"
+        },
+        {
+          "name": "esresearch:use",
+          "value": "Installed from separate hash-pinned wheel. Not included in distribution ZIP."
+        }
+      ],
+      "purl": "pkg:pypi/pygments@2.21.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "windows:pyparsing@3.3.3",
+      "name": "pyparsing",
+      "version": "3.3.3",
+      "group": "windows",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "ece8c00a69cf01b45d0b1dedabb469c90d8caf996d4fda40f147627a122849a4"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/windows/pyparsing/pyparsing-3.3.3.dist-info/licenses/LICENSE"
+        },
+        {
+          "name": "esresearch:use",
+          "value": "Installed from separate hash-pinned wheel. Not included in distribution ZIP."
+        }
+      ],
+      "purl": "pkg:pypi/pyparsing@3.3.3"
+    },
+    {
+      "type": "library",
+      "bom-ref": "windows:pytest@9.2.0",
+      "name": "pytest",
+      "version": "9.2.0",
+      "group": "windows",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "07acdcf88ec174f907dc01af70bf52d49b014bbab03faeeade31c96b18c2e588"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/windows/pytest/pytest-9.2.0.dist-info/licenses/LICENSE"
+        },
+        {
+          "name": "esresearch:use",
+          "value": "Installed from separate hash-pinned wheel. Not included in distribution ZIP."
+        }
+      ],
+      "purl": "pkg:pypi/pytest@9.2.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "windows:python-dateutil@4.0.0",
+      "name": "python-dateutil",
+      "version": "4.0.0",
+      "group": "windows",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "a5e246f79eb80475e691bf93862cead98decd8a498cf53ba0516fcdc0f50dc1c"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/windows/python-dateutil/python_dateutil-4.0.0.dist-info/licenses/AUTHORS.md"
+        },
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/windows/python-dateutil/python_dateutil-4.0.0.dist-info/licenses/LICENSE"
+        },
+        {
+          "name": "esresearch:use",
+          "value": "Installed from separate hash-pinned wheel. Not included in distribution ZIP."
+        }
+      ],
+      "purl": "pkg:pypi/python-dateutil@4.0.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "windows:scipy@1.18.1",
+      "name": "scipy",
+      "version": "1.18.1",
+      "group": "windows",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "559ed65f60c1af5a03f3912605a1b5114f522c7c32fb23c3376ae8f03219fe28"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause and bundled terms"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/windows/scipy/scipy-1.18.1.dist-info/LICENSE.txt"
+        },
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/windows/scipy/scipy/_lib/_uarray/LICENSE"
+        },
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/windows/scipy/scipy/fft/_duccfft/LICENSE.md"
+        },
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/windows/scipy/scipy/integrate/LICENSE_DOP"
+        },
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/windows/scipy/scipy/spatial/qhull_src/COPYING_QHULL.txt"
+        },
+        {
+          "name": "esresearch:use",
+          "value": "Installed from separate hash-pinned wheel. Not included in distribution ZIP."
+        }
+      ],
+      "purl": "pkg:pypi/scipy@1.18.1"
+    },
+    {
+      "type": "library",
+      "bom-ref": "windows:setuptools@84.1.0",
+      "name": "setuptools",
+      "version": "84.1.0",
+      "group": "windows",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "5231689c6ac8156cd155cfb98c3fd6fb252c3e7e9bd3d78b64d3c55f132624c9"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/windows/setuptools/setuptools-84.1.0.dist-info/licenses/LICENSE"
+        },
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/windows/setuptools/setuptools/_vendor/autocommand-2.2.2.dist-info/LICENSE"
+        },
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/windows/setuptools/setuptools/_vendor/backports.tarfile-1.2.0.dist-info/LICENSE"
+        },
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/windows/setuptools/setuptools/_vendor/importlib_metadata-8.7.1.dist-info/licenses/LICENSE"
+        },
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/windows/setuptools/setuptools/_vendor/jaraco.text-4.0.0.dist-info/LICENSE"
+        },
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/windows/setuptools/setuptools/_vendor/jaraco_context-6.1.0.dist-info/licenses/LICENSE"
+        },
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/windows/setuptools/setuptools/_vendor/jaraco_functools-4.4.0.dist-info/licenses/LICENSE"
+        },
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/windows/setuptools/setuptools/_vendor/more_itertools-10.8.0.dist-info/licenses/LICENSE"
+        },
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/windows/setuptools/setuptools/_vendor/packaging-26.0.dist-info/licenses/LICENSE"
+        },
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/windows/setuptools/setuptools/_vendor/packaging-26.0.dist-info/licenses/LICENSE.APACHE"
+        },
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/windows/setuptools/setuptools/_vendor/packaging-26.0.dist-info/licenses/LICENSE.BSD"
+        },
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/windows/setuptools/setuptools/_vendor/packaging/licenses/__init__.py"
+        },
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/windows/setuptools/setuptools/_vendor/packaging/licenses/_spdx.py"
+        },
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/windows/setuptools/setuptools/_vendor/platformdirs-4.4.0.dist-info/licenses/LICENSE"
+        },
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/windows/setuptools/setuptools/_vendor/tomli-2.4.0.dist-info/licenses/LICENSE"
+        },
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/windows/setuptools/setuptools/_vendor/wheel-0.46.3.dist-info/licenses/LICENSE.txt"
+        },
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/windows/setuptools/setuptools/_vendor/zipp-3.23.0.dist-info/licenses/LICENSE"
+        },
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/windows/setuptools/setuptools/config/NOTICE"
+        },
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/windows/setuptools/setuptools/config/_validate_pyproject/NOTICE"
+        },
+        {
+          "name": "esresearch:use",
+          "value": "Installed from separate hash-pinned wheel. Not included in distribution ZIP."
+        }
+      ],
+      "purl": "pkg:pypi/setuptools@84.1.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "windows:starlette@1.3.1",
+      "name": "starlette",
+      "version": "1.3.1",
+      "group": "windows",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "c7372aae11c3c3f26a42df7bd626cec2f47d03483d261d369516a615a53714c6"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/windows/starlette/starlette-1.3.1.dist-info/licenses/LICENSE.md"
+        },
+        {
+          "name": "esresearch:use",
+          "value": "Installed from separate hash-pinned wheel. Not included in distribution ZIP."
+        }
+      ],
+      "purl": "pkg:pypi/starlette@1.3.1"
+    },
+    {
+      "type": "library",
+      "bom-ref": "windows:typing-extensions@4.16.0",
+      "name": "typing-extensions",
+      "version": "4.16.0",
+      "group": "windows",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "481caa481374e813c1b176ada14e97f1f67a4539ce9cfeb3f350d78d6370c2e8"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "PSF-2.0"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/windows/typing-extensions/typing_extensions-4.16.0.dist-info/licenses/LICENSE"
+        },
+        {
+          "name": "esresearch:use",
+          "value": "Installed from separate hash-pinned wheel. Not included in distribution ZIP."
+        }
+      ],
+      "purl": "pkg:pypi/typing-extensions@4.16.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "windows:typing-inspection@0.4.5",
+      "name": "typing-inspection",
+      "version": "0.4.5",
+      "group": "windows",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "bc210535442b39e1bf2805e0c7a17dfd6a4ace760c84c7f7d16245d23a6b1c39"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/windows/typing-inspection/typing_inspection-0.4.5.dist-info/licenses/LICENSE"
+        },
+        {
+          "name": "esresearch:use",
+          "value": "Installed from separate hash-pinned wheel. Not included in distribution ZIP."
+        }
+      ],
+      "purl": "pkg:pypi/typing-inspection@0.4.5"
+    },
+    {
+      "type": "library",
+      "bom-ref": "windows:tzdata@2026.6",
+      "name": "tzdata",
+      "version": "2026.6",
+      "group": "windows",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "0a10eec6e13ef16b627fabed9a5f2ba61a62b1c67f327305f4e7e412a70b4aec"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "Apache-2.0"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/windows/tzdata/tzdata-2026.6.dist-info/licenses/LICENSE"
+        },
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/windows/tzdata/tzdata-2026.6.dist-info/licenses/licenses/LICENSE_APACHE"
+        },
+        {
+          "name": "esresearch:use",
+          "value": "Installed from separate hash-pinned wheel. Not included in distribution ZIP."
+        }
+      ],
+      "purl": "pkg:pypi/tzdata@2026.6"
+    },
+    {
+      "type": "library",
+      "bom-ref": "windows:uvicorn@0.40.0",
+      "name": "uvicorn",
+      "version": "0.40.0",
+      "group": "windows",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "c6c8f55bc8bf13eb6fa9ff87ad62308bbbc33d0b67f84293151efe87e0d5f2ee"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/windows/uvicorn/uvicorn-0.40.0.dist-info/licenses/LICENSE.md"
+        },
+        {
+          "name": "esresearch:use",
+          "value": "Installed from separate hash-pinned wheel. Not included in distribution ZIP."
+        }
+      ],
+      "purl": "pkg:pypi/uvicorn@0.40.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:esbuild@0.28.2",
+      "name": "esbuild",
+      "version": "0.28.2",
+      "group": "npm",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "e045f94c235c7adc50e77ba2a579c7bec41b496b6b47c3a7845f7c1e19959a88"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/npm/esbuild/LICENSE.md"
+        },
+        {
+          "name": "esresearch:use",
+          "value": "Build or CLI dependency, no standalone package shipped"
+        }
+      ],
+      "purl": "pkg:npm/esbuild@0.28.2"
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:@esbuild/aix-ppc64@0.28.2",
+      "name": "@esbuild/aix-ppc64",
+      "version": "0.28.2",
+      "group": "npm",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "df7900ab960d4eb54ac3d9a1fa21a604416985017cf0398132def352014225eb"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/npm/esbuild/LICENSE.md"
+        },
+        {
+          "name": "esresearch:use",
+          "value": "Build or CLI dependency, no standalone package shipped"
+        }
+      ],
+      "purl": "pkg:npm/%40esbuild/aix-ppc64@0.28.2"
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:@esbuild/android-arm@0.28.2",
+      "name": "@esbuild/android-arm",
+      "version": "0.28.2",
+      "group": "npm",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "1723a8da8ceec6f6900616d00ac068e705c0348587400d0ca80ea4daa87a4183"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/npm/esbuild/LICENSE.md"
+        },
+        {
+          "name": "esresearch:use",
+          "value": "Build or CLI dependency, no standalone package shipped"
+        }
+      ],
+      "purl": "pkg:npm/%40esbuild/android-arm@0.28.2"
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:@esbuild/android-arm64@0.28.2",
+      "name": "@esbuild/android-arm64",
+      "version": "0.28.2",
+      "group": "npm",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "faf07e1f4ffd327051edaa982cceacff8a15138d4b7cdaa91064a1f0fe6f0943"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/npm/esbuild/LICENSE.md"
+        },
+        {
+          "name": "esresearch:use",
+          "value": "Build or CLI dependency, no standalone package shipped"
+        }
+      ],
+      "purl": "pkg:npm/%40esbuild/android-arm64@0.28.2"
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:@esbuild/android-x64@0.28.2",
+      "name": "@esbuild/android-x64",
+      "version": "0.28.2",
+      "group": "npm",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "2f5c6be83dea93c0fa8a7b46590c9c8db229b2463ea35aa4626ef2658b7e657b"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/npm/esbuild/LICENSE.md"
+        },
+        {
+          "name": "esresearch:use",
+          "value": "Build or CLI dependency, no standalone package shipped"
+        }
+      ],
+      "purl": "pkg:npm/%40esbuild/android-x64@0.28.2"
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:@esbuild/darwin-arm64@0.28.2",
+      "name": "@esbuild/darwin-arm64",
+      "version": "0.28.2",
+      "group": "npm",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "1980cde09749094452b20d36ff267585ccb3f72749c7bc97291cd9996ccf5a2a"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/npm/esbuild/LICENSE.md"
+        },
+        {
+          "name": "esresearch:use",
+          "value": "Build or CLI dependency, no standalone package shipped"
+        }
+      ],
+      "purl": "pkg:npm/%40esbuild/darwin-arm64@0.28.2"
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:@esbuild/darwin-x64@0.28.2",
+      "name": "@esbuild/darwin-x64",
+      "version": "0.28.2",
+      "group": "npm",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "abb6a7a895aaf2cc0df36fecc3bf0042479ffec51a643a056d54e9109f27db55"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/npm/esbuild/LICENSE.md"
+        },
+        {
+          "name": "esresearch:use",
+          "value": "Build or CLI dependency, no standalone package shipped"
+        }
+      ],
+      "purl": "pkg:npm/%40esbuild/darwin-x64@0.28.2"
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:@esbuild/freebsd-arm64@0.28.2",
+      "name": "@esbuild/freebsd-arm64",
+      "version": "0.28.2",
+      "group": "npm",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "a3269361bfc571ebf6b8361b7a0cac290b23aed8332be81c322d52289ce2cdce"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/npm/esbuild/LICENSE.md"
+        },
+        {
+          "name": "esresearch:use",
+          "value": "Build or CLI dependency, no standalone package shipped"
+        }
+      ],
+      "purl": "pkg:npm/%40esbuild/freebsd-arm64@0.28.2"
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:@esbuild/freebsd-x64@0.28.2",
+      "name": "@esbuild/freebsd-x64",
+      "version": "0.28.2",
+      "group": "npm",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "53e57271b5fc7ab39312b906d3ff84d0633cfd067332f740e4b6f1f46803fb8a"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/npm/esbuild/LICENSE.md"
+        },
+        {
+          "name": "esresearch:use",
+          "value": "Build or CLI dependency, no standalone package shipped"
+        }
+      ],
+      "purl": "pkg:npm/%40esbuild/freebsd-x64@0.28.2"
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:@esbuild/linux-arm@0.28.2",
+      "name": "@esbuild/linux-arm",
+      "version": "0.28.2",
+      "group": "npm",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "bdf99344430174119a1403803b4400d1cb93340b6f8fad2433c7cd55841ad327"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/npm/esbuild/LICENSE.md"
+        },
+        {
+          "name": "esresearch:use",
+          "value": "Build or CLI dependency, no standalone package shipped"
+        }
+      ],
+      "purl": "pkg:npm/%40esbuild/linux-arm@0.28.2"
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:@esbuild/linux-arm64@0.28.2",
+      "name": "@esbuild/linux-arm64",
+      "version": "0.28.2",
+      "group": "npm",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "a96dbfa41d3ef5dbd1ef22b1c10d5187be9267e86093a870f06402a7ec931596"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/npm/esbuild/LICENSE.md"
+        },
+        {
+          "name": "esresearch:use",
+          "value": "Build or CLI dependency, no standalone package shipped"
+        }
+      ],
+      "purl": "pkg:npm/%40esbuild/linux-arm64@0.28.2"
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:@esbuild/linux-ia32@0.28.2",
+      "name": "@esbuild/linux-ia32",
+      "version": "0.28.2",
+      "group": "npm",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "47540b6a8fce26aac6559630dc232f83fe20642e87f1f1fab47512f0ea425084"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/npm/esbuild/LICENSE.md"
+        },
+        {
+          "name": "esresearch:use",
+          "value": "Build or CLI dependency, no standalone package shipped"
+        }
+      ],
+      "purl": "pkg:npm/%40esbuild/linux-ia32@0.28.2"
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:@esbuild/linux-loong64@0.28.2",
+      "name": "@esbuild/linux-loong64",
+      "version": "0.28.2",
+      "group": "npm",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "5f043a3f0e6180956d8cf4731b90858fec365c42fab4c1fada75085c4a94fdb9"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/npm/esbuild/LICENSE.md"
+        },
+        {
+          "name": "esresearch:use",
+          "value": "Build or CLI dependency, no standalone package shipped"
+        }
+      ],
+      "purl": "pkg:npm/%40esbuild/linux-loong64@0.28.2"
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:@esbuild/linux-mips64el@0.28.2",
+      "name": "@esbuild/linux-mips64el",
+      "version": "0.28.2",
+      "group": "npm",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "c2a97154b4b7fb29567d56b3f26b10097c0582bf7fc224dd361eac8095327696"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/npm/esbuild/LICENSE.md"
+        },
+        {
+          "name": "esresearch:use",
+          "value": "Build or CLI dependency, no standalone package shipped"
+        }
+      ],
+      "purl": "pkg:npm/%40esbuild/linux-mips64el@0.28.2"
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:@esbuild/linux-ppc64@0.28.2",
+      "name": "@esbuild/linux-ppc64",
+      "version": "0.28.2",
+      "group": "npm",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "41f0068aaaf6d444bdb5238430ccbaa7912ae769127576f90cd4c2adb2f1ca07"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/npm/esbuild/LICENSE.md"
+        },
+        {
+          "name": "esresearch:use",
+          "value": "Build or CLI dependency, no standalone package shipped"
+        }
+      ],
+      "purl": "pkg:npm/%40esbuild/linux-ppc64@0.28.2"
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:@esbuild/linux-riscv64@0.28.2",
+      "name": "@esbuild/linux-riscv64",
+      "version": "0.28.2",
+      "group": "npm",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "1b3108c646b20581440993de33d2cfd8939aafc1933d62db211ed609da5066c6"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/npm/esbuild/LICENSE.md"
+        },
+        {
+          "name": "esresearch:use",
+          "value": "Build or CLI dependency, no standalone package shipped"
+        }
+      ],
+      "purl": "pkg:npm/%40esbuild/linux-riscv64@0.28.2"
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:@esbuild/linux-s390x@0.28.2",
+      "name": "@esbuild/linux-s390x",
+      "version": "0.28.2",
+      "group": "npm",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "fb2faced3739cf64c755d64aee53cbe15f50aedaeb7a625ee63d29a8f58d187d"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/npm/esbuild/LICENSE.md"
+        },
+        {
+          "name": "esresearch:use",
+          "value": "Build or CLI dependency, no standalone package shipped"
+        }
+      ],
+      "purl": "pkg:npm/%40esbuild/linux-s390x@0.28.2"
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:@esbuild/linux-x64@0.28.2",
+      "name": "@esbuild/linux-x64",
+      "version": "0.28.2",
+      "group": "npm",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "9573bb2233aab0f9ea7647d5cca9726113cc1768de61d66b17267f4db84488f6"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/npm/esbuild/LICENSE.md"
+        },
+        {
+          "name": "esresearch:use",
+          "value": "Build or CLI dependency, no standalone package shipped"
+        }
+      ],
+      "purl": "pkg:npm/%40esbuild/linux-x64@0.28.2"
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:@esbuild/netbsd-arm64@0.28.2",
+      "name": "@esbuild/netbsd-arm64",
+      "version": "0.28.2",
+      "group": "npm",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "8b0a5553e22db99b73f9620038f5e7bf06ba4b2509e1bb540d822f64a35d1f4c"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/npm/esbuild/LICENSE.md"
+        },
+        {
+          "name": "esresearch:use",
+          "value": "Build or CLI dependency, no standalone package shipped"
+        }
+      ],
+      "purl": "pkg:npm/%40esbuild/netbsd-arm64@0.28.2"
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:@esbuild/netbsd-x64@0.28.2",
+      "name": "@esbuild/netbsd-x64",
+      "version": "0.28.2",
+      "group": "npm",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "caf02fee8a2332d26af62d0a0c53abc35a42de5bcb968d9b94986b2c00c94f95"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/npm/esbuild/LICENSE.md"
+        },
+        {
+          "name": "esresearch:use",
+          "value": "Build or CLI dependency, no standalone package shipped"
+        }
+      ],
+      "purl": "pkg:npm/%40esbuild/netbsd-x64@0.28.2"
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:@esbuild/openbsd-arm64@0.28.2",
+      "name": "@esbuild/openbsd-arm64",
+      "version": "0.28.2",
+      "group": "npm",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "7c03d85f4f182de6e38cd6335263e89230f7fb72e4a23cd9d73da4357d18c1a0"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/npm/esbuild/LICENSE.md"
+        },
+        {
+          "name": "esresearch:use",
+          "value": "Build or CLI dependency, no standalone package shipped"
+        }
+      ],
+      "purl": "pkg:npm/%40esbuild/openbsd-arm64@0.28.2"
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:@esbuild/openbsd-x64@0.28.2",
+      "name": "@esbuild/openbsd-x64",
+      "version": "0.28.2",
+      "group": "npm",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "0dd9cf7fdb29b09cad6d2b191244adcd165444ec25d12ccbe098067d5a6d2ebf"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/npm/esbuild/LICENSE.md"
+        },
+        {
+          "name": "esresearch:use",
+          "value": "Build or CLI dependency, no standalone package shipped"
+        }
+      ],
+      "purl": "pkg:npm/%40esbuild/openbsd-x64@0.28.2"
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:@esbuild/openharmony-arm64@0.28.2",
+      "name": "@esbuild/openharmony-arm64",
+      "version": "0.28.2",
+      "group": "npm",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "0f1cb63fd9beb4d6cda70c0976e168cdd4f1ceb056b918a83607bb41516ab397"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/npm/esbuild/LICENSE.md"
+        },
+        {
+          "name": "esresearch:use",
+          "value": "Build or CLI dependency, no standalone package shipped"
+        }
+      ],
+      "purl": "pkg:npm/%40esbuild/openharmony-arm64@0.28.2"
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:@esbuild/sunos-x64@0.28.2",
+      "name": "@esbuild/sunos-x64",
+      "version": "0.28.2",
+      "group": "npm",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "86353429e0f040280094dae3073ac1ee9310545b532e1c34a1a3617e4608b9e4"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/npm/esbuild/LICENSE.md"
+        },
+        {
+          "name": "esresearch:use",
+          "value": "Build or CLI dependency, no standalone package shipped"
+        }
+      ],
+      "purl": "pkg:npm/%40esbuild/sunos-x64@0.28.2"
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:@esbuild/win32-arm64@0.28.2",
+      "name": "@esbuild/win32-arm64",
+      "version": "0.28.2",
+      "group": "npm",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "b3cffeaa165134f7da679c8619266953afd5f41641a254615a57e757f67c7336"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/npm/esbuild/LICENSE.md"
+        },
+        {
+          "name": "esresearch:use",
+          "value": "Build or CLI dependency, no standalone package shipped"
+        }
+      ],
+      "purl": "pkg:npm/%40esbuild/win32-arm64@0.28.2"
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:@esbuild/win32-ia32@0.28.2",
+      "name": "@esbuild/win32-ia32",
+      "version": "0.28.2",
+      "group": "npm",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "e05a9b0cb0c9c6facfb02222d00064dd37baf5c1163f6c0eea936cb93f87a011"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/npm/esbuild/LICENSE.md"
+        },
+        {
+          "name": "esresearch:use",
+          "value": "Build or CLI dependency, no standalone package shipped"
+        }
+      ],
+      "purl": "pkg:npm/%40esbuild/win32-ia32@0.28.2"
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:@esbuild/win32-x64@0.28.2",
+      "name": "@esbuild/win32-x64",
+      "version": "0.28.2",
+      "group": "npm",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "7286c3611b6f1f4c4d9ec90adcbc478407ff0d28ead96567f361d53e67613e19"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/npm/esbuild/LICENSE.md"
+        },
+        {
+          "name": "esresearch:use",
+          "value": "Build or CLI dependency, no standalone package shipped"
+        }
+      ],
+      "purl": "pkg:npm/%40esbuild/win32-x64@0.28.2"
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:@rollup/rollup-android-arm-eabi@4.70.2",
+      "name": "@rollup/rollup-android-arm-eabi",
+      "version": "4.70.2",
+      "group": "npm",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "783cff61816db1953aec719b3778ddcd16d4b0230bed799439bd87aae5716cd8"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/npm/@rollup/rollup-android-arm-eabi/LICENSE.md"
+        },
+        {
+          "name": "esresearch:use",
+          "value": "Build or CLI dependency, no standalone package shipped"
+        }
+      ],
+      "purl": "pkg:npm/%40rollup/rollup-android-arm-eabi@4.70.2"
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:@rollup/rollup-android-arm64@4.70.2",
+      "name": "@rollup/rollup-android-arm64",
+      "version": "4.70.2",
+      "group": "npm",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "4de5e147f1fe6a2c0cd8d0dd389ed332b7c580e4700bfd694366a6402831aa32"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/npm/@rollup/rollup-android-arm64/LICENSE.md"
+        },
+        {
+          "name": "esresearch:use",
+          "value": "Build or CLI dependency, no standalone package shipped"
+        }
+      ],
+      "purl": "pkg:npm/%40rollup/rollup-android-arm64@4.70.2"
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:@rollup/rollup-android-x64@4.70.2",
+      "name": "@rollup/rollup-android-x64",
+      "version": "4.70.2",
+      "group": "npm",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "29093188423e4f68247933cb88c0d9c15d44a622189dd68daebaec92cbd37b8f"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/npm/@rollup/rollup-android-x64/LICENSE.md"
+        },
+        {
+          "name": "esresearch:use",
+          "value": "Build or CLI dependency, no standalone package shipped"
+        }
+      ],
+      "purl": "pkg:npm/%40rollup/rollup-android-x64@4.70.2"
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:@rollup/rollup-darwin-arm64@4.70.2",
+      "name": "@rollup/rollup-darwin-arm64",
+      "version": "4.70.2",
+      "group": "npm",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "7db8fe1645356a738eda607af7adf7d08278633b2644887ab6f9408890dab6ca"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/npm/@rollup/rollup-darwin-arm64/LICENSE.md"
+        },
+        {
+          "name": "esresearch:use",
+          "value": "Build or CLI dependency, no standalone package shipped"
+        }
+      ],
+      "purl": "pkg:npm/%40rollup/rollup-darwin-arm64@4.70.2"
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:@rollup/rollup-darwin-x64@4.70.2",
+      "name": "@rollup/rollup-darwin-x64",
+      "version": "4.70.2",
+      "group": "npm",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "fac5fb0909292d1ed2ef73913b8d6152933b742bbcff4d87369a4ee51702dd59"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/npm/@rollup/rollup-darwin-x64/LICENSE.md"
+        },
+        {
+          "name": "esresearch:use",
+          "value": "Build or CLI dependency, no standalone package shipped"
+        }
+      ],
+      "purl": "pkg:npm/%40rollup/rollup-darwin-x64@4.70.2"
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:@rollup/rollup-freebsd-arm64@4.70.2",
+      "name": "@rollup/rollup-freebsd-arm64",
+      "version": "4.70.2",
+      "group": "npm",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "ac9a52609e7d1fa45ceec3ea8f0e8c1890224c28acf407156940226b7dfec166"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/npm/@rollup/rollup-freebsd-arm64/LICENSE.md"
+        },
+        {
+          "name": "esresearch:use",
+          "value": "Build or CLI dependency, no standalone package shipped"
+        }
+      ],
+      "purl": "pkg:npm/%40rollup/rollup-freebsd-arm64@4.70.2"
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:@rollup/rollup-freebsd-x64@4.70.2",
+      "name": "@rollup/rollup-freebsd-x64",
+      "version": "4.70.2",
+      "group": "npm",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "7da09f900a5949b35540e82971aa7eefb0a82475ebcff0201dbd0d462b8fc47c"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/npm/@rollup/rollup-freebsd-x64/LICENSE.md"
+        },
+        {
+          "name": "esresearch:use",
+          "value": "Build or CLI dependency, no standalone package shipped"
+        }
+      ],
+      "purl": "pkg:npm/%40rollup/rollup-freebsd-x64@4.70.2"
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:@rollup/rollup-linux-arm-gnueabihf@4.70.2",
+      "name": "@rollup/rollup-linux-arm-gnueabihf",
+      "version": "4.70.2",
+      "group": "npm",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "6133f7e102cc6efaa9b14685e6c244488948ecabb55e5fd1085d950807aec7a3"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/npm/@rollup/rollup-linux-arm-gnueabihf/LICENSE.md"
+        },
+        {
+          "name": "esresearch:use",
+          "value": "Build or CLI dependency, no standalone package shipped"
+        }
+      ],
+      "purl": "pkg:npm/%40rollup/rollup-linux-arm-gnueabihf@4.70.2"
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:@rollup/rollup-linux-arm-musleabihf@4.70.2",
+      "name": "@rollup/rollup-linux-arm-musleabihf",
+      "version": "4.70.2",
+      "group": "npm",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "abd873d629f4d8c7463de64d097791c29ee7736c14340fa8abe073c7c1470ba5"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/npm/@rollup/rollup-linux-arm-musleabihf/LICENSE.md"
+        },
+        {
+          "name": "esresearch:use",
+          "value": "Build or CLI dependency, no standalone package shipped"
+        }
+      ],
+      "purl": "pkg:npm/%40rollup/rollup-linux-arm-musleabihf@4.70.2"
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:@rollup/rollup-linux-arm64-gnu@4.70.2",
+      "name": "@rollup/rollup-linux-arm64-gnu",
+      "version": "4.70.2",
+      "group": "npm",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "6fbf402de26015aa360ace85dc16542772aef8dc94f1863b3873722ded92ad37"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/npm/@rollup/rollup-linux-arm64-gnu/LICENSE.md"
+        },
+        {
+          "name": "esresearch:use",
+          "value": "Build or CLI dependency, no standalone package shipped"
+        }
+      ],
+      "purl": "pkg:npm/%40rollup/rollup-linux-arm64-gnu@4.70.2"
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:@rollup/rollup-linux-arm64-musl@4.70.2",
+      "name": "@rollup/rollup-linux-arm64-musl",
+      "version": "4.70.2",
+      "group": "npm",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "4a3ab2ee49bfacc83025fa28164387a848c9100a6b5567a1c35014c67a93cf56"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/npm/@rollup/rollup-linux-arm64-musl/LICENSE.md"
+        },
+        {
+          "name": "esresearch:use",
+          "value": "Build or CLI dependency, no standalone package shipped"
+        }
+      ],
+      "purl": "pkg:npm/%40rollup/rollup-linux-arm64-musl@4.70.2"
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:@rollup/rollup-linux-loong64-gnu@4.70.2",
+      "name": "@rollup/rollup-linux-loong64-gnu",
+      "version": "4.70.2",
+      "group": "npm",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "ef7f204ae835c10b5347d67872a8a9e6006867b7471c49aa1c7135ab9f7cccb4"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/npm/@rollup/rollup-linux-loong64-gnu/LICENSE.md"
+        },
+        {
+          "name": "esresearch:use",
+          "value": "Build or CLI dependency, no standalone package shipped"
+        }
+      ],
+      "purl": "pkg:npm/%40rollup/rollup-linux-loong64-gnu@4.70.2"
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:@rollup/rollup-linux-loong64-musl@4.70.2",
+      "name": "@rollup/rollup-linux-loong64-musl",
+      "version": "4.70.2",
+      "group": "npm",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "b905944b333ec62dc9bd7b294960f6ad0a7b3b2b6b935bba0ba302c5219e535a"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/npm/@rollup/rollup-linux-loong64-musl/LICENSE.md"
+        },
+        {
+          "name": "esresearch:use",
+          "value": "Build or CLI dependency, no standalone package shipped"
+        }
+      ],
+      "purl": "pkg:npm/%40rollup/rollup-linux-loong64-musl@4.70.2"
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:@rollup/rollup-linux-ppc64-gnu@4.70.2",
+      "name": "@rollup/rollup-linux-ppc64-gnu",
+      "version": "4.70.2",
+      "group": "npm",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "95c6ee3f76a312afea1e6cad232c95577f3cb0d206881b0f85eddc30bc5c2c7f"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/npm/@rollup/rollup-linux-ppc64-gnu/LICENSE.md"
+        },
+        {
+          "name": "esresearch:use",
+          "value": "Build or CLI dependency, no standalone package shipped"
+        }
+      ],
+      "purl": "pkg:npm/%40rollup/rollup-linux-ppc64-gnu@4.70.2"
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:@rollup/rollup-linux-ppc64-musl@4.70.2",
+      "name": "@rollup/rollup-linux-ppc64-musl",
+      "version": "4.70.2",
+      "group": "npm",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "ca502030c461f6d240220dc287915949a7e936105f628abb181bf53705d487fe"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/npm/@rollup/rollup-linux-ppc64-musl/LICENSE.md"
+        },
+        {
+          "name": "esresearch:use",
+          "value": "Build or CLI dependency, no standalone package shipped"
+        }
+      ],
+      "purl": "pkg:npm/%40rollup/rollup-linux-ppc64-musl@4.70.2"
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:@rollup/rollup-linux-riscv64-gnu@4.70.2",
+      "name": "@rollup/rollup-linux-riscv64-gnu",
+      "version": "4.70.2",
+      "group": "npm",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "9ba826c9958479d55b5abed784b9cf05d3a824abc091291108932b3c57c5916e"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/npm/@rollup/rollup-linux-riscv64-gnu/LICENSE.md"
+        },
+        {
+          "name": "esresearch:use",
+          "value": "Build or CLI dependency, no standalone package shipped"
+        }
+      ],
+      "purl": "pkg:npm/%40rollup/rollup-linux-riscv64-gnu@4.70.2"
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:@rollup/rollup-linux-riscv64-musl@4.70.2",
+      "name": "@rollup/rollup-linux-riscv64-musl",
+      "version": "4.70.2",
+      "group": "npm",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "185e02de031c90e5831b6171c2da5bd0f58a6ea33a65484457d224190cbc387e"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/npm/@rollup/rollup-linux-riscv64-musl/LICENSE.md"
+        },
+        {
+          "name": "esresearch:use",
+          "value": "Build or CLI dependency, no standalone package shipped"
+        }
+      ],
+      "purl": "pkg:npm/%40rollup/rollup-linux-riscv64-musl@4.70.2"
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:@rollup/rollup-linux-s390x-gnu@4.70.2",
+      "name": "@rollup/rollup-linux-s390x-gnu",
+      "version": "4.70.2",
+      "group": "npm",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "66cb5810a0a73b0452ffccc80de9e5b0f2c658822ef0c8bdf9e45fa9b768f2d2"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/npm/@rollup/rollup-linux-s390x-gnu/LICENSE.md"
+        },
+        {
+          "name": "esresearch:use",
+          "value": "Build or CLI dependency, no standalone package shipped"
+        }
+      ],
+      "purl": "pkg:npm/%40rollup/rollup-linux-s390x-gnu@4.70.2"
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:@rollup/rollup-linux-x64-gnu@4.70.2",
+      "name": "@rollup/rollup-linux-x64-gnu",
+      "version": "4.70.2",
+      "group": "npm",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "b5276e36b2d1424fe2337b48c7122d295cb89ed0711531e35b4c1bccbe4e9082"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/npm/@rollup/rollup-linux-x64-gnu/LICENSE.md"
+        },
+        {
+          "name": "esresearch:use",
+          "value": "Build or CLI dependency, no standalone package shipped"
+        }
+      ],
+      "purl": "pkg:npm/%40rollup/rollup-linux-x64-gnu@4.70.2"
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:@rollup/rollup-linux-x64-musl@4.70.2",
+      "name": "@rollup/rollup-linux-x64-musl",
+      "version": "4.70.2",
+      "group": "npm",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "7ea6235453467dfa02af1aba1dd795fa6fdb3a2233766caa1dbb7cdc066d371a"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/npm/@rollup/rollup-linux-x64-musl/LICENSE.md"
+        },
+        {
+          "name": "esresearch:use",
+          "value": "Build or CLI dependency, no standalone package shipped"
+        }
+      ],
+      "purl": "pkg:npm/%40rollup/rollup-linux-x64-musl@4.70.2"
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:@rollup/rollup-openbsd-x64@4.70.2",
+      "name": "@rollup/rollup-openbsd-x64",
+      "version": "4.70.2",
+      "group": "npm",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "d200f1cb8ebf10c4d5997515921215fbe34d20739a30f7f99165a248f4029021"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/npm/@rollup/rollup-openbsd-x64/LICENSE.md"
+        },
+        {
+          "name": "esresearch:use",
+          "value": "Build or CLI dependency, no standalone package shipped"
+        }
+      ],
+      "purl": "pkg:npm/%40rollup/rollup-openbsd-x64@4.70.2"
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:@rollup/rollup-openharmony-arm64@4.70.2",
+      "name": "@rollup/rollup-openharmony-arm64",
+      "version": "4.70.2",
+      "group": "npm",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "d02056fa3aae578473af12175cd6a4bbc2bc8623f3af984079306d186bf257fe"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/npm/@rollup/rollup-openharmony-arm64/LICENSE.md"
+        },
+        {
+          "name": "esresearch:use",
+          "value": "Build or CLI dependency, no standalone package shipped"
+        }
+      ],
+      "purl": "pkg:npm/%40rollup/rollup-openharmony-arm64@4.70.2"
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:@rollup/rollup-win32-arm64-msvc@4.70.2",
+      "name": "@rollup/rollup-win32-arm64-msvc",
+      "version": "4.70.2",
+      "group": "npm",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "308919dbb6b9fc07a2c8c19e9e96d8b8c351dcd7832dd3438604e92a10c9e93e"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/npm/@rollup/rollup-win32-arm64-msvc/LICENSE.md"
+        },
+        {
+          "name": "esresearch:use",
+          "value": "Build or CLI dependency, no standalone package shipped"
+        }
+      ],
+      "purl": "pkg:npm/%40rollup/rollup-win32-arm64-msvc@4.70.2"
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:@rollup/rollup-win32-ia32-msvc@4.70.2",
+      "name": "@rollup/rollup-win32-ia32-msvc",
+      "version": "4.70.2",
+      "group": "npm",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "0029fbc33c184339c4283634fc60342a67ac669a820f011b73392b96613eec52"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/npm/@rollup/rollup-win32-ia32-msvc/LICENSE.md"
+        },
+        {
+          "name": "esresearch:use",
+          "value": "Build or CLI dependency, no standalone package shipped"
+        }
+      ],
+      "purl": "pkg:npm/%40rollup/rollup-win32-ia32-msvc@4.70.2"
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:@rollup/rollup-win32-x64-gnu@4.70.2",
+      "name": "@rollup/rollup-win32-x64-gnu",
+      "version": "4.70.2",
+      "group": "npm",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "bd6380bc9debb784fec6cef9828c9dd2d23bdfaec9f851db00549cc143d052e7"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/npm/@rollup/rollup-win32-x64-gnu/LICENSE.md"
+        },
+        {
+          "name": "esresearch:use",
+          "value": "Build or CLI dependency, no standalone package shipped"
+        }
+      ],
+      "purl": "pkg:npm/%40rollup/rollup-win32-x64-gnu@4.70.2"
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:@rollup/rollup-win32-x64-msvc@4.70.2",
+      "name": "@rollup/rollup-win32-x64-msvc",
+      "version": "4.70.2",
+      "group": "npm",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "552292f765615538cf3082612ffaeff6d3c17cd9f51914cc194043cc56e15824"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/npm/@rollup/rollup-win32-x64-msvc/LICENSE.md"
+        },
+        {
+          "name": "esresearch:use",
+          "value": "Build or CLI dependency, no standalone package shipped"
+        }
+      ],
+      "purl": "pkg:npm/%40rollup/rollup-win32-x64-msvc@4.70.2"
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:@types/estree@1.0.11",
+      "name": "@types/estree",
+      "version": "1.0.11",
+      "group": "npm",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "7a36d18f2a13dec9bf6b2f51ddfdefc9f7e11478a9d651f08149277f74b76850"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/npm/@types/estree/estree/LICENSE"
+        },
+        {
+          "name": "esresearch:use",
+          "value": "Build or CLI dependency, no standalone package shipped"
+        }
+      ],
+      "purl": "pkg:npm/%40types/estree@1.0.11"
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:@types/katex@0.16.7",
+      "name": "@types/katex",
+      "version": "0.16.7",
+      "group": "npm",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "50b4fe6c42f3e27fc4d779d75a6abb41aac46207152a9a30fb176da2b8330b9b"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/npm/@types/katex/katex/LICENSE"
+        },
+        {
+          "name": "esresearch:use",
+          "value": "Build or CLI dependency, no standalone package shipped"
+        }
+      ],
+      "purl": "pkg:npm/%40types/katex@0.16.7"
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:@types/react@19.2.7",
+      "name": "@types/react",
+      "version": "19.2.7",
+      "group": "npm",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "3a377f0650bf9b34a4efd077f4279b92540d4cd8c77081adcf3e710e76cfb28b"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/npm/@types/react/react/LICENSE"
+        },
+        {
+          "name": "esresearch:use",
+          "value": "Build or CLI dependency, no standalone package shipped"
+        }
+      ],
+      "purl": "pkg:npm/%40types/react@19.2.7"
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:@types/react-dom@19.2.3",
+      "name": "@types/react-dom",
+      "version": "19.2.3",
+      "group": "npm",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "01766931e7f616e61d59ddaedfa23869e8d0df4641245d70ecbad2b415bf0d4b"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/npm/@types/react-dom/react-dom/LICENSE"
+        },
+        {
+          "name": "esresearch:use",
+          "value": "Build or CLI dependency, no standalone package shipped"
+        }
+      ],
+      "purl": "pkg:npm/%40types/react-dom@19.2.3"
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:commander@8.3.0",
+      "name": "commander",
+      "version": "8.3.0",
+      "group": "npm",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "1b38e65f9229a84060ca5d041a58e3bc1ea374da6d933f9060ca86a67949c10b"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/npm/commander/LICENSE"
+        },
+        {
+          "name": "esresearch:use",
+          "value": "Build or CLI dependency, no standalone package shipped"
+        }
+      ],
+      "purl": "pkg:npm/commander@8.3.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:csstype@3.2.4",
+      "name": "csstype",
+      "version": "3.2.4",
+      "group": "npm",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "398d2fefbbc0ccab66ae4d66b0398cc936f8c4647c06b7e6d423f0d2570e45fc"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/npm/csstype/LICENSE"
+        },
+        {
+          "name": "esresearch:use",
+          "value": "Build or CLI dependency, no standalone package shipped"
+        }
+      ],
+      "purl": "pkg:npm/csstype@3.2.4"
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:fdir@6.5.0",
+      "name": "fdir",
+      "version": "6.5.0",
+      "group": "npm",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "241ddcd9f31e2a1fca405326017dbb8333ce174198e887f0f96387c29f0d365e"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/npm/fdir/LICENSE"
+        },
+        {
+          "name": "esresearch:use",
+          "value": "Build or CLI dependency, no standalone package shipped"
+        }
+      ],
+      "purl": "pkg:npm/fdir@6.5.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:fsevents@2.3.3",
+      "name": "fsevents",
+      "version": "2.3.3",
+      "group": "npm",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "c77e7a5d5ff31dd7acea7c44d4a0455e0528cdacbd24a8cb6c82b66d239b587e"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/npm/fsevents/LICENSE"
+        },
+        {
+          "name": "esresearch:use",
+          "value": "Build or CLI dependency, no standalone package shipped"
+        }
+      ],
+      "purl": "pkg:npm/fsevents@2.3.3"
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:katex@0.18.2",
+      "name": "katex",
+      "version": "0.18.2",
+      "group": "npm",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "a71df261a7080b53a4be44ea1b40e8e73e84cdd5d3311239310568e76437c018"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/npm/katex/LICENSE"
+        },
+        {
+          "name": "esresearch:use",
+          "value": "Compiled frontend"
+        }
+      ],
+      "purl": "pkg:npm/katex@0.18.2"
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:nanoid@3.3.20",
+      "name": "nanoid",
+      "version": "3.3.20",
+      "group": "npm",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "5ae134779aa22c2c04b691d361bc1f3c004c354e81c7ee166ea1c6e848eedc4f"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/npm/nanoid/LICENSE"
+        },
+        {
+          "name": "esresearch:use",
+          "value": "Build or CLI dependency, no standalone package shipped"
+        }
+      ],
+      "purl": "pkg:npm/nanoid@3.3.20"
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:picocolors@1.1.1",
+      "name": "picocolors",
+      "version": "1.1.1",
+      "group": "npm",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "d3aedb2807967b7eb37fd11b03b7e3701e725af79c650d0812ff7213f8f882d9"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "ISC"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/npm/picocolors/LICENSE"
+        },
+        {
+          "name": "esresearch:use",
+          "value": "Build or CLI dependency, no standalone package shipped"
+        }
+      ],
+      "purl": "pkg:npm/picocolors@1.1.1"
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:picomatch@4.0.7",
+      "name": "picomatch",
+      "version": "4.0.7",
+      "group": "npm",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "697b463be3cdbd9ffc8f4194fd5019a69ddf95875fb703d78b2b115cc9e740a8"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/npm/picomatch/LICENSE"
+        },
+        {
+          "name": "esresearch:use",
+          "value": "Build or CLI dependency, no standalone package shipped"
+        }
+      ],
+      "purl": "pkg:npm/picomatch@4.0.7"
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:plotly.js-basic-dist-min@3.3.1",
+      "name": "plotly.js-basic-dist-min",
+      "version": "3.3.1",
+      "group": "npm",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "c20dac22605568169bce86875360b99f2844bb6cf33640f0a2584274a4550b19"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/npm/plotly.js-basic-dist-min/LICENSE"
+        },
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/npm/plotly.js-basic-dist-min/BUNDLED.txt"
+        },
+        {
+          "name": "esresearch:use",
+          "value": "Compiled frontend"
+        }
+      ],
+      "purl": "pkg:npm/plotly.js-basic-dist-min@3.3.1"
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:postcss@8.5.35",
+      "name": "postcss",
+      "version": "8.5.35",
+      "group": "npm",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "88b69910edc43c975539dd1ac66ba77d9210fac92e55024ff1f9ddb796f90ff0"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/npm/postcss/LICENSE"
+        },
+        {
+          "name": "esresearch:use",
+          "value": "Build or CLI dependency, no standalone package shipped"
+        }
+      ],
+      "purl": "pkg:npm/postcss@8.5.35"
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:react@19.2.3",
+      "name": "react",
+      "version": "19.2.3",
+      "group": "npm",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "546df22e736ccd4f4d496fe6f365257dde59421c5c5b4347528aeb8a7c74ae7b"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/npm/react/LICENSE"
+        },
+        {
+          "name": "esresearch:use",
+          "value": "Compiled frontend"
+        }
+      ],
+      "purl": "pkg:npm/react@19.2.3"
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:react-dom@19.2.3",
+      "name": "react-dom",
+      "version": "19.2.3",
+      "group": "npm",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "b549d1b35a00d1ea73d2f726e975b0c90ad44177a610557b43e0f1509e7aefd5"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/npm/react-dom/LICENSE"
+        },
+        {
+          "name": "esresearch:use",
+          "value": "Compiled frontend"
+        }
+      ],
+      "purl": "pkg:npm/react-dom@19.2.3"
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:rollup@4.70.2",
+      "name": "rollup",
+      "version": "4.70.2",
+      "group": "npm",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "717a9c2e3eb4dc84cd4e4584eee543978bf10d02cd792f94b1b9c053befa8c66"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/npm/rollup/LICENSE.md"
+        },
+        {
+          "name": "esresearch:use",
+          "value": "Build or CLI dependency, no standalone package shipped"
+        }
+      ],
+      "purl": "pkg:npm/rollup@4.70.2"
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:scheduler@0.27.0",
+      "name": "scheduler",
+      "version": "0.27.0",
+      "group": "npm",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "ab26ce35ce4032f04b78cfc5bbb4cfe13358e9fe7a5433a8aa6315c3debc5095"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/npm/scheduler/LICENSE"
+        },
+        {
+          "name": "esresearch:use",
+          "value": "Compiled frontend"
+        }
+      ],
+      "purl": "pkg:npm/scheduler@0.27.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:source-map-js@1.3.0",
+      "name": "source-map-js",
+      "version": "1.3.0",
+      "group": "npm",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "93b42c8ee33df072842141fa9218dbf264646db91290fba0cec6b4401aeee08d"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/npm/source-map-js/LICENSE"
+        },
+        {
+          "name": "esresearch:use",
+          "value": "Build or CLI dependency, no standalone package shipped"
+        }
+      ],
+      "purl": "pkg:npm/source-map-js@1.3.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:tinyglobby@0.2.17",
+      "name": "tinyglobby",
+      "version": "0.2.17",
+      "group": "npm",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "afb4afae9175f8b873ac13e1d21cea0997a0bcb40c3598613a834490058cb562"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/npm/tinyglobby/LICENSE"
+        },
+        {
+          "name": "esresearch:use",
+          "value": "Build or CLI dependency, no standalone package shipped"
+        }
+      ],
+      "purl": "pkg:npm/tinyglobby@0.2.17"
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:typescript@5.9.3",
+      "name": "typescript",
+      "version": "5.9.3",
+      "group": "npm",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "10e108c9cf7d5f2879053dff18515fb405abf2ccef63eaaf017d9c571687a1d3"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "Apache-2.0"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/npm/typescript/LICENSE.txt"
+        },
+        {
+          "name": "esresearch:use",
+          "value": "Build or CLI dependency, no standalone package shipped"
+        }
+      ],
+      "purl": "pkg:npm/typescript@5.9.3"
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:vite@7.3.8",
+      "name": "vite",
+      "version": "7.3.8",
+      "group": "npm",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "7d8597eab679d0833d9015f0f29ed145fe4fa1a956b7c80371f85bdd056362c3"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/npm/vite/LICENSE.md"
+        },
+        {
+          "name": "esresearch:use",
+          "value": "Build or CLI dependency, no standalone package shipped"
+        }
+      ],
+      "purl": "pkg:npm/vite@7.3.8"
+    },
+    {
+      "type": "file",
+      "bom-ref": "fonts:KaTeX_AMS-Regular@0.18.2",
+      "name": "KaTeX_AMS-Regular",
+      "version": "0.18.2",
+      "group": "fonts",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "68534840bcfdd2bffb6f0e8deb48684dd01e7f04ea2813267577afb906de1d13"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "OFL-1.1"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/KaTeX/OFL.txt"
+        },
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/KaTeX/KaTeX_AMS-Regular.txt"
+        },
+        {
+          "name": "esresearch:use",
+          "value": "Unmodified client fonts, retain reserved names, attribution and OFL"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "fonts:KaTeX_Caligraphic-Bold@0.18.2",
+      "name": "KaTeX_Caligraphic-Bold",
+      "version": "0.18.2",
+      "group": "fonts",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "07d8e303ce4fc12b4bb54f1004170dd190a1f3db45d400fe68060df3e0897268"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "OFL-1.1"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/KaTeX/OFL.txt"
+        },
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/KaTeX/KaTeX_Caligraphic-Bold.txt"
+        },
+        {
+          "name": "esresearch:use",
+          "value": "Unmodified client fonts, retain reserved names, attribution and OFL"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "fonts:KaTeX_Caligraphic-Regular@0.18.2",
+      "name": "KaTeX_Caligraphic-Regular",
+      "version": "0.18.2",
+      "group": "fonts",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "ed0b74372feefcbb9c0666b2e210da37b7e49fa7fbbf3eeb11db5f693dacfbb7"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "OFL-1.1"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/KaTeX/OFL.txt"
+        },
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/KaTeX/KaTeX_Caligraphic-Regular.txt"
+        },
+        {
+          "name": "esresearch:use",
+          "value": "Unmodified client fonts, retain reserved names, attribution and OFL"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "fonts:KaTeX_Fraktur-Bold@0.18.2",
+      "name": "KaTeX_Fraktur-Bold",
+      "version": "0.18.2",
+      "group": "fonts",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "9163df9c7122432e6495b4229fa9071cf9ae86a758ae5efc4924ec2e1a6dbce1"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "OFL-1.1"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/KaTeX/OFL.txt"
+        },
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/KaTeX/KaTeX_Fraktur-Bold.txt"
+        },
+        {
+          "name": "esresearch:use",
+          "value": "Unmodified client fonts, retain reserved names, attribution and OFL"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "fonts:KaTeX_Fraktur-Regular@0.18.2",
+      "name": "KaTeX_Fraktur-Regular",
+      "version": "0.18.2",
+      "group": "fonts",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "1e6f9579e90e2cac37f8f60a597c436e075c114385652b7cbeb0dec0421291b3"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "OFL-1.1"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/KaTeX/OFL.txt"
+        },
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/KaTeX/KaTeX_Fraktur-Regular.txt"
+        },
+        {
+          "name": "esresearch:use",
+          "value": "Unmodified client fonts, retain reserved names, attribution and OFL"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "fonts:KaTeX_Main-Bold@0.18.2",
+      "name": "KaTeX_Main-Bold",
+      "version": "0.18.2",
+      "group": "fonts",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "138ac28d1663b3037e9c5f52371fa5c63d8324f4a38d22cd573e6ea3a3fd0cf8"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "OFL-1.1"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/KaTeX/OFL.txt"
+        },
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/KaTeX/KaTeX_Main-Bold.txt"
+        },
+        {
+          "name": "esresearch:use",
+          "value": "Unmodified client fonts, retain reserved names, attribution and OFL"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "fonts:KaTeX_Main-BoldItalic@0.18.2",
+      "name": "KaTeX_Main-BoldItalic",
+      "version": "0.18.2",
+      "group": "fonts",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "70ee1f64a20f2048c21940ef46d0144fd215baa953ca69afd1e31e98544f708f"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "OFL-1.1"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/KaTeX/OFL.txt"
+        },
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/KaTeX/KaTeX_Main-BoldItalic.txt"
+        },
+        {
+          "name": "esresearch:use",
+          "value": "Unmodified client fonts, retain reserved names, attribution and OFL"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "fonts:KaTeX_Main-Italic@0.18.2",
+      "name": "KaTeX_Main-Italic",
+      "version": "0.18.2",
+      "group": "fonts",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "0d85ae7cc30f23790a7f1a58c4a112fdca8aae769b6ba11429af1d98b1b6cb3a"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "OFL-1.1"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/KaTeX/OFL.txt"
+        },
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/KaTeX/KaTeX_Main-Italic.txt"
+        },
+        {
+          "name": "esresearch:use",
+          "value": "Unmodified client fonts, retain reserved names, attribution and OFL"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "fonts:KaTeX_Main-Regular@0.18.2",
+      "name": "KaTeX_Main-Regular",
+      "version": "0.18.2",
+      "group": "fonts",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "d0332f52868370fd83ae7fa46470f90c8f2eab2fcf12bc4f88080b340c95a830"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "OFL-1.1"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/KaTeX/OFL.txt"
+        },
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/KaTeX/KaTeX_Main-Regular.txt"
+        },
+        {
+          "name": "esresearch:use",
+          "value": "Unmodified client fonts, retain reserved names, attribution and OFL"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "fonts:KaTeX_Math-BoldItalic@0.18.2",
+      "name": "KaTeX_Math-BoldItalic",
+      "version": "0.18.2",
+      "group": "fonts",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "f9377ab0271cda59af24bcffbd46a4d0c8a3572ffafdbb38de2ad5ea7b0d5ee5"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "OFL-1.1"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/KaTeX/OFL.txt"
+        },
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/KaTeX/KaTeX_Math-BoldItalic.txt"
+        },
+        {
+          "name": "esresearch:use",
+          "value": "Unmodified client fonts, retain reserved names, attribution and OFL"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "fonts:KaTeX_Math-Italic@0.18.2",
+      "name": "KaTeX_Math-Italic",
+      "version": "0.18.2",
+      "group": "fonts",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "08ce98e51b04d58945a301e639e02b6998af29fdfd61a7b8afdd07bbfc479d4a"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "OFL-1.1"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/KaTeX/OFL.txt"
+        },
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/KaTeX/KaTeX_Math-Italic.txt"
+        },
+        {
+          "name": "esresearch:use",
+          "value": "Unmodified client fonts, retain reserved names, attribution and OFL"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "fonts:KaTeX_SansSerif-Bold@0.18.2",
+      "name": "KaTeX_SansSerif-Bold",
+      "version": "0.18.2",
+      "group": "fonts",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "1ece03f79f95277d57dc7f6b435a74e1379b0d46104a8530286b60ff49369ea0"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "OFL-1.1"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/KaTeX/OFL.txt"
+        },
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/KaTeX/KaTeX_SansSerif-Bold.txt"
+        },
+        {
+          "name": "esresearch:use",
+          "value": "Unmodified client fonts, retain reserved names, attribution and OFL"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "fonts:KaTeX_SansSerif-Italic@0.18.2",
+      "name": "KaTeX_SansSerif-Italic",
+      "version": "0.18.2",
+      "group": "fonts",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "3931dd81faed86ba021bb2bbdc36f5bed9a38d6b4f4077aca59b265aa1b02083"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "OFL-1.1"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/KaTeX/OFL.txt"
+        },
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/KaTeX/KaTeX_SansSerif-Italic.txt"
+        },
+        {
+          "name": "esresearch:use",
+          "value": "Unmodified client fonts, retain reserved names, attribution and OFL"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "fonts:KaTeX_SansSerif-Regular@0.18.2",
+      "name": "KaTeX_SansSerif-Regular",
+      "version": "0.18.2",
+      "group": "fonts",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "f36ea897e19f4a2e571d1e900e4e3710e438deb05a842486045ba0a3e616a4ad"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "OFL-1.1"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/KaTeX/OFL.txt"
+        },
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/KaTeX/KaTeX_SansSerif-Regular.txt"
+        },
+        {
+          "name": "esresearch:use",
+          "value": "Unmodified client fonts, retain reserved names, attribution and OFL"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "fonts:KaTeX_Script-Regular@0.18.2",
+      "name": "KaTeX_Script-Regular",
+      "version": "0.18.2",
+      "group": "fonts",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "1c67f068fea8bb09bf099c088b1cf64bd27516a6e07f4684344873564bb66a67"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "OFL-1.1"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/KaTeX/OFL.txt"
+        },
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/KaTeX/KaTeX_Script-Regular.txt"
+        },
+        {
+          "name": "esresearch:use",
+          "value": "Unmodified client fonts, retain reserved names, attribution and OFL"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "fonts:KaTeX_Size1-Regular@0.18.2",
+      "name": "KaTeX_Size1-Regular",
+      "version": "0.18.2",
+      "group": "fonts",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "95b6d2f1a50173bfedb8c63e1d1c99b10427d0a4df4201cb44513b226951a22b"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "OFL-1.1"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/KaTeX/OFL.txt"
+        },
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/KaTeX/KaTeX_Size1-Regular.txt"
+        },
+        {
+          "name": "esresearch:use",
+          "value": "Unmodified client fonts, retain reserved names, attribution and OFL"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "fonts:KaTeX_Size2-Regular@0.18.2",
+      "name": "KaTeX_Size2-Regular",
+      "version": "0.18.2",
+      "group": "fonts",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "a6b2099fb555c60e3a0db3a08842ebf1d732c6eb4e4bf44913613bed4fc4e39b"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "OFL-1.1"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/KaTeX/OFL.txt"
+        },
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/KaTeX/KaTeX_Size2-Regular.txt"
+        },
+        {
+          "name": "esresearch:use",
+          "value": "Unmodified client fonts, retain reserved names, attribution and OFL"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "fonts:KaTeX_Size3-Regular@0.18.2",
+      "name": "KaTeX_Size3-Regular",
+      "version": "0.18.2",
+      "group": "fonts",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "500e04d54f0d51666332c9d2089aa803be22aa878eca539e59fa53c6e522b082"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "OFL-1.1"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/KaTeX/OFL.txt"
+        },
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/KaTeX/KaTeX_Size3-Regular.txt"
+        },
+        {
+          "name": "esresearch:use",
+          "value": "Unmodified client fonts, retain reserved names, attribution and OFL"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "fonts:KaTeX_Size4-Regular@0.18.2",
+      "name": "KaTeX_Size4-Regular",
+      "version": "0.18.2",
+      "group": "fonts",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "c647367d1dd4e162468717d020e1fc0f1dc5c26ebfdffbe55261713bf88c5877"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "OFL-1.1"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/KaTeX/OFL.txt"
+        },
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/KaTeX/KaTeX_Size4-Regular.txt"
+        },
+        {
+          "name": "esresearch:use",
+          "value": "Unmodified client fonts, retain reserved names, attribution and OFL"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "fonts:KaTeX_Typewriter-Regular@0.18.2",
+      "name": "KaTeX_Typewriter-Regular",
+      "version": "0.18.2",
+      "group": "fonts",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "f01f3e87d9c6a61c0c081ceb577abd864eb00a612f7ac1620dd6915fad2ef5aa"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "OFL-1.1"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/KaTeX/OFL.txt"
+        },
+        {
+          "name": "esresearch:notice",
+          "value": "ThirdParty/KaTeX/KaTeX_Typewriter-Regular.txt"
+        },
+        {
+          "name": "esresearch:use",
+          "value": "Unmodified client fonts, retain reserved names, attribution and OFL"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,178 @@
+.membrane .pad {
+  padding: 10px 12px;
+  overflow-wrap: anywhere;
+}
+.membrane .pad label {
+  display: block;
+  margin: 4px 0 9px;
+  font-size: 12px;
+  font-weight: 600;
+}
+.membrane .pad label :is(input, select) {
+  display: block;
+  width: 100%;
+  margin-top: 3px;
+  font-weight: 400;
+}
+.membrane .actions {
+  flex-wrap: wrap;
+  gap: 5px;
+  margin: 7px 0;
+}
+.membrane .actions button,
+.g2sources button {
+  font-size: 12px;
+  padding: 4px 6px;
+}
+.membrane .g2sources button {
+  width: 100%;
+  text-align: left;
+  white-space: normal;
+  margin: 3px 0;
+}
+.membrane code,
+.membrane .gMeta,
+.membrane p {
+  overflow-wrap: anywhere;
+}
+.membrane .picked td {
+  background: var(--selection, var(--strip));
+}
+.membrane .plate {
+  cursor: pointer;
+}
+.plate:focus-visible {
+  outline: 2px solid var(--focus);
+}
+.membrane .plate:hover path {
+  stroke-width: 3;
+}
+.membrane .lamina svg {
+  max-height: none;
+  min-width: 0;
+}
+.membrane .lamina {
+  overflow: auto;
+}
+.membrane .drawing text {
+  font-size: 15px;
+}
+.membrane .noStack {
+  padding: 65px 12px;
+  text-align: center;
+  color: var(--blue);
+}
+.membrane .gResults table {
+  width: 100%;
+}
+.membrane small {
+  color: var(--muted);
+}
+.membrane .gInspect input {
+  min-width: 0;
+}
+.membrane .gResults td {
+  max-width: 270px;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+.membrane .gResults td:nth-child(2) {
+  min-width: 85px;
+}
+.membrane .gReadings {
+  grid-template-columns: 2fr 1fr 1.2fr;
+  overflow-wrap: anywhere;
+}
+.membrane .gReadings b {
+  font-size: 14px;
+}
+.membrane .actions button {
+  max-width: 100%;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+.membrane .picked td {
+  background: var(--select);
+}
+.membrane .drawing {
+  overflow: auto;
+}
+.membrane .drawing svg {
+  min-width: 0;
+}
+.membrane .gNav > button {
+  padding-block: 10px;
+}
+.commands.g2tools {
+  flex-wrap: wrap;
+  height: auto;
+}
+.g2tools button {
+  font-size: 12px;
+  padding-inline: 6px;
+}
+.gArchive fieldset {
+  border: 0;
+  padding: 0;
+}
+.gArchive pre {
+  overflow-wrap: anywhere;
+}
+@media (max-width: 630px) {
+  .commands.g2tools {
+    flex-wrap: wrap;
+    padding: 4px;
+    gap: 3px;
+  }
+  .g2tools strong {
+    white-space: nowrap;
+  }
+  .g2tools button {
+    flex: none;
+    min-height: 25px;
+    padding: 3px;
+  }
+  .membrane .gReadings {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@container (max-width: 520px) {
+  .membrane .drawing text {
+    font-size: 17px;
+  }
+  .membrane .sheetTop {
+    font-size: 10px;
+  }
+  .membrane .gReadings > div:last-child {
+    grid-column: 1/-1;
+  }
+  .membrane .gReadings {
+    grid-template-columns: 1.3fr 1fr;
+  }
+}
+.membrane .gCanvas > .g2qual {
+  padding: 4px 0;
+  margin: 5px 0;
+}
+.membrane .gCanvas > .g2qual summary {
+  font-size: 12px;
+  color: var(--warn);
+}
+.membrane .g2proto {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 10px;
+}
+.membrane .g2proto button {
+  font-size: 12px;
+}
+.membrane .gReadings > div {
+  min-width: 0;
+}
+.membrane .gCanvas .tag {
+  font-size: 11px;
+}

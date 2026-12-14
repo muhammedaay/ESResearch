@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ESResearch 03C · Import 1.0.0",
+  "type": "object",
+  "properties": {
+    "version": {
+      "const": "1.0.0"
+    },
+    "rows": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 500,
+      "items": {
+        "$ref": "Experiments.schema.json"
+      }
+    }
+  },
+  "required": [
+    "version",
+    "rows"
+  ],
+  "additionalProperties": false
+}

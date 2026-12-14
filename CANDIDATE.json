@@ -1,0 +1,8 @@
+{
+  "application": "ESResearch",
+  "version": "1.0.0-rc.2",
+  "core": "0.1.1",
+  "commit": "8461433c2f8771143eef608a0e5aa50b0b9375e7",
+  "distribution": "RC2 pre-release staging; documentation and license overlay, runtime from original commit",
+  "original_source_zip_sha256": "f451460286cb52418eeaa3b54891560219465aaaeb5a74a24bcae58cea1e2cf9"
+}

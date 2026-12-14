@@ -1,0 +1,119 @@
+{
+  "schema_version": "1.0.0",
+  "id": "SYN-pressure",
+  "mode": "teaching",
+  "synthetic": true,
+  "requests": [
+    "M11.entry",
+    "M11.head",
+    "M11.ramp"
+  ],
+  "inputs": {
+    "wall_angle": {
+      "origin": "assumed",
+      "verification": "verified",
+      "source": "SYN-pressure-wall_angle",
+      "value": 110,
+      "kind": "wall_angle",
+      "unit": "deg",
+      "original": "110 deg",
+      "basis": "advancing_through_liquid"
+    },
+    "throat_radius": {
+      "origin": "assumed",
+      "verification": "verified",
+      "source": "SYN-pressure-throat_radius",
+      "value": 10,
+      "kind": "throat_radius",
+      "unit": "µm",
+      "original": "10 µm",
+      "basis": "connected_radius"
+    },
+    "surface_tension": {
+      "origin": "assumed",
+      "verification": "verified",
+      "source": "SYN-pressure-surface_tension",
+      "value": 0.072,
+      "kind": "surface_tension",
+      "unit": "N/m",
+      "original": "0.072 N/m",
+      "basis": "invading_liquid"
+    },
+    "liquid_density": {
+      "origin": "assumed",
+      "verification": "verified",
+      "source": "SYN-pressure-liquid_density",
+      "value": 1000,
+      "kind": "liquid_density",
+      "unit": "kg/m^3",
+      "original": "1000 kg/m^3",
+      "basis": "liquid"
+    },
+    "gravity": {
+      "origin": "assumed",
+      "verification": "verified",
+      "source": "SYN-pressure-gravity",
+      "value": 9.80665,
+      "kind": "gravity",
+      "unit": "m/s^2",
+      "original": "9.80665 m/s^2",
+      "basis": "acceleration"
+    },
+    "last_no": {
+      "origin": "assumed",
+      "verification": "verified",
+      "source": "SYN-pressure-last_no",
+      "value": 1,
+      "kind": "head",
+      "unit": "cm",
+      "original": "1 cm",
+      "basis": "above_datum"
+    },
+    "first_yes": {
+      "origin": "assumed",
+      "verification": "verified",
+      "source": "SYN-pressure-first_yes",
+      "value": 2,
+      "kind": "head",
+      "unit": "cm",
+      "original": "2 cm",
+      "basis": "above_datum"
+    },
+    "head": {
+      "origin": "assumed",
+      "verification": "verified",
+      "source": "SYN-pressure-head",
+      "value": 1,
+      "kind": "head",
+      "unit": "cm",
+      "original": "1 cm",
+      "basis": "above_datum"
+    },
+    "resolution": {
+      "origin": "assumed",
+      "verification": "verified",
+      "source": "SYN-pressure-resolution",
+      "value": 1,
+      "kind": "resolution",
+      "unit": "mm",
+      "original": "1 mm",
+      "basis": "head_resolution"
+    },
+    "dwell": {
+      "origin": "assumed",
+      "verification": "verified",
+      "source": "SYN-pressure-dwell",
+      "value": 5,
+      "kind": "dwell",
+      "unit": "s",
+      "original": "5 s",
+      "basis": "per_ramp_step"
+    },
+    "datum": {
+      "origin": "assumed",
+      "verification": "verified",
+      "source": "SYN-pressure-datum",
+      "value": "SYN-zero"
+    }
+  }
+}

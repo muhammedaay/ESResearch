@@ -1,0 +1,431 @@
+{
+  "version": "1.0.0",
+  "reviewDate": "2026-12-14",
+  "sources": [
+    {
+      "id": "poisson",
+      "authors": "G. Last, M. Penrose",
+      "year": 2017,
+      "title": "Lectures on the Poisson Process",
+      "venue": "Cambridge University Press",
+      "doi": null,
+      "url": "https://stoch.math.kit.edu/297.php",
+      "access": "KIT book record and indexed chapter 16 · Ch. 16, Eqs. 16.12–16.14 reported by independent review, primary locator pending local inspection",
+      "role": "Foundational",
+      "relation": "Adapt the void probability to independent capsule marks. No finite-box packing guarantee."
+    },
+    {
+      "id": "nets",
+      "authors": "S. F. F. Gibson",
+      "year": 1998,
+      "title": "Constrained elastic surface nets: Generating smooth surfaces from binary segmented data",
+      "venue": "MICCAI, LNCS 1496, 888–898",
+      "doi": "10.1007/BFb0056277",
+      "url": "https://doi.org/10.1007/BFb0056277",
+      "access": "Bibliographic index and abstract",
+      "role": "Related context",
+      "relation": "Dual cells inspire a display mesh. No elastic relaxation or copied algorithm."
+    },
+    {
+      "id": "filla",
+      "authors": "N. Filla, Y. Zhao, X. Wang",
+      "year": 2022,
+      "title": "A Tractable, Transferable, and Empirically Consistent Fibrous Biomaterial Model",
+      "venue": "Polymers 14, 4437",
+      "doi": "10.3390/polym14204437",
+      "url": "https://doi.org/10.3390/polym14204437",
+      "access": "Publisher indexed passages",
+      "role": "Related context",
+      "relation": "Stochastic fiber architecture. Their empirical construction is excluded."
+    },
+    {
+      "id": "mms",
+      "authors": "K. Salari, P. Knupp",
+      "year": 2000,
+      "title": "Code Verification by the Method of Manufactured Solutions",
+      "venue": "Sandia SAND2000-1444",
+      "doi": "10.2172/759450",
+      "url": "https://doi.org/10.2172/759450",
+      "access": "Sandia report metadata and abstract",
+      "role": "Adapted method",
+      "relation": "Manufactured fields check discretization. Our polynomial and masks are local choices."
+    },
+    {
+      "id": "wu",
+      "authors": "X. F. Wu, Y. Salkovskiy, Y. A. Dzenis",
+      "year": 2011,
+      "title": "Modeling of solvent evaporation from polymer jets in electrospinning",
+      "venue": "Applied Physics Letters 98, 223108",
+      "doi": "10.1063/1.3585148",
+      "url": "https://doi.org/10.1063/1.3585148",
+      "access": "Nebraska institutional abstract",
+      "role": "Related context",
+      "relation": "Radial solvent physics motivates the exclusion of gradients from the uniform parcel."
+    },
+    {
+      "id": "feng",
+      "authors": "J. J. Feng",
+      "year": 2002,
+      "title": "The stretching of an electrified non-Newtonian jet: A model for electrospinning",
+      "venue": "Physics of Fluids 14, 3912–3926",
+      "doi": "10.1063/1.1510664",
+      "url": "https://doi.org/10.1063/1.1510664",
+      "access": "AIP metadata and prior D2 primary PDF review, pp. 3913–3916, (7), (10)–(14), (16)–(17)",
+      "role": "Direct equations",
+      "relation": "Newtonian subset only. Log-radius reformulation and continuation are local. Inlet charge and downstream closure remain conditional."
+    },
+    {
+      "id": "wash",
+      "authors": "E. W. Washburn",
+      "year": 1921,
+      "title": "The Dynamics of Capillary Flow",
+      "venue": "Physical Review 17(3), 273–283",
+      "doi": "10.1103/PhysRev.17.273",
+      "url": "https://doi.org/10.1103/PhysRev.17.273",
+      "access": "APS abstract",
+      "role": "Foundational",
+      "relation": "Uniform horizontal limit. Segment changes, access and finite supply are project extensions."
+    },
+    {
+      "id": "tau",
+      "authors": "S. J. Cooper, A. Bertei, P. R. Shearing, J. A. Kilner, N. P. Brandon",
+      "year": 2016,
+      "title": "TauFactor: An open-source application for calculating tortuosity factors from tomographic data",
+      "venue": "SoftwareX 5, 203–210",
+      "doi": "10.1016/j.softx.2016.09.002",
+      "url": "https://doi.org/10.1016/j.softx.2016.09.002",
+      "access": "Publisher abstract and indexed manuscript · Eqs. 1, 3 and 7 reported by independent review, primary locator pending local inspection",
+      "role": "Adapted method",
+      "relation": "Voxel diffusion and transport tortuosity. Independent solver and boundary implementation."
+    },
+    {
+      "id": "nist-flow",
+      "authors": "D. P. Bentz, N. S. Martys",
+      "year": 2007,
+      "title": "A Stokes Permeability Solver for Three-Dimensional Porous Media",
+      "venue": "NISTIR 7416",
+      "doi": "10.6028/NIST.IR.7416",
+      "url": "https://doi.org/10.6028/NIST.IR.7416",
+      "access": "NIST report abstract · Eqs. 1, 2 and 6 reported by independent review, primary locator pending local inspection",
+      "role": "Related context",
+      "relation": "Stokes permeability on digitized media. No claim of identical discretization or reservoirs."
+    },
+    {
+      "id": "minres",
+      "authors": "C. C. Paige, M. A. Saunders",
+      "year": 1975,
+      "title": "Solution of Sparse Indefinite Systems of Linear Equations",
+      "venue": "SIAM Journal on Numerical Analysis 12(4), 617–629",
+      "doi": "10.1137/0712047",
+      "url": "https://doi.org/10.1137/0712047",
+      "access": "SIAM metadata and Stanford SOL overview",
+      "role": "Adapted method",
+      "relation": "Symmetric indefinite linear solve. Local scaling and residual checks require separate verification."
+    },
+    {
+      "id": "stats",
+      "authors": "N. A. Heckert, J. J. Filliben, C. M. Croarkin, B. Hembree, W. F. Guthrie, P. Tobias, J. Prinz",
+      "year": 2002,
+      "title": "NIST/SEMATECH e-Handbook of Statistical Methods",
+      "venue": "NIST Handbook 151",
+      "doi": null,
+      "url": "https://itl.nist.gov/div898/handbook/pmd/section1/pmd143.htm",
+      "access": "NIST handbook record and indexed §4.1.4.3",
+      "role": "Foundational",
+      "relation": "Section 4.1.4.3 is a conceptual WLS overview. The bounded transformations, normal equations and holdout rules here are project derivations."
+    },
+    {
+      "id": "gum",
+      "authors": "Joint Committee for Guides in Metrology",
+      "year": 2008,
+      "title": "Evaluation of measurement data — Supplement 1 to the Guide to the expression of uncertainty in measurement — Propagation of distributions using a Monte Carlo method",
+      "venue": "JCGM 101:2008",
+      "doi": "10.59161/jcgm101-2008",
+      "url": "https://doi.org/10.59161/jcgm101-2008",
+      "access": "BIPM record and indexed passages",
+      "role": "Foundational",
+      "relation": "Monte Carlo propagation only. Choice of input laws and sample size is conditional and carries no coverage guarantee."
+    },
+    {
+      "id": "gum-linear",
+      "authors": "Joint Committee for Guides in Metrology",
+      "year": 2008,
+      "title": "Evaluation of measurement data — Guide to the expression of uncertainty in measurement",
+      "venue": "JCGM 100:2008(E)",
+      "doi": "10.59161/JCGM100-2008E",
+      "url": "https://doi.org/10.59161/JCGM100-2008E",
+      "access": "BIPM primary PDF, §§5.1–5.2, Eqs. (10) and (13)",
+      "role": "Foundational",
+      "relation": "First-order propagation with sensitivity coefficients. Correlated inputs contribute cross terms."
+    }
+  ],
+  "studies": [
+    {
+      "id": "S1.morphology",
+      "name": "Poisson fiber morphology",
+      "equation": "\\epsilon=\\exp[-\\lambda\\,E(\\pi r^2L+4\\pi r^3/3)]",
+      "symbols": "Radius r and axial length L in m, intensity λ in m⁻³. The no-hit probability of a point gives expected void fraction ε.",
+      "method": "Independent straight overlapping capsules. Supply positive lengths and a seeded orientation law. PCG64 samples a padded domain. Voxel centers classify the union.",
+      "limits": "Finite void fraction fluctuates. Six-face connectivity and a visual surface cannot establish permeability. Reduce grid size on budget refusal.",
+      "verification": [
+        "morph_test.py",
+        "smooth_test.py"
+      ],
+      "sources": [
+        "poisson",
+        "nets",
+        "filla"
+      ]
+    },
+    {
+      "id": "S2.plates",
+      "name": "Parallel plates",
+      "equation": "\\nabla\\cdot(\\varepsilon\\nabla\\phi)=0,\\quad E_z=-\\Delta\\phi/H",
+      "symbols": "Uniform positive permittivity ε, potential φ in V, separation H in m. A linear axial solution gives field in V/m.",
+      "method": "No space charge. Grounded collector, insulated rim. Integrate axisymmetric flux over each cell and solve with Jacobi PCG.",
+      "limits": "Use the signed plate result as a check. A failed residual check withholds the field. No space-charge coupling.",
+      "verification": [
+        "field_test.py"
+      ],
+      "sources": [
+        "mms",
+        "gradient"
+      ]
+    },
+    {
+      "id": "S2.rod",
+      "name": "Rounded electrode",
+      "equation": "\\partial_r(r\\partial_r\\phi)+r\\partial_{zz}\\phi=0,\\quad\\mathbf E=-\\nabla\\phi",
+      "symbols": "Radial r and axial z in m. Divide out constant permittivity. Potential φ in V gives field in V/m.",
+      "method": "Enclosed fixed rod, grounded exterior, positive gap. Center mask with ≥4 cells per radius and ≥8 per gap. Finite volumes with half-cell Dirichlet flux and PCG.",
+      "limits": "Compare a fixed probe across grids. Staircase corners and enclosure affect local fields. A small residual cannot qualify a physical peak.",
+      "verification": [
+        "field_test.py"
+      ],
+      "sources": [
+        "mms",
+        "gradient"
+      ]
+    },
+    {
+      "id": "S3.mass",
+      "name": "Dry mass continuity",
+      "equation": "Qc=\\rho u\\pi d^2/4",
+      "symbols": "Flow Q in m³/s times dry solids c in kg/m³ equals density ρ in kg/m³ times speed u in m/s and cross-section. Solve for d in m.",
+      "method": "One dense circular strand, positive independent speed and complete delivery. Use final feed concentration. Positive square root and logarithmic sensitivities.",
+      "limits": "Missing speed blocks the estimate. No collector-speed substitution or measured diameter.",
+      "verification": [
+        "fiber_test.py"
+      ],
+      "sources": [
+        "delivery",
+        "xue-2019"
+      ]
+    },
+    {
+      "id": "S3.wet",
+      "name": "Wet-to-dry conversion",
+      "equation": "d_d=d_w\\sqrt{f}",
+      "symbols": "Wet and dry diameters in m. Equate solid volume fraction f times wet area to dry area at fixed length.",
+      "method": "Same-state 0 < f ≤ 1, circular dense solid, no axial change, complete solvent removal. Closed-form conversion.",
+      "limits": "Requires independent wet geometry and volume fraction. The relative wet-jet card remains attribution only. Absolute Fridrikh route deferred. Primary visual check of Eq. 3 is pending.",
+      "verification": [
+        "fiber_test.py"
+      ],
+      "sources": [
+        "fridrikh-2003"
+      ]
+    },
+    {
+      "id": "S3.jet",
+      "name": "Prescribed jet evolution",
+      "equation": "s=e^{at},\\quad v=f_0+(1-f_0)e^{-kt},\\quad d=d_0\\sqrt{v/s}",
+      "symbols": "Stretch s and relative volume v follow constant strain a and solvent loss k in s⁻¹ for time t in s. Initial polymer fraction f₀ and diameter d₀ in m determine area.",
+      "method": "Uniform circular section, additive volumes, prescribed nonnegative rates. Evaluate exact exponentials on 2–501 times. Both rate-time products ≤40.",
+      "limits": "No predicted evaporation, instability or drying endpoint. Fixed-length dry equivalent needs explicit transfer.",
+      "verification": [
+        "evolution_test.py"
+      ],
+      "sources": [
+        "wu"
+      ]
+    },
+    {
+      "id": "S3.charged",
+      "name": "Straight charged jet",
+      "equation": "\\pi R^2v=Q,\\qquad \\pi R^2 KE+2\\pi Rv\\sigma=I",
+      "symbols": "Radius R in m, speed v in m/s, conductivity K in S/m, field E in V/m, charge σ in C/m², Q in m³/s and I in A. Eliminate v and split bulk and convected current.",
+      "method": "Steady Newtonian, slender, axisymmetric, no evaporation. Independent true current, inlet radius, charge, span and imposed field. Solve momentum and line-charge closure by scaled collocation and continuation.",
+      "limits": "Reject unresolved branches. Feng benchmark inlet slope near 3.5 challenges slenderness even when converged. No bending or dry conversion.",
+      "verification": [
+        "charged_test.py"
+      ],
+      "sources": [
+        "feng",
+        "bhattacharjee-2010"
+      ]
+    },
+    {
+      "id": "S4.channel",
+      "name": "Ideal layered capillary",
+      "equation": "p_c=-2\\gamma\\cos\\theta/r,\\quad t=\\frac{8\\mu(sx+x^2/2)}{r^2(\\Delta p-p_c)}",
+      "symbols": "Pressure in Pa, tension γ in N/m, internal angle θ, viscosity μ in Pa s. Integrate tube resistance over x beyond filled s at fixed radius r, lengths in m.",
+      "method": "Horizontal vented tube, Newtonian creeping flow and no slip. Advance segment by segment at positive net drive. Reverse order only.",
+      "limits": "A nonpositive drive blocks. A window censors arrival. Singular initial speed, no inertia, gravity, retreat or diode inference.",
+      "verification": [
+        "capillary_test.py"
+      ],
+      "sources": [
+        "wash",
+        "contact-force"
+      ]
+    },
+    {
+      "id": "S4.diffusion",
+      "name": "Saturated pore diffusion",
+      "equation": "\\nabla\\cdot(D_0\\nabla C)=0,\\quad D_{eff}/D_0=FN/N_\\perp",
+      "symbols": "D₀ in m²/s, concentration C in mol/m³. Sum dimensionless outlet flux F over N⊥ gross transverse cells along N axial cells.",
+      "method": "Frozen S1 mask, neutral dilute tracer, no advection. Six-face flux balance on spanning pores, half-cell reservoirs and matrix-free PCG.",
+      "limits": "Isolated concentration undefined. Zero spanning flux leaves tortuosity undefined. No flow or hydraulic inference. Reduce to ≤262144 cells.",
+      "verification": [
+        "diffusion_test.py"
+      ],
+      "sources": [
+        "tau"
+      ]
+    },
+    {
+      "id": "S4.hydraulic",
+      "name": "Saturated hydraulic flow",
+      "equation": "-\\mu\\Delta u+\\nabla p=0,\\quad\\nabla\\cdot u=0,\\quad K=\\mu QL/(A\\Delta p)",
+      "symbols": "Speed u in m/s, pressure p in Pa, viscosity μ in Pa s. Use signed integrated flow Q in m³/s over length L in m and gross area A in m² for apparent K in m².",
+      "method": "Steady incompressible creeping liquid. No slip, open reservoir normal loads. Frozen S1 mask, staggered MAC grid and MINRES. ≤64 per axis and 131072 cells.",
+      "limits": "Finite ROI only. Zero drive leaves K undefined. Inertia unknown without density. Residual convergence does not measure grid error or establish a tensor.",
+      "verification": [
+        "hydraulic_test.py",
+        "mac_test.py"
+      ],
+      "sources": [
+        "nist-flow",
+        "minres"
+      ]
+    },
+    {
+      "id": "S4.janus",
+      "name": "Finite droplet and Janus paths",
+      "equation": "p_d=\\frac{4\\gamma H}{a^2+H^2},\\quad q=\\frac{\\pi r^4[p_d-p_c]_+}{8\\mu(\\ell+x)}",
+      "symbols": "Pinned radius a, height H ≤ a, primed access ℓ, tube radius r and front x in m. Tension γ in N/m, viscosity μ in Pa s. Subtract filled volume from initial cap and invert for H. q in m³/s per tube.",
+      "method": "Vented independent paths share one cap. Same through segments reversed, face-specific stores. DOP853 integrates resistance coordinate with event restarts.",
+      "limits": "Blocked at start, pinned after advance, cutoff at retained fraction, window censored. First internal arrival ends the run. No outlet flux. Check Re, Ca and Bo.",
+      "verification": [
+        "janus_test.py"
+      ],
+      "sources": [
+        "wash",
+        "li-2023",
+        "contact-force"
+      ]
+    },
+    {
+      "id": "S4.aperture",
+      "name": "Pinned circular aperture",
+      "equation": "p=\\frac{4\\gamma s}{b^2+s^2},\\quad V_s=\\pi s(3b^2+s^2)/6",
+      "symbols": "A spherical cap with radius b and sag s in m gives curvature p/γ in m⁻¹ for pressure p in Pa and tension γ in N/m. Compare volume in m³ at the requested gap.",
+      "method": "Fixed circular rim, positive radius, minor cap. Use stable quadratic inversion and independent pinning and inventory checks.",
+      "limits": "Above 2γ/b no minor solution. Unknown pinning stays conditional. Geometry cannot predict entry or activate a path.",
+      "verification": [
+        "janus_test.py"
+      ],
+      "sources": [
+        "li-2023",
+        "contact-force"
+      ]
+    },
+    {
+      "id": "Cal.explore",
+      "name": "Parameter exploration",
+      "equation": "y_i=f(x_i;\\theta)",
+      "symbols": "Evaluate the selected original SI card at hypothetical input sets xᵢ and parameter θ. Output y uses the card unit.",
+      "method": "One or two bounded sweep axes. Hold all other inputs fixed. Evaluate each permitted point independently.",
+      "limits": "Invalid points remain unavailable. Sweeps cannot estimate experimental response.",
+      "verification": [
+        "cal_test.py"
+      ],
+      "sources": [
+        "stats"
+      ]
+    },
+    {
+      "id": "Cal.sensitivity",
+      "name": "Local sensitivity",
+      "equation": "J_i=\\partial f/\\partial x_i,\\quad S_i=J_i x_i/y",
+      "symbols": "Differentiate the chosen card in SI. J has output per input units. Dimensionless S scales by nonzero output y.",
+      "method": "Local differentiability, radians for angles. Analytic derivatives at the applied scenario.",
+      "limits": "Zero response can invalidate normalization. A local derivative cannot establish global importance.",
+      "verification": [
+        "cal_test.py"
+      ],
+      "sources": [
+        "gum-linear"
+      ]
+    },
+    {
+      "id": "Cal.identifiability",
+      "name": "Identifiability",
+      "equation": "I=\\lVert L^{-1}x\\rVert^2",
+      "symbols": "For design column x and covariance factor L, whiten to measure information in inverse squared transformed-parameter units.",
+      "method": "Inspect products and ratios in the selected card. For a single coefficient, sum squared whitened entries. Identity for ordinary least squares.",
+      "limits": "Zero column gives no information. A ridge cannot separate jointly unknown parameters. A bounded endpoint cannot establish uniqueness of the physical explanation.",
+      "verification": [
+        "cal_test.py"
+      ],
+      "sources": [
+        "stats"
+      ]
+    },
+    {
+      "id": "Cal.fit",
+      "name": "Estimation · OLS / WLS / GLS",
+      "equation": "\\hat b=\\frac{(L^{-1}x)^T(L^{-1}y)}{\\lVert L^{-1}x\\rVert^2}",
+      "symbols": "Use the card-specific transformed response y and design x. Differentiate the squared residual norm. b has response per design units.",
+      "method": "One unknown, exact rows, fixed plan. Identity, diagonal uncertainty or Cholesky whitening. Scale column, enforce physical bounds and invert the parameter transform.",
+      "limits": "Reject singular covariance and unidentified designs. Boundary or degeneracy can prevent inference. No universal error law.",
+      "verification": [
+        "cal_test.py"
+      ],
+      "sources": [
+        "stats"
+      ]
+    },
+    {
+      "id": "Cal.uncertainty",
+      "name": "Propagation and Monte Carlo",
+      "equation": "u_y^2=J\\Sigma J^T",
+      "symbols": "Linearize the card and contract Jacobian J with SI input covariance Σ. Standard uncertainty uᵧ has output units.",
+      "method": "Declare covariance or independent uncertainties. Use the selected law and seed for repeated card evaluation or local linear propagation.",
+      "limits": "Check rejected draws and domain effects. Conditional spread excludes model discrepancy and future measurement error. Monte Carlo summaries are conditional on valid draws. No coverage guarantee.",
+      "verification": [
+        "cal_test.py"
+      ],
+      "sources": [
+        "gum-linear",
+        "gum"
+      ]
+    },
+    {
+      "id": "Cal.assessment",
+      "name": "Independent assessment",
+      "equation": "e_i=\\hat y_i-y_i,\\quad RMSE=\\sqrt{\\sum e_i^2/n}",
+      "symbols": "For n exact holdout rows subtract the observed value from prediction. Bias, MAE and RMSE use the response unit.",
+      "method": "Freeze training plan and estimate first. Require separate holdout declaration and identity screening. Evaluate frozen predictions only.",
+      "limits": "For intervals evaluate compatibility including open bounds. No invented event times. Data separation cannot prove independence or validation.",
+      "verification": [
+        "cal_test.py"
+      ],
+      "sources": [
+        "stats"
+      ]
+    }
+  ],
+  "revision": "1.0.1"
+}

@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.0.0",
+  "id": "SYN-solution",
+  "mode": "teaching",
+  "synthetic": true,
+  "requests": [
+    "M01.wt",
+    "M01.wv"
+  ],
+  "inputs": {
+    "polymer_mass": {
+      "origin": "assumed",
+      "verification": "verified",
+      "source": "SYN-solution-polymer_mass",
+      "value": 0.6,
+      "kind": "polymer_mass",
+      "unit": "g",
+      "original": "0.6 g",
+      "basis": "dry_charged_polymer"
+    },
+    "component.solvent": {
+      "origin": "assumed",
+      "verification": "verified",
+      "source": "SYN-solution-component.solvent",
+      "value": 3.4,
+      "kind": "component_mass",
+      "unit": "g",
+      "original": "3.4 g",
+      "basis": "other_charged_component"
+    },
+    "final_volume": {
+      "origin": "assumed",
+      "verification": "verified",
+      "source": "SYN-solution-final_volume",
+      "value": 5,
+      "kind": "final_volume",
+      "unit": "mL",
+      "original": "5 mL",
+      "basis": "final_solution"
+    },
+    "complete_inventory": {
+      "origin": "assumed",
+      "verification": "verified",
+      "source": "SYN-solution-complete_inventory",
+      "value": true
+    },
+    "closed_charge": {
+      "origin": "assumed",
+      "verification": "verified",
+      "source": "SYN-solution-closed_charge",
+      "value": true
+    },
+    "full_retention": {
+      "origin": "assumed",
+      "verification": "verified",
+      "source": "SYN-solution-full_retention",
+      "value": true
+    }
+  }
+}

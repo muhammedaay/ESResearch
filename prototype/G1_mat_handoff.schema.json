@@ -1,0 +1,310 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "contract",
+    "version",
+    "synthetic",
+    "mode",
+    "workflow",
+    "workflow_digest",
+    "scenario",
+    "revision",
+    "lot",
+    "batch",
+    "run",
+    "mat",
+    "evidence",
+    "records",
+    "limitations"
+  ],
+  "properties": {
+    "contract": {
+      "const": "G1_mat_handoff"
+    },
+    "version": {
+      "const": "1.0.0"
+    },
+    "synthetic": {
+      "const": true
+    },
+    "mode": {
+      "enum": [
+        "teaching",
+        "research"
+      ]
+    },
+    "workflow": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{8}(-[a-f0-9]{4}){3}-[a-f0-9]{12}$"
+    },
+    "workflow_digest": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "scenario": {
+      "type": "string",
+      "pattern": "^SYN-[a-zA-Z0-9_-]{1,48}$"
+    },
+    "revision": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "lot": {
+      "type": "string",
+      "pattern": "^SYN-[a-zA-Z0-9_-]{1,48}$"
+    },
+    "batch": {
+      "type": "string",
+      "pattern": "^SYN-[a-zA-Z0-9_-]{1,48}$"
+    },
+    "run": {
+      "type": "string",
+      "pattern": "^SYN-[a-zA-Z0-9_-]{1,48}$"
+    },
+    "mat": {
+      "type": "string",
+      "pattern": "^SYN-[a-zA-Z0-9_-]{1,48}$"
+    },
+    "evidence": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "material",
+        "area",
+        "dry_mass",
+        "conditioned",
+        "mat_present",
+        "thickness",
+        "solid_density",
+        "void_fraction",
+        "gauge_load",
+        "support_id",
+        "sem_diameter",
+        "orientation"
+      ],
+      "properties": {
+        "material": {
+          "$ref": "#/$defs/evidence"
+        },
+        "area": {
+          "$ref": "#/$defs/evidence"
+        },
+        "dry_mass": {
+          "$ref": "#/$defs/evidence"
+        },
+        "conditioned": {
+          "$ref": "#/$defs/evidence"
+        },
+        "mat_present": {
+          "$ref": "#/$defs/evidence"
+        },
+        "thickness": {
+          "$ref": "#/$defs/evidence"
+        },
+        "solid_density": {
+          "$ref": "#/$defs/evidence"
+        },
+        "void_fraction": {
+          "$ref": "#/$defs/evidence"
+        },
+        "gauge_load": {
+          "$ref": "#/$defs/evidence"
+        },
+        "support_id": {
+          "$ref": "#/$defs/evidence"
+        },
+        "sem_diameter": {
+          "$ref": "#/$defs/evidence"
+        },
+        "orientation": {
+          "$ref": "#/$defs/evidence"
+        }
+      }
+    },
+    "records": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "M07.predicted_mass",
+        "M07.weighed_mass",
+        "M07.predicted_basis",
+        "M07.basis",
+        "M07.thickness",
+        "M08.void"
+      ],
+      "properties": {
+        "M07.predicted_mass": {
+          "$ref": "#/$defs/record"
+        },
+        "M07.weighed_mass": {
+          "$ref": "#/$defs/record"
+        },
+        "M07.predicted_basis": {
+          "$ref": "#/$defs/record"
+        },
+        "M07.basis": {
+          "$ref": "#/$defs/record"
+        },
+        "M07.thickness": {
+          "$ref": "#/$defs/record"
+        },
+        "M08.void": {
+          "$ref": "#/$defs/record"
+        }
+      }
+    },
+    "limitations": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  },
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$defs": {
+    "evidence": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "state",
+        "entry",
+        "transfer"
+      ],
+      "properties": {
+        "state": {
+          "enum": [
+            "unavailable",
+            "supplied"
+          ]
+        },
+        "entry": {
+          "anyOf": [
+            {
+              "type": "object",
+              "required": [
+                "source",
+                "origin",
+                "verification",
+                "value"
+              ],
+              "properties": {
+                "origin": {
+                  "enum": [
+                    "observed",
+                    "assumed",
+                    "literature",
+                    "design",
+                    "reported",
+                    "simulated",
+                    "derived"
+                  ]
+                },
+                "verification": {
+                  "enum": [
+                    "verified",
+                    "provisional",
+                    "disputed",
+                    "unknown",
+                    "not_reported",
+                    "below_detection",
+                    "not_applicable",
+                    "invalid"
+                  ]
+                },
+                "source": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "ancestors": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  },
+                  "uniqueItems": true
+                }
+              }
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "transfer": {
+          "type": [
+            "object",
+            "null"
+          ]
+        }
+      },
+      "if": {
+        "properties": {
+          "state": {
+            "const": "supplied"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "entry": {
+            "type": "object",
+            "properties": {
+              "value": {
+                "not": {
+                  "type": "null"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "record": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "run_id",
+        "input_sha256",
+        "science_sha256",
+        "record_sha256",
+        "output"
+      ],
+      "properties": {
+        "run_id": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{8}(-[a-f0-9]{4}){3}-[a-f0-9]{12}$"
+        },
+        "input_sha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "science_sha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "record_sha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "output": {
+          "type": "object",
+          "required": [
+            "model",
+            "value",
+            "unit",
+            "support",
+            "availability",
+            "dependencies",
+            "calibration",
+            "evidence_class",
+            "limitations",
+            "warnings",
+            "qualifiers",
+            "reason"
+          ]
+        }
+      }
+    }
+  },
+  "description": "Read-only synthetic mat envelope. Entry semantics and measurement gates remain governed by the core contract. Supplied describes raw data only. Transfers never qualify as observations."
+}

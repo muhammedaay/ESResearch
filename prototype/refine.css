@@ -1,0 +1,224 @@
+.app .read06,
+.app .confirm06 {
+  box-sizing: border-box;
+  background: var(--panel);
+  color: var(--ink);
+  border: 1px solid var(--edge);
+  box-shadow: 0 16px 54px #0004;
+  font:
+    13px/1.55 -apple-system,
+    BlinkMacSystemFont,
+    sans-serif;
+  overflow: auto;
+  text-align: left;
+  white-space: normal;
+}
+.app .read06 {
+  position: fixed;
+  z-index: 70;
+  inset: 70px 10px 12px auto;
+  width: min(510px, 96vw);
+  padding: 0 17px 18px;
+  border-radius: 8px;
+}
+.readnav,
+.confirm06 footer {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  justify-content: flex-end;
+  background: var(--panel);
+  padding: 12px 0;
+  border-bottom: 1px solid var(--line);
+}
+.readnav {
+  position: sticky;
+  top: 0;
+  z-index: 3;
+  margin-bottom: 14px;
+}
+.readnav select {
+  flex: 1;
+  min-width: 0;
+}
+.app .read06 h2,
+.app .confirm06 h2 {
+  font-size: 18px;
+  margin: 6px 0;
+}
+.app .read06 h3 {
+  font-size: 14px;
+  margin: 13px 0 4px;
+  color: var(--blue);
+}
+.app .read06 p,
+.app .confirm06 p {
+  margin: 7px 0;
+  line-height: 1.55;
+  font-size: 13px;
+}
+.app .read06 small,
+.app .confirm06 small {
+  font-size: 11.5px;
+  color: var(--blue);
+}
+.app .read06 .math {
+  overflow-x: auto;
+  padding: 3px;
+  background: var(--strip);
+}
+.app .read06 .ref06 {
+  border-top: 1px solid var(--line);
+  margin: 12px 0;
+  padding-top: 10px;
+  display: block;
+}
+.ref06 h4 {
+  margin: 3px 0;
+}
+.scope06 {
+  padding: 8px 12px;
+  border-inline-start: 3px solid #cc8a2d;
+  background: var(--strip);
+}
+.app .confirm06 {
+  width: min(470px, 94vw);
+  border-radius: 10px;
+  padding: 22px;
+}
+.confirm06::backdrop {
+  background: rgba(10, 21, 39, 0.48);
+}
+.app .confirm06 footer {
+  padding-bottom: 0;
+  border: none;
+}
+.app .extra06 {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  padding: 11px;
+  margin: 8px 0;
+}
+.extra06 summary {
+  cursor: pointer;
+  font-weight: 600;
+  color: var(--blue);
+}
+.extra06 > div {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(235px, 1fr));
+  gap: 5px;
+  margin-top: 10px;
+}
+.extra06 > div > button {
+  text-align: left;
+  white-space: normal;
+  padding: 6px;
+}
+.app :focus-visible {
+  outline: 2px solid var(--blue);
+  outline-offset: 2px;
+}
+.app input[aria-invalid='true'] {
+  outline: 2px solid #db7838;
+}
+.app .pcode {
+  flex: none;
+  white-space: nowrap;
+  min-width: 22px;
+}
+.app .mbar.mtools {
+  flex-wrap: wrap;
+  height: auto;
+  gap: 4px;
+}
+.app .mtools button {
+  white-space: nowrap;
+}
+.app .calnav {
+  flex-wrap: wrap;
+  height: auto;
+}
+.app .morph .mright fieldset {
+  min-width: 0;
+}
+.app .morph .mhead {
+  letter-spacing: 0.012em;
+}
+.path06 {
+  height: 28px;
+  display: flex;
+  position: relative;
+  border-block: 1px solid var(--edge);
+  margin: 4px 1px 5px;
+}
+.path06 div {
+  border-right: 1px solid var(--edge);
+  flex: none;
+  overflow: hidden;
+  white-space: nowrap;
+  text-align: center;
+  font-size: 11px;
+  line-height: 18px;
+}
+.path06 em {
+  position: absolute;
+  height: 7px;
+  bottom: 0;
+  left: 0;
+}
+.path06 i {
+  position: absolute;
+  top: -2px;
+  bottom: -3px;
+  border-right: 2px solid var(--blue);
+}
+.path06 i:before {
+  content: '';
+  position: absolute;
+  border: 4px solid transparent;
+  border-top-color: var(--blue);
+  left: -3px;
+}
+.janus .clear06 {
+  background: var(--strip);
+  border-color: var(--accent);
+  color: var(--ink);
+}
+.app .morph .read06 {
+  color: var(--ink);
+}
+.app .morph aside.read06 p {
+  margin: 8px 0;
+}
+
+/* Keep labels and scientific signs legible on compact inspectors. */
+.morph .mright .mnum > span,
+.morph .mright .mnum small,
+.morph [role='alert'],
+.morph .mright .caution {
+  overflow-wrap: anywhere;
+  white-space: normal;
+  line-height: 1.36;
+}
+.morph .mright .mnum {
+  height: auto;
+  min-height: 28px;
+  align-items: center;
+}
+.morph .mright input[aria-invalid='true'] {
+  outline: 2px solid #d48a2f;
+  outline-offset: 1px;
+}
+.confirm06 :focus-visible {
+  outline: 2px solid #4287dd;
+  outline-offset: 2px;
+}
+@media (max-width: 1100px) {
+  .morph .mright .mnum {
+    grid-template-columns: minmax(64px, 1fr) minmax(78px, 1fr) minmax(40px, 0.64fr);
+  }
+  .morph .mright .mnum small {
+    font-size: 11px;
+  }
+}

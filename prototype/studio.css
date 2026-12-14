@@ -1,0 +1,395 @@
+.gTools {
+  background: var(--strip);
+  padding: 3px 10px;
+  gap: 5px;
+}
+.gTools strong {
+  padding: 0 8px;
+}
+.studio .gNav {
+  flex: none;
+  overflow: auto;
+}
+.gNav .gTitle {
+  width: 100%;
+  min-height: 38px;
+  padding: 9px 4px 9px 52px;
+  border: 0;
+  border-radius: 0;
+  justify-content: flex-start;
+  background: var(--strip);
+  font-weight: 650;
+  position: relative;
+  color: var(--accent);
+}
+.gTitle b {
+  position: absolute;
+  left: 11px;
+  font:
+    700 13px ui-monospace,
+    monospace;
+}
+.gNav .steps > button {
+  display: flex;
+  gap: 9px;
+  width: 100%;
+  padding: 12px 9px;
+  text-align: left;
+  white-space: normal;
+  border: 0;
+  border-block-start: 1px solid var(--line);
+  border-radius: 0;
+  align-items: flex-start;
+  justify-content: flex-start;
+  font-weight: 550;
+}
+.gNav .steps > button code {
+  font-size: 12px;
+  color: var(--accent);
+  margin-top: 1px;
+}
+.gNav small {
+  display: block;
+  font-weight: 400;
+  color: var(--muted);
+  font-size: 12px;
+  margin-top: 3px;
+}
+.gMeta {
+  padding: 14px 12px;
+  font-size: 12px;
+  color: var(--muted);
+  border-top: 1px solid var(--line);
+}
+.gMeta b {
+  text-transform: capitalize;
+  color: var(--ink);
+}
+.gCanvas {
+  padding: 14px 16px 28px;
+}
+.gCanvas > h1 {
+  margin: 3px 0 12px;
+}
+.drawing {
+  background-color: var(--drawing);
+  background-image: radial-gradient(
+    color-mix(in srgb, var(--blue) 27%, transparent) 1px,
+    transparent 1.2px
+  );
+  background-size: 14px 14px;
+  border: 1px solid var(--line);
+  padding: 6px 10px;
+}
+.drawing svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 268px;
+  stroke: currentColor;
+  stroke-width: 2.5;
+  stroke-linejoin: round;
+  stroke-linecap: round;
+  color: var(--blue);
+  fill: none;
+}
+.drawing .hair {
+  stroke-width: 1.55;
+}
+.drawing text {
+  stroke: none;
+  fill: currentColor;
+  font-size: 16px;
+  font-weight: 600;
+}
+.sheetTop {
+  display: flex;
+  justify-content: space-between;
+  color: var(--blue);
+  font:
+    600 11px ui-monospace,
+    monospace;
+  letter-spacing: 0.04em;
+}
+.sheetNote {
+  font-size: 12px;
+  text-align: center;
+}
+.gReadings {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1px;
+  background: var(--line);
+  border: 1px solid var(--line);
+  border-top: 0;
+  margin-bottom: 12px;
+}
+.gReadings > div {
+  background: var(--panel);
+  padding: 7px 10px;
+}
+.gReadings b {
+  display: block;
+  color: var(--accent);
+  font:
+    600 16px ui-monospace,
+    monospace;
+}
+.gReadings small {
+  font-size: 12px;
+}
+.gResults {
+  max-height: none;
+}
+.gResults td,
+.gResults th {
+  font-size: 12px;
+  text-align: left;
+  padding: 5px 7px;
+}
+.gResults td:nth-child(2) {
+  text-align: right;
+  font-size: 13px;
+}
+.gResults td:first-child {
+  white-space: normal;
+  min-width: 110px;
+}
+.gResults button {
+  font-size: 12px;
+  min-height: 25px;
+  text-align: left;
+  padding: 2px 4px;
+  color: var(--accent);
+}
+.gResults small {
+  font-size: 11px;
+  color: var(--muted);
+}
+.gResults td:first-child button {
+  white-space: normal;
+}
+.gReason {
+  border-left: 2px solid var(--warn);
+  padding-left: 7px;
+  color: var(--warn);
+}
+.gCanvas > details,
+.gCanvas > .actions,
+.gOffer {
+  margin: 9px 0;
+  padding: 8px 0;
+  border-top: 1px solid var(--line);
+}
+.gOffer label {
+  display: block;
+  margin: 7px 0;
+}
+.ok {
+  color: var(--success);
+}
+.gInspect {
+  flex: 1;
+  overflow: auto;
+}
+.gGroup > summary {
+  padding: 8px 10px;
+  background: var(--strip);
+  border-top: 1px solid var(--line);
+  font-weight: 650;
+}
+.gGroup > label {
+  display: grid;
+  grid-template-columns: 64px 1fr;
+  margin: 5px 9px;
+  align-items: center;
+}
+.scenario .field {
+  padding: 5px 10px;
+  font-size: 12px;
+}
+.scenario .field .row {
+  min-height: 20px;
+}
+.scenario .field .plain {
+  min-height: 19px;
+  padding: 0 5px;
+}
+.scenario .inputs input {
+  text-align: left;
+}
+.scenario .inputs select {
+  flex-basis: 82px;
+}
+.scenario .field select:only-child {
+  width: 100%;
+}
+.scenario details summary {
+  font-size: 12px;
+}
+.scenario > p,
+.scenario .gGroup > p {
+  padding: 4px 10px;
+  color: var(--muted);
+  font-size: 12px;
+}
+.gPair {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+.gPair .inputs {
+  display: grid;
+  gap: 3px;
+}
+.gPair .inputs select {
+  width: 100%;
+  max-width: none;
+}
+.gPair:has(details[open]) {
+  display: block;
+}
+.addRow {
+  padding: 7px 9px;
+}
+.studio pre {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+@container (max-width:550px) {
+  .gCanvas {
+    padding: 10px 8px;
+  }
+  .gCanvas .strip {
+    flex-wrap: wrap;
+  }
+  .gReadings > div {
+    padding: 6px;
+  }
+  .gReadings b {
+    font-size: 14px;
+  }
+  .drawing {
+    padding: 5px;
+    overflow: auto;
+  }
+  .drawing svg {
+    min-width: 352px;
+  }
+}
+@media (max-width: 630px) {
+  .gTools strong {
+    font-size: 12px;
+  }
+  .gTools {
+    flex-wrap: wrap;
+    height: auto;
+  }
+  .gNav .steps > button {
+    padding: 10px;
+  }
+}
+.workArchive {
+  width: min(900px, 94vw);
+  max-height: 85dvh;
+  border: 1px solid var(--edge);
+  padding: 0;
+  background: var(--canvas);
+  color: var(--ink);
+}
+.workArchive::backdrop {
+  background: #09111e66;
+}
+.workArchive > .strip {
+  position: sticky;
+  top: 0;
+}
+.gArchive {
+  padding: 5px 14px 14px;
+}
+.gHistoryRow,
+.gArchive details {
+  border-top: 1px solid var(--line);
+  padding: 10px 0;
+}
+.gHistoryRow {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+.gArchive pre {
+  white-space: pre-wrap;
+}
+.gArchive .actions {
+  flex-wrap: wrap;
+  margin: 10px 0;
+}
+
+@container (max-width:700px) {
+  .gResults td,
+  .gResults th {
+    padding: 4px 5px;
+  }
+  .gResults td:nth-child(5) {
+    white-space: normal;
+    min-width: 95px;
+  }
+}
+@media (min-width: 1000px) and (max-width: 1130px) {
+  .gTools button {
+    padding-inline: 5px;
+    font-size: 12px;
+  }
+  .gTools .spacer {
+    display: none;
+  }
+}
+
+.gOffer input[type='checkbox'] {
+  min-height: 0;
+  vertical-align: middle;
+  margin: 0 5px 2px 0;
+}
+
+@media (max-width: 850px) {
+  .qualification {
+    display: none;
+  }
+}
+
+.scenario .component {
+  border-left: 2px solid var(--accent);
+  background: var(--canvas);
+  padding: 7px;
+  margin: 7px 0;
+}
+.scenario .pair {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(124px, 1fr));
+}
+.scenario .pair .field {
+  padding-inline: 3px;
+}
+.scenario .pair .inputs select {
+  width: 53px;
+}
+.scenario .assume {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  padding: 6px;
+}
+.scenario .assume input {
+  width: 16px;
+  height: 16px;
+  flex: none;
+}
+fieldset.scenario {
+  border: none;
+  padding: 0;
+  margin: 0;
+}
+.scenario p {
+  color: var(--muted);
+  padding: 0 8px;
+  font-size: 12px;
+}

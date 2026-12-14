@@ -1,0 +1,138 @@
+{
+  "schema_version": "1.0.0",
+  "id": "SYN-checks",
+  "mode": "teaching",
+  "synthetic": true,
+  "requests": [
+    "M03.active",
+    "M03.readiness"
+  ],
+  "inputs": {
+    "elapsed.t0": {
+      "origin": "assumed",
+      "verification": "verified",
+      "source": "SYN-checks-elapsed.t0",
+      "value": 0,
+      "kind": "elapsed",
+      "unit": "h",
+      "original": "0 h",
+      "basis": "since_first_contact"
+    },
+    "elapsed.t1": {
+      "origin": "assumed",
+      "verification": "verified",
+      "source": "SYN-checks-elapsed.t1",
+      "value": 1,
+      "kind": "elapsed",
+      "unit": "h",
+      "original": "1 h",
+      "basis": "since_first_contact"
+    },
+    "elapsed.t2": {
+      "origin": "assumed",
+      "verification": "verified",
+      "source": "SYN-checks-elapsed.t2",
+      "value": 2,
+      "kind": "elapsed",
+      "unit": "h",
+      "original": "2 h",
+      "basis": "since_first_contact"
+    },
+    "elapsed.t3": {
+      "origin": "assumed",
+      "verification": "verified",
+      "source": "SYN-checks-elapsed.t3",
+      "value": 3,
+      "kind": "elapsed",
+      "unit": "h",
+      "original": "3 h",
+      "basis": "since_first_contact"
+    },
+    "elapsed.t4": {
+      "origin": "assumed",
+      "verification": "verified",
+      "source": "SYN-checks-elapsed.t4",
+      "value": 4,
+      "kind": "elapsed",
+      "unit": "h",
+      "original": "4 h",
+      "basis": "since_first_contact"
+    },
+    "rotation_rate": {
+      "origin": "assumed",
+      "verification": "verified",
+      "source": "SYN-checks-rotation_rate",
+      "value": 60,
+      "kind": "rotation_rate",
+      "unit": "rpm",
+      "original": "60 rpm",
+      "basis": "rotations_per_time"
+    },
+    "temperature": {
+      "origin": "assumed",
+      "verification": "verified",
+      "source": "SYN-checks-temperature",
+      "value": 20,
+      "kind": "temperature",
+      "unit": "°C",
+      "original": "20 °C",
+      "basis": "absolute"
+    },
+    "rule": {
+      "origin": "assumed",
+      "verification": "verified",
+      "source": "SYN-checks-rule",
+      "value": "SYN-endpoint-v1"
+    },
+    "checks": {
+      "origin": "assumed",
+      "verification": "verified",
+      "source": "SYN-checks-checks",
+      "value": [
+        {
+          "at": "elapsed.t2",
+          "outcome": "fail"
+        },
+        {
+          "at": "elapsed.t3",
+          "outcome": "pass"
+        },
+        {
+          "at": "elapsed.t4",
+          "outcome": "pass"
+        }
+      ]
+    },
+    "mixing": {
+      "origin": "assumed",
+      "verification": "verified",
+      "source": "SYN-checks-mixing",
+      "value": [
+        {
+          "start": "elapsed.t0",
+          "stop": "elapsed.t1"
+        },
+        {
+          "start": "elapsed.t2",
+          "stop": "elapsed.t3"
+        }
+      ]
+    }
+  },
+  "session": {
+    "sop": "SYN-method",
+    "revision": "Rev_01",
+    "session_id": "SYN-session",
+    "supervision_ref": "SYN-supervised",
+    "access_ref": "SYN-access",
+    "first_contact": "2025-01-01T08:00:00+03:00"
+  },
+  "criterion": {
+    "procedure": "SYN-method",
+    "revision": "Rev_01",
+    "target": 3,
+    "independence_rule": null,
+    "success_rule": null,
+    "failure_rule": null
+  }
+}

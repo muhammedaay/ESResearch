@@ -1,0 +1,1265 @@
+{
+  "schema": "synthetic-1",
+  "reference": {
+    "analytic": {
+      "workflows": {
+        "G1": {
+          "M01.loading": {
+            "availability": "available",
+            "reason": null,
+            "support": "teaching_only",
+            "limitations": [
+              "unverified_observation:charged_volume",
+              "unverified_observation:polymer_mass"
+            ],
+            "qualifiers": {},
+            "value": 149.99999999999997,
+            "unit": "kg/m^3",
+            "output_origin": "derived",
+            "input_origins": [
+              "assumed"
+            ],
+            "input_verification": [
+              "verified"
+            ],
+            "evidence_class": "direct_calculation",
+            "calibration": "not_applicable",
+            "dependencies": {
+              "polymer_mass": {
+                "origin": "assumed",
+                "verification": "verified",
+                "source": "SYN-solution-polymer_mass"
+              },
+              "charged_volume": {
+                "origin": "assumed",
+                "verification": "verified",
+                "source": "SYN-partial-charged_volume"
+              }
+            },
+            "warnings": [
+              "Synthetic data. Exclude from experimental evidence.",
+              "Teaching illustration only.",
+              "Scenario inputs present."
+            ],
+            "model": {
+              "id": "M01.loading",
+              "unit": "kg/m^3",
+              "evidence": "direct_calculation",
+              "equation": "m_polymer / V_charged",
+              "reference": "Definition per volume of added solvent",
+              "assumptions": "Charged-solvent basis only. Solvent volume excludes polymer.",
+              "tests": "T01,T03,T28",
+              "calibration": "not_applicable",
+              "version": "1.0.0"
+            }
+          },
+          "M01.wt": {
+            "availability": "available",
+            "reason": null,
+            "support": "teaching_only",
+            "limitations": [
+              "unverified_observation:closed_charge",
+              "unverified_observation:complete_inventory",
+              "unverified_observation:component.solvent",
+              "unverified_observation:polymer_mass"
+            ],
+            "qualifiers": {},
+            "value": 15.0,
+            "unit": "percent",
+            "output_origin": "derived",
+            "input_origins": [
+              "assumed"
+            ],
+            "input_verification": [
+              "verified"
+            ],
+            "evidence_class": "direct_calculation",
+            "calibration": "not_applicable",
+            "dependencies": {
+              "closed_charge": {
+                "origin": "assumed",
+                "verification": "verified",
+                "source": "SYN-solution-closed_charge"
+              },
+              "complete_inventory": {
+                "origin": "assumed",
+                "verification": "verified",
+                "source": "SYN-solution-complete_inventory"
+              },
+              "polymer_mass": {
+                "origin": "assumed",
+                "verification": "verified",
+                "source": "SYN-solution-polymer_mass"
+              },
+              "component.solvent": {
+                "origin": "assumed",
+                "verification": "verified",
+                "source": "SYN-solution-component.solvent"
+              }
+            },
+            "warnings": [
+              "Synthetic data. Exclude from experimental evidence.",
+              "Teaching illustration only.",
+              "Scenario inputs present."
+            ],
+            "model": {
+              "id": "M01.wt",
+              "unit": "percent",
+              "evidence": "direct_calculation",
+              "equation": "100 m_polymer / (m_polymer + sum m_other)",
+              "reference": "Closed-charge mass balance",
+              "assumptions": "Research requires observed, verified charge closure, inventory and masses including additives. No inference after loss.",
+              "tests": "T01,T02,T03",
+              "calibration": "not_applicable",
+              "version": "1.1.0"
+            }
+          },
+          "M01.wv": {
+            "availability": "available",
+            "reason": null,
+            "support": "teaching_only",
+            "limitations": [
+              "unverified_observation:final_volume",
+              "unverified_observation:full_retention",
+              "unverified_observation:polymer_mass"
+            ],
+            "qualifiers": {
+              "retention_basis": "declared_full_retention"
+            },
+            "value": 11.999999999999998,
+            "unit": "g/dL",
+            "output_origin": "derived",
+            "input_origins": [
+              "assumed"
+            ],
+            "input_verification": [
+              "verified"
+            ],
+            "evidence_class": "direct_calculation",
+            "calibration": "not_applicable",
+            "dependencies": {
+              "final_volume": {
+                "origin": "assumed",
+                "verification": "verified",
+                "source": "SYN-solution-final_volume"
+              },
+              "full_retention": {
+                "origin": "assumed",
+                "verification": "verified",
+                "source": "SYN-solution-full_retention"
+              },
+              "polymer_mass": {
+                "origin": "assumed",
+                "verification": "verified",
+                "source": "SYN-solution-polymer_mass"
+              }
+            },
+            "warnings": [
+              "Complete polymer retention declared. Check for sampling or loss.",
+              "Synthetic data. Exclude from experimental evidence.",
+              "Teaching illustration only.",
+              "Scenario inputs present."
+            ],
+            "model": {
+              "id": "M01.wv",
+              "unit": "g/dL",
+              "evidence": "direct_calculation",
+              "equation": "m_retained[g] / V_final[dL]",
+              "reference": "Mass per 100 mL final solution",
+              "assumptions": "Research requires measured final volume and either measured retained mass or measured charge with observed, verified full retention. g/dL is g per 100 mL.",
+              "tests": "T01,T02",
+              "calibration": "not_applicable",
+              "version": "1.1.0"
+            }
+          },
+          "M03.active": {
+            "availability": "available",
+            "reason": null,
+            "support": "teaching_only",
+            "limitations": [
+              "incomplete_mixing_evidence",
+              "unverified_observation:elapsed.t0",
+              "unverified_observation:elapsed.t1",
+              "unverified_observation:elapsed.t2",
+              "unverified_observation:elapsed.t3",
+              "unverified_observation:mixing",
+              "unverified_observation:mixing_complete",
+              "unverified_observation:observation_end"
+            ],
+            "qualifiers": {
+              "mixing_history": "recorded_only",
+              "window": "declared"
+            },
+            "value": 7200.0,
+            "unit": "s",
+            "output_origin": "derived",
+            "input_origins": [
+              "assumed"
+            ],
+            "input_verification": [
+              "verified"
+            ],
+            "evidence_class": "observation_summary",
+            "calibration": "not_applicable",
+            "dependencies": {
+              "observation_end": {
+                "origin": "assumed",
+                "verification": "verified",
+                "source": "SYN-window-end"
+              },
+              "mixing": {
+                "origin": "assumed",
+                "verification": "verified",
+                "source": "SYN-checks-mixing"
+              },
+              "elapsed.t0": {
+                "origin": "assumed",
+                "verification": "verified",
+                "source": "SYN-checks-elapsed.t0"
+              },
+              "elapsed.t1": {
+                "origin": "assumed",
+                "verification": "verified",
+                "source": "SYN-checks-elapsed.t1"
+              },
+              "elapsed.t2": {
+                "origin": "assumed",
+                "verification": "verified",
+                "source": "SYN-checks-elapsed.t2"
+              },
+              "elapsed.t3": {
+                "origin": "assumed",
+                "verification": "verified",
+                "source": "SYN-checks-elapsed.t3"
+              },
+              "mixing_complete": {
+                "origin": "assumed",
+                "verification": "verified",
+                "source": "SYN-incomplete"
+              }
+            },
+            "warnings": [
+              "Synthetic data. Exclude from experimental evidence.",
+              "Teaching illustration only.",
+              "Scenario inputs present."
+            ],
+            "model": {
+              "id": "M03.active",
+              "unit": "s",
+              "evidence": "observation_summary",
+              "equation": "sum(stop - start)",
+              "reference": "Disjoint intervals since first contact",
+              "assumptions": "Sum recorded disjoint periods only. A complete history requires an explicit verified declaration through a known elapsed end. Pauses are excluded.",
+              "tests": "T04,active_periods",
+              "calibration": "not_applicable",
+              "version": "1.1.0"
+            }
+          },
+          "M03.readiness": {
+            "availability": "available",
+            "reason": null,
+            "support": "teaching_only",
+            "limitations": [
+              "unverified_observation:checks",
+              "unverified_observation:elapsed.t2",
+              "unverified_observation:elapsed.t3",
+              "unverified_observation:elapsed.t4",
+              "unverified_observation:observation_end",
+              "unverified_observation:rule"
+            ],
+            "qualifiers": {
+              "window": "declared"
+            },
+            "value": {
+              "lower": 7200.0,
+              "upper": 10800.0,
+              "lower_inclusive": false,
+              "upper_inclusive": true
+            },
+            "unit": "s",
+            "output_origin": "derived",
+            "input_origins": [
+              "assumed"
+            ],
+            "input_verification": [
+              "verified"
+            ],
+            "evidence_class": "observation_summary",
+            "calibration": "not_applicable",
+            "dependencies": {
+              "checks": {
+                "origin": "assumed",
+                "verification": "verified",
+                "source": "SYN-checks-checks"
+              },
+              "rule": {
+                "origin": "assumed",
+                "verification": "verified",
+                "source": "SYN-checks-rule"
+              },
+              "observation_end": {
+                "origin": "assumed",
+                "verification": "verified",
+                "source": "SYN-window-end"
+              },
+              "elapsed.t2": {
+                "origin": "assumed",
+                "verification": "verified",
+                "source": "SYN-checks-elapsed.t2"
+              },
+              "elapsed.t3": {
+                "origin": "assumed",
+                "verification": "verified",
+                "source": "SYN-checks-elapsed.t3"
+              },
+              "elapsed.t4": {
+                "origin": "assumed",
+                "verification": "verified",
+                "source": "SYN-checks-elapsed.t4"
+              }
+            },
+            "warnings": [
+              "Synthetic data. Exclude from experimental evidence.",
+              "Teaching illustration only.",
+              "Scenario inputs present."
+            ],
+            "model": {
+              "id": "M03.readiness",
+              "unit": "s",
+              "evidence": "observation_summary",
+              "equation": "last fail < t <= first pass, with later confirmation",
+              "reference": "Operational interval-censor definition",
+              "assumptions": "One rule from first contact. Check within any declared elapsed window. Missing follow-up adds no bound. First pass requires confirmation. No kinetics.",
+              "tests": "T04-T08",
+              "calibration": "not_applicable",
+              "version": "1.1.0"
+            }
+          },
+          "M05.field": {
+            "availability": "available",
+            "reason": null,
+            "support": "teaching_only",
+            "limitations": [
+              "unverified_observation:gap",
+              "unverified_observation:voltage"
+            ],
+            "qualifiers": {},
+            "value": 80000.0,
+            "unit": "V/m",
+            "output_origin": "derived",
+            "input_origins": [
+              "assumed"
+            ],
+            "input_verification": [
+              "verified"
+            ],
+            "evidence_class": "theoretical_estimate",
+            "calibration": "uncalibrated",
+            "dependencies": {
+              "voltage": {
+                "origin": "assumed",
+                "verification": "verified",
+                "source": "SYN-jet-voltage"
+              },
+              "gap": {
+                "origin": "assumed",
+                "verification": "verified",
+                "source": "SYN-jet-gap"
+              }
+            },
+            "warnings": [
+              "Synthetic data. Exclude from experimental evidence.",
+              "Teaching illustration only.",
+              "Scenario inputs present."
+            ],
+            "model": {
+              "id": "M05.field",
+              "unit": "V/m",
+              "evidence": "theoretical_estimate",
+              "equation": "abs(delta_V) / gap",
+              "reference": "Mean potential gradient along electrode gap",
+              "assumptions": "Uniform-field approximation. Excludes local tip enhancement and cone onset.",
+              "tests": "T09,T12",
+              "calibration": "uncalibrated",
+              "version": "1.0.0"
+            }
+          },
+          "M05.ratio": {
+            "availability": "available",
+            "reason": null,
+            "support": "teaching_only",
+            "limitations": [
+              "unverified_observation:comparable_jets",
+              "unverified_observation:credible_current",
+              "unverified_observation:ref_current",
+              "unverified_observation:ref_flow",
+              "unverified_observation:ref_tension",
+              "unverified_observation:same_medium",
+              "unverified_observation:test_current",
+              "unverified_observation:test_flow",
+              "unverified_observation:test_tension"
+            ],
+            "qualifiers": {},
+            "value": 1.5874010519682014,
+            "unit": "dimensionless",
+            "output_origin": "derived",
+            "input_origins": [
+              "assumed"
+            ],
+            "input_verification": [
+              "verified"
+            ],
+            "evidence_class": "theoretical_estimate",
+            "calibration": "uncalibrated",
+            "dependencies": {
+              "comparable_jets": {
+                "origin": "assumed",
+                "verification": "verified",
+                "source": "SYN-jet-comparable_jets"
+              },
+              "credible_current": {
+                "origin": "assumed",
+                "verification": "verified",
+                "source": "SYN-jet-credible_current"
+              },
+              "test_tension": {
+                "origin": "assumed",
+                "verification": "verified",
+                "source": "SYN-jet-test_tension"
+              },
+              "ref_tension": {
+                "origin": "assumed",
+                "verification": "verified",
+                "source": "SYN-jet-ref_tension"
+              },
+              "test_flow": {
+                "origin": "assumed",
+                "verification": "verified",
+                "source": "SYN-jet-test_flow"
+              },
+              "ref_flow": {
+                "origin": "assumed",
+                "verification": "verified",
+                "source": "SYN-jet-ref_flow"
+              },
+              "test_current": {
+                "origin": "assumed",
+                "verification": "verified",
+                "source": "SYN-jet-test_current"
+              },
+              "ref_current": {
+                "origin": "assumed",
+                "verification": "verified",
+                "source": "SYN-jet-ref_current"
+              },
+              "same_medium": {
+                "origin": "assumed",
+                "verification": "verified",
+                "source": "SYN-jet-same_medium"
+              }
+            },
+            "warnings": [
+              "Equal exterior permittivity explicitly declared.",
+              "Synthetic data. Exclude from experimental evidence.",
+              "Teaching illustration only.",
+              "Scenario inputs present."
+            ],
+            "model": {
+              "id": "M05.ratio",
+              "unit": "dimensionless",
+              "evidence": "theoretical_estimate",
+              "equation": "[(gamma2/gamma1)(epsilon2/epsilon1)(Q2/Q1)^2(I1/I2)^2]^(1/3)",
+              "reference": "Fridrikh et al. (2003) Eq. 3, doi:10.1103/PhysRevLett.90.144502. Common prefactor cancels.",
+              "assumptions": "Stable comparable single jets with common geometry factor. Current magnitude must exclude leakage. Evaporation and elasticity limit the wet scaling. Never a dry diameter.",
+              "tests": "T09-T13,T29",
+              "calibration": "uncalibrated",
+              "version": "1.0.0"
+            }
+          },
+          "M07.predicted_mass": {
+            "availability": "available",
+            "reason": null,
+            "support": "teaching_only",
+            "limitations": [
+              "unverified_observation:capture",
+              "unverified_observation:feed_concentration",
+              "unverified_observation:feed_flow",
+              "unverified_observation:feed_time"
+            ],
+            "qualifiers": {},
+            "value": 5e-05,
+            "unit": "kg",
+            "output_origin": "derived",
+            "input_origins": [
+              "assumed"
+            ],
+            "input_verification": [
+              "verified"
+            ],
+            "evidence_class": "theoretical_estimate",
+            "calibration": "uncalibrated",
+            "dependencies": {
+              "capture": {
+                "origin": "assumed",
+                "verification": "verified",
+                "source": "SYN-mat-capture"
+              },
+              "feed_flow": {
+                "origin": "assumed",
+                "verification": "verified",
+                "source": "SYN-mat-feed_flow"
+              },
+              "feed_concentration": {
+                "origin": "assumed",
+                "verification": "verified",
+                "source": "SYN-mat-feed_concentration"
+              },
+              "feed_time": {
+                "origin": "assumed",
+                "verification": "verified",
+                "source": "SYN-mat-feed_time"
+              }
+            },
+            "warnings": [
+              "Synthetic data. Exclude from experimental evidence.",
+              "Teaching illustration only.",
+              "Scenario inputs present."
+            ],
+            "model": {
+              "id": "M07.predicted_mass",
+              "unit": "kg",
+              "evidence": "theoretical_estimate",
+              "equation": "eta Q c_final t",
+              "reference": "Integrate dm/dt = eta Q c_final from zero",
+              "assumptions": "Constant inputs, dry solids per final volume and common capture footprint. Active feed time only.",
+              "tests": "T14,T17",
+              "calibration": "uncalibrated",
+              "version": "1.0.0"
+            }
+          },
+          "M07.weighed_mass": {
+            "availability": "available",
+            "reason": null,
+            "support": "teaching_only",
+            "limitations": [
+              "unverified_observation:conditioned",
+              "unverified_observation:dry_gross",
+              "unverified_observation:tare"
+            ],
+            "qualifiers": {
+              "conditioning": "scenario_only"
+            },
+            "value": 5.000000000000002e-05,
+            "unit": "kg",
+            "output_origin": "derived",
+            "input_origins": [
+              "assumed"
+            ],
+            "input_verification": [
+              "verified"
+            ],
+            "evidence_class": "direct_calculation",
+            "calibration": "not_applicable",
+            "dependencies": {
+              "conditioned": {
+                "origin": "assumed",
+                "verification": "verified",
+                "source": "SYN-mat-conditioned"
+              },
+              "dry_gross": {
+                "origin": "assumed",
+                "verification": "verified",
+                "source": "SYN-mat-dry_gross"
+              },
+              "tare": {
+                "origin": "assumed",
+                "verification": "verified",
+                "source": "SYN-mat-tare"
+              }
+            },
+            "warnings": [
+              "Synthetic data. Exclude from experimental evidence.",
+              "Teaching illustration only.",
+              "Scenario inputs present."
+            ],
+            "model": {
+              "id": "M07.weighed_mass",
+              "unit": "kg",
+              "evidence": "direct_calculation",
+              "equation": "dry gross - tare",
+              "reference": "Subtraction of support mass",
+              "assumptions": "Same support. Research requires observed, verified conditioning and mass readings. Teaching gives scenario arithmetic only.",
+              "tests": "T17,gross_minus_tare",
+              "calibration": "not_applicable",
+              "version": "1.1.0"
+            }
+          },
+          "M07.predicted_basis": {
+            "availability": "available",
+            "reason": null,
+            "support": "teaching_only",
+            "limitations": [
+              "unverified_observation:area",
+              "unverified_observation:capture",
+              "unverified_observation:feed_concentration",
+              "unverified_observation:feed_flow",
+              "unverified_observation:feed_time"
+            ],
+            "qualifiers": {},
+            "value": 0.005,
+            "unit": "kg/m^2",
+            "output_origin": "derived",
+            "input_origins": [
+              "assumed"
+            ],
+            "input_verification": [
+              "verified"
+            ],
+            "evidence_class": "theoretical_estimate",
+            "calibration": "uncalibrated",
+            "dependencies": {
+              "capture": {
+                "origin": "assumed",
+                "verification": "verified",
+                "source": "SYN-mat-capture"
+              },
+              "feed_flow": {
+                "origin": "assumed",
+                "verification": "verified",
+                "source": "SYN-mat-feed_flow"
+              },
+              "feed_concentration": {
+                "origin": "assumed",
+                "verification": "verified",
+                "source": "SYN-mat-feed_concentration"
+              },
+              "feed_time": {
+                "origin": "assumed",
+                "verification": "verified",
+                "source": "SYN-mat-feed_time"
+              },
+              "area": {
+                "origin": "assumed",
+                "verification": "verified",
+                "source": "SYN-mat-area"
+              }
+            },
+            "warnings": [
+              "Synthetic data. Exclude from experimental evidence.",
+              "Teaching illustration only.",
+              "Scenario inputs present."
+            ],
+            "model": {
+              "id": "M07.predicted_basis",
+              "unit": "kg/m^2",
+              "evidence": "theoretical_estimate",
+              "equation": "eta Q c_final t / A",
+              "reference": "Delivery balance per footprint",
+              "assumptions": "Same capture area over the entire active interval, constant delivery.",
+              "tests": "T14",
+              "calibration": "uncalibrated",
+              "version": "1.0.0"
+            }
+          },
+          "M07.basis": {
+            "availability": "available",
+            "reason": null,
+            "support": "teaching_only",
+            "limitations": [
+              "unverified_observation:area",
+              "unverified_observation:conditioned",
+              "unverified_observation:dry_mass"
+            ],
+            "qualifiers": {
+              "conditioning": "scenario_only"
+            },
+            "value": 0.004999999999999999,
+            "unit": "kg/m^2",
+            "output_origin": "derived",
+            "input_origins": [
+              "assumed"
+            ],
+            "input_verification": [
+              "verified"
+            ],
+            "evidence_class": "direct_calculation",
+            "calibration": "not_applicable",
+            "dependencies": {
+              "conditioned": {
+                "origin": "assumed",
+                "verification": "verified",
+                "source": "SYN-mat-conditioned"
+              },
+              "dry_mass": {
+                "origin": "assumed",
+                "verification": "verified",
+                "source": "SYN-mat-dry_mass"
+              },
+              "area": {
+                "origin": "assumed",
+                "verification": "verified",
+                "source": "SYN-mat-area"
+              }
+            },
+            "warnings": [
+              "Synthetic data. Exclude from experimental evidence.",
+              "Teaching illustration only.",
+              "Scenario inputs present."
+            ],
+            "model": {
+              "id": "M07.basis",
+              "unit": "kg/m^2",
+              "evidence": "direct_calculation",
+              "equation": "m_dry / A",
+              "reference": "Dry basis weight definition",
+              "assumptions": "Net dry mass per area. Research requires verified observed conditioning. Scenario mass or area yields a conditional estimate.",
+              "tests": "T14,T15",
+              "calibration": "not_applicable",
+              "version": "1.1.0"
+            }
+          },
+          "M07.thickness": {
+            "availability": "available",
+            "reason": null,
+            "support": "teaching_only",
+            "limitations": [
+              "unverified_observation:area",
+              "unverified_observation:conditioned",
+              "unverified_observation:dry_mass",
+              "unverified_observation:solid_density",
+              "unverified_observation:void_fraction"
+            ],
+            "qualifiers": {
+              "conditioning": "scenario_only",
+              "validation_screen": "not_requested"
+            },
+            "value": 2.5000000000000005e-05,
+            "unit": "m",
+            "output_origin": "derived",
+            "input_origins": [
+              "assumed"
+            ],
+            "input_verification": [
+              "verified"
+            ],
+            "evidence_class": "theoretical_estimate",
+            "calibration": "uncalibrated",
+            "dependencies": {
+              "void_fraction": {
+                "origin": "assumed",
+                "verification": "verified",
+                "source": "SYN-mat-void_fraction"
+              },
+              "conditioned": {
+                "origin": "assumed",
+                "verification": "verified",
+                "source": "SYN-mat-conditioned"
+              },
+              "dry_mass": {
+                "origin": "assumed",
+                "verification": "verified",
+                "source": "SYN-mat-dry_mass"
+              },
+              "area": {
+                "origin": "assumed",
+                "verification": "verified",
+                "source": "SYN-mat-area"
+              },
+              "solid_density": {
+                "origin": "assumed",
+                "verification": "verified",
+                "source": "SYN-mat-solid_density"
+              }
+            },
+            "warnings": [
+              "Treat inverse reconstruction as algebra only unless independence is established.",
+              "Synthetic data. Exclude from experimental evidence.",
+              "Teaching illustration only.",
+              "Scenario inputs present."
+            ],
+            "model": {
+              "id": "M07.thickness",
+              "unit": "m",
+              "evidence": "theoretical_estimate",
+              "equation": "m_dry / [A rho_s (1-void)]",
+              "reference": "V_solid = m/rho_s = A H (1-void)",
+              "assumptions": "Dry basis requires confirmed conditioning in research. Uniform envelope and true density. A reference screen never certifies independence.",
+              "tests": "T15-T17",
+              "calibration": "uncalibrated",
+              "version": "1.1.0"
+            }
+          },
+          "M08.void": {
+            "availability": "available",
+            "reason": null,
+            "support": "teaching_only",
+            "limitations": [
+              "thickness_method_undocumented",
+              "unverified_observation:area",
+              "unverified_observation:conditioned",
+              "unverified_observation:dry_mass",
+              "unverified_observation:mat_present",
+              "unverified_observation:solid_density",
+              "unverified_observation:thickness"
+            ],
+            "qualifiers": {
+              "conditioning": "scenario_only",
+              "validation_screen": "not_requested"
+            },
+            "value": 0.8,
+            "unit": "dimensionless",
+            "output_origin": "derived",
+            "input_origins": [
+              "assumed"
+            ],
+            "input_verification": [
+              "verified"
+            ],
+            "evidence_class": "direct_calculation",
+            "calibration": "not_applicable",
+            "dependencies": {
+              "mat_present": {
+                "origin": "assumed",
+                "verification": "verified",
+                "source": "SYN-mat-mat_present"
+              },
+              "conditioned": {
+                "origin": "assumed",
+                "verification": "verified",
+                "source": "SYN-mat-conditioned"
+              },
+              "dry_mass": {
+                "origin": "assumed",
+                "verification": "verified",
+                "source": "SYN-mat-dry_mass"
+              },
+              "thickness": {
+                "origin": "assumed",
+                "verification": "verified",
+                "source": "SYN-mat-thickness"
+              },
+              "area": {
+                "origin": "assumed",
+                "verification": "verified",
+                "source": "SYN-mat-area"
+              },
+              "solid_density": {
+                "origin": "assumed",
+                "verification": "verified",
+                "source": "SYN-mat-solid_density"
+              }
+            },
+            "warnings": [
+              "Thickness load and method need documentation.",
+              "Synthetic data. Exclude from experimental evidence.",
+              "Teaching illustration only.",
+              "Scenario inputs present."
+            ],
+            "model": {
+              "id": "M08.void",
+              "unit": "dimensionless",
+              "evidence": "direct_calculation",
+              "equation": "1 - m_dry / (A H rho_s)",
+              "reference": "V_void = V_total - V_solid",
+              "assumptions": "Research requires confirmed conditioning, actual mat and measured envelope. Document load and method. No connected pore inference or independent validation.",
+              "tests": "T16,T17",
+              "calibration": "not_applicable",
+              "version": "1.1.0"
+            }
+          }
+        },
+        "G2": {
+          "M11.entry": {
+            "availability": "available",
+            "reason": null,
+            "support": "teaching_only",
+            "limitations": [
+              "unverified_observation:surface_tension",
+              "unverified_observation:throat_radius",
+              "unverified_observation:wall_angle"
+            ],
+            "qualifiers": {},
+            "value": 4925.090063889629,
+            "unit": "Pa",
+            "output_origin": "derived",
+            "input_origins": [
+              "assumed"
+            ],
+            "input_verification": [
+              "verified"
+            ],
+            "evidence_class": "theoretical_estimate",
+            "calibration": "uncalibrated",
+            "dependencies": {
+              "throat_radius": {
+                "origin": "assumed",
+                "verification": "verified",
+                "source": "SYN-pressure-throat_radius"
+              },
+              "wall_angle": {
+                "origin": "assumed",
+                "verification": "verified",
+                "source": "SYN-pressure-wall_angle"
+              },
+              "surface_tension": {
+                "origin": "assumed",
+                "verification": "verified",
+                "source": "SYN-pressure-surface_tension"
+              }
+            },
+            "warnings": [
+              "Synthetic data. Exclude from experimental evidence.",
+              "Teaching illustration only.",
+              "Scenario inputs present."
+            ],
+            "model": {
+              "id": "M11.entry",
+              "unit": "Pa",
+              "evidence": "theoretical_estimate",
+              "equation": "-2 gamma cos(theta_adv) / r",
+              "reference": "Balance delta_p pi r^2 = -2 pi r gamma cos(theta)",
+              "assumptions": "Vented circular throat. Liquid minus gas. Advancing wall angle through liquid only. Negative values are retained.",
+              "tests": "T18-T21",
+              "calibration": "uncalibrated",
+              "version": "1.0.0"
+            }
+          },
+          "M11.head": {
+            "availability": "available",
+            "reason": null,
+            "support": "teaching_only",
+            "limitations": [
+              "unverified_observation:datum",
+              "unverified_observation:gravity",
+              "unverified_observation:head",
+              "unverified_observation:liquid_density"
+            ],
+            "qualifiers": {},
+            "value": 98.0665,
+            "unit": "Pa",
+            "output_origin": "derived",
+            "input_origins": [
+              "assumed"
+            ],
+            "input_verification": [
+              "verified"
+            ],
+            "evidence_class": "direct_calculation",
+            "calibration": "not_applicable",
+            "dependencies": {
+              "datum": {
+                "origin": "assumed",
+                "verification": "verified",
+                "source": "SYN-pressure-datum"
+              },
+              "liquid_density": {
+                "origin": "assumed",
+                "verification": "verified",
+                "source": "SYN-pressure-liquid_density"
+              },
+              "gravity": {
+                "origin": "assumed",
+                "verification": "verified",
+                "source": "SYN-pressure-gravity"
+              },
+              "head": {
+                "origin": "assumed",
+                "verification": "verified",
+                "source": "SYN-pressure-head"
+              }
+            },
+            "warnings": [
+              "Synthetic data. Exclude from experimental evidence.",
+              "Teaching illustration only.",
+              "Scenario inputs present."
+            ],
+            "model": {
+              "id": "M11.head",
+              "unit": "Pa",
+              "evidence": "direct_calculation",
+              "equation": "rho g h",
+              "reference": "Hydrostatic pressure difference for constant density",
+              "assumptions": "Static liquid column above a documented datum. Separate from throat entry.",
+              "tests": "T22,head",
+              "calibration": "not_applicable",
+              "version": "1.0.0"
+            }
+          },
+          "M11.ramp": {
+            "availability": "available",
+            "reason": null,
+            "support": "teaching_only",
+            "limitations": [
+              "unverified_observation:datum",
+              "unverified_observation:dwell",
+              "unverified_observation:first_yes",
+              "unverified_observation:gravity",
+              "unverified_observation:last_no",
+              "unverified_observation:liquid_density",
+              "unverified_observation:resolution"
+            ],
+            "qualifiers": {},
+            "value": {
+              "lower": 98.0665,
+              "upper": 196.133,
+              "lower_inclusive": false,
+              "upper_inclusive": true
+            },
+            "unit": "Pa",
+            "output_origin": "derived",
+            "input_origins": [
+              "assumed"
+            ],
+            "input_verification": [
+              "verified"
+            ],
+            "evidence_class": "observation_summary",
+            "calibration": "not_applicable",
+            "dependencies": {
+              "datum": {
+                "origin": "assumed",
+                "verification": "verified",
+                "source": "SYN-pressure-datum"
+              },
+              "liquid_density": {
+                "origin": "assumed",
+                "verification": "verified",
+                "source": "SYN-pressure-liquid_density"
+              },
+              "gravity": {
+                "origin": "assumed",
+                "verification": "verified",
+                "source": "SYN-pressure-gravity"
+              },
+              "dwell": {
+                "origin": "assumed",
+                "verification": "verified",
+                "source": "SYN-pressure-dwell"
+              },
+              "resolution": {
+                "origin": "assumed",
+                "verification": "verified",
+                "source": "SYN-pressure-resolution"
+              },
+              "last_no": {
+                "origin": "assumed",
+                "verification": "verified",
+                "source": "SYN-pressure-last_no"
+              },
+              "first_yes": {
+                "origin": "assumed",
+                "verification": "verified",
+                "source": "SYN-pressure-first_yes"
+              }
+            },
+            "warnings": [
+              "Synthetic data. Exclude from experimental evidence.",
+              "Teaching illustration only.",
+              "Scenario inputs present."
+            ],
+            "model": {
+              "id": "M11.ramp",
+              "unit": "Pa",
+              "evidence": "observation_summary",
+              "equation": "(rho g h_last_no, rho g h_first_yes]",
+              "reference": "Stepwise bracketing with fixed dwell",
+              "assumptions": "Calibrated height zero, known resolution and fixed dwell. One-sided limits remain one-sided.",
+              "tests": "T22",
+              "calibration": "not_applicable",
+              "version": "1.0.0"
+            }
+          },
+          "M13.delta": {
+            "availability": "available",
+            "reason": null,
+            "support": "teaching_only",
+            "limitations": [
+              "unverified_observation:controls_valid",
+              "unverified_observation:fresh_siblings",
+              "unverified_observation:full_window",
+              "unverified_observation:matched_protocol",
+              "unverified_observation:pet_coupon",
+              "unverified_observation:pet_mat",
+              "unverified_observation:pet_status",
+              "unverified_observation:ps_coupon",
+              "unverified_observation:ps_mat",
+              "unverified_observation:ps_status",
+              "unverified_observation:ps_time",
+              "unverified_observation:window"
+            ],
+            "qualifiers": {},
+            "value": {
+              "lower": 108.0,
+              "upper": null,
+              "lower_inclusive": false,
+              "upper_inclusive": false
+            },
+            "unit": "s",
+            "output_origin": "derived",
+            "input_origins": [
+              "assumed"
+            ],
+            "input_verification": [
+              "verified"
+            ],
+            "evidence_class": "observation_summary",
+            "calibration": "not_applicable",
+            "dependencies": {
+              "controls_valid": {
+                "origin": "assumed",
+                "verification": "verified",
+                "source": "SYN-pair-controls_valid"
+              },
+              "matched_protocol": {
+                "origin": "assumed",
+                "verification": "verified",
+                "source": "SYN-pair-matched_protocol"
+              },
+              "fresh_siblings": {
+                "origin": "assumed",
+                "verification": "verified",
+                "source": "SYN-pair-fresh_siblings"
+              },
+              "ps_mat": {
+                "origin": "assumed",
+                "verification": "verified",
+                "source": "SYN-pair-ps_mat"
+              },
+              "pet_mat": {
+                "origin": "assumed",
+                "verification": "verified",
+                "source": "SYN-pair-pet_mat"
+              },
+              "ps_coupon": {
+                "origin": "assumed",
+                "verification": "verified",
+                "source": "SYN-pair-ps_coupon"
+              },
+              "pet_coupon": {
+                "origin": "assumed",
+                "verification": "verified",
+                "source": "SYN-pair-pet_coupon"
+              },
+              "full_window": {
+                "origin": "assumed",
+                "verification": "verified",
+                "source": "SYN-pair-full_window"
+              },
+              "window": {
+                "origin": "assumed",
+                "verification": "verified",
+                "source": "SYN-pair-window"
+              },
+              "ps_status": {
+                "origin": "assumed",
+                "verification": "verified",
+                "source": "SYN-pair-ps_status"
+              },
+              "ps_time": {
+                "origin": "assumed",
+                "verification": "verified",
+                "source": "SYN-pair-ps_time"
+              },
+              "pet_status": {
+                "origin": "assumed",
+                "verification": "verified",
+                "source": "SYN-pair-pet_status"
+              }
+            },
+            "warnings": [
+              "Synthetic data. Exclude from experimental evidence.",
+              "Teaching illustration only.",
+              "Scenario inputs present."
+            ],
+            "model": {
+              "id": "M13.delta",
+              "unit": "s",
+              "evidence": "observation_summary",
+              "equation": "t_PET_up - t_PS_up",
+              "reference": "Subtract observed times or censor inequalities at common window W",
+              "assumptions": "Fresh matched sibling coupons. Same dose, geometry, gravity and observation window. No directional mechanism inferred.",
+              "tests": "T23-T26",
+              "calibration": "not_applicable",
+              "version": "1.0.0"
+            }
+          }
+        }
+      },
+      "mask": "33249f3ccd29f678bd4173e6746f1df8b2c010091e76c6e23f37052c5457050c",
+      "dryNM": 600.0
+    },
+    "pde": {
+      "probeVm": {
+        "0.25": -32464.391747029826,
+        "0.5": -46935.280993641994,
+        "0.75": -93925.82207455987
+      },
+      "converged": true,
+      "diffusion": {
+        "state": "converged",
+        "effectiveM2S": 1e-09,
+        "minFaceMolS": 2.0000000000000003e-14,
+        "maskSHA256": "709e80c88487a2411e1ee4dfb9f22a861492d20c4765150c0c794abd70f8147c"
+      },
+      "hydraulic": [
+        {
+          "state": "converged",
+          "flowM3S": 5.1225695789464266e-15,
+          "kM2": 6.83009277192857e-14,
+          "maskSHA256": "e996d802fd0e542734151e9dd3560f0cc50b3eaca98c3920221276ee41b02d2f",
+          "axis": "Z",
+          "dropPa": 10.0
+        },
+        {
+          "state": "converged",
+          "flowM3S": -5.1225695789464266e-15,
+          "kM2": 6.83009277192857e-14,
+          "maskSHA256": "e996d802fd0e542734151e9dd3560f0cc50b3eaca98c3920221276ee41b02d2f",
+          "axis": "Z",
+          "dropPa": -10.0
+        }
+      ]
+    },
+    "adaptive": {
+      "radiusM": 1.537696148215212e-05,
+      "units": {
+        "flow": "m³/s",
+        "current": "A",
+        "radius": "m",
+        "span": "m",
+        "density": "kg/m³",
+        "viscosity": "Pa s",
+        "tension": "N/m",
+        "conductivity": "S/m",
+        "liquid": "F/m",
+        "ambient": "F/m",
+        "gravity": "m/s²",
+        "external": "V/m",
+        "charge": "C/m²"
+      },
+      "janusUnits": "Inputs SI and degrees. Results µm, µm², µm³, µs, Pa, pJ and degrees. q is group rate µm³/µs. Flux is integrated volume. Conductance m³/(Pa s). Stage is completed segment count.",
+      "paths": [
+        {
+          "status": "arrival",
+          "face": "A",
+          "duration": 260.7296715108338,
+          "arrival": 260.7296715108338,
+          "warnings": [
+            "Re > 1",
+            "Ca > 0.01"
+          ]
+        },
+        {
+          "status": "pinned",
+          "face": "B",
+          "duration": 567.8369642404115,
+          "arrival": null,
+          "warnings": [
+            "Re > 1",
+            "Ca > 0.01"
+          ]
+        }
+      ]
+    }
+  }
+}

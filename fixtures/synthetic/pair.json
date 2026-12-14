@@ -1,0 +1,91 @@
+{
+  "schema_version": "1.0.0",
+  "id": "SYN-pair",
+  "mode": "teaching",
+  "synthetic": true,
+  "requests": [
+    "M13.delta"
+  ],
+  "inputs": {
+    "window": {
+      "origin": "assumed",
+      "verification": "verified",
+      "source": "SYN-pair-window",
+      "value": 120,
+      "kind": "window",
+      "unit": "s",
+      "original": "120 s",
+      "basis": "verified_common_window"
+    },
+    "ps_time": {
+      "origin": "assumed",
+      "verification": "verified",
+      "source": "SYN-pair-ps_time",
+      "value": 12,
+      "kind": "arrival",
+      "unit": "s",
+      "original": "12 s",
+      "basis": "receiving_face_event"
+    },
+    "ps_status": {
+      "origin": "assumed",
+      "verification": "verified",
+      "source": "SYN-pair-ps_status",
+      "value": "event"
+    },
+    "pet_status": {
+      "origin": "assumed",
+      "verification": "verified",
+      "source": "SYN-pair-pet_status",
+      "value": "censored"
+    },
+    "ps_mat": {
+      "origin": "assumed",
+      "verification": "verified",
+      "source": "SYN-pair-ps_mat",
+      "value": "SYN-M"
+    },
+    "pet_mat": {
+      "origin": "assumed",
+      "verification": "verified",
+      "source": "SYN-pair-pet_mat",
+      "value": "SYN-M"
+    },
+    "ps_coupon": {
+      "origin": "assumed",
+      "verification": "verified",
+      "source": "SYN-pair-ps_coupon",
+      "value": "SYN-A"
+    },
+    "pet_coupon": {
+      "origin": "assumed",
+      "verification": "verified",
+      "source": "SYN-pair-pet_coupon",
+      "value": "SYN-B"
+    },
+    "matched_protocol": {
+      "origin": "assumed",
+      "verification": "verified",
+      "source": "SYN-pair-matched_protocol",
+      "value": true
+    },
+    "fresh_siblings": {
+      "origin": "assumed",
+      "verification": "verified",
+      "source": "SYN-pair-fresh_siblings",
+      "value": true
+    },
+    "controls_valid": {
+      "origin": "assumed",
+      "verification": "verified",
+      "source": "SYN-pair-controls_valid",
+      "value": true
+    },
+    "full_window": {
+      "origin": "assumed",
+      "verification": "verified",
+      "source": "SYN-pair-full_window",
+      "value": true
+    }
+  }
+}

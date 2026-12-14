@@ -1,0 +1,79 @@
+.hydstage {
+  display: flex;
+  position: relative;
+  justify-content: center;
+  align-items: center;
+  background:
+    radial-gradient(#263b4b 0.8px, transparent 1px) 0 0/14px 14px,
+    #16222d;
+  padding: 12px 0;
+  min-height: 188px;
+  color: #c8dfeb;
+}
+.hydstage code {
+  position: absolute;
+  font:
+    11px/1.6 Menlo,
+    monospace;
+  top: 8px;
+  left: 8px;
+  background: #0c161ecf;
+  padding: 5px;
+  z-index: 1;
+  pointer-events: none;
+}
+.hydstage code:last-child {
+  left: auto;
+  top: auto;
+  right: 8px;
+  bottom: 8px;
+  text-align: right;
+}
+.hydstage > div {
+  position: relative;
+  outline: 1px solid #8094a1;
+}
+.hydstage canvas {
+  width: 100%;
+  display: block;
+  image-rendering: pixelated;
+  cursor: crosshair;
+}
+.hydstage svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  filter: drop-shadow(0 1px 1px #000b);
+}
+.hydro .trlegend i {
+  background: linear-gradient(90deg, #23419c, #0fbcaf, #f9e32e);
+}
+.hydro .trlegend .signed {
+  background: linear-gradient(90deg, #2260e6, #8bd073, #f4601e);
+}
+.hydro .trplot {
+  max-height: 205px;
+}
+.hydro .mbar code {
+  font-size: 11px;
+}
+.hydro .mnum input {
+  width: 35%;
+}
+.hydro .hydscreen {
+  color: var(--blue);
+  font-weight: 600;
+}
+.hydro .mleft button {
+  line-height: 1.3;
+}
+@container (max-width:690px) {
+  .hydstage code {
+    font-size: 10px;
+  }
+  .hydstage {
+    padding: 45px 0;
+  }
+}

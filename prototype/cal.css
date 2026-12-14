@@ -1,0 +1,275 @@
+.calnav,
+.calrow,
+.calbusy {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+.calnav,
+.calbusy {
+  padding: 5px 10px;
+  background: var(--strip);
+  border-bottom: 1px solid var(--line);
+}
+.calnav button {
+  border-color: transparent;
+  background: transparent;
+}
+.calnav button[aria-pressed="true"],
+.calrow button[aria-pressed="true"] {
+  background: var(--select);
+  border-color: var(--accent);
+  color: var(--accent);
+}
+.calbusy {
+  font:
+    12px Menlo,
+    monospace;
+}
+.calrow {
+  margin: 6px 0;
+}
+.calibration aside {
+  flex: none;
+  min-width: 255px;
+  max-width: 45vw;
+  background: var(--panel);
+  overflow: auto;
+}
+.calibration fieldset {
+  border: 0;
+  min-inline-size: 0;
+  padding: 10px 14px;
+  margin: 0;
+}
+.calibration aside fieldset {
+  padding: 0 10px 10px;
+}
+.calibration .calhead {
+  background: var(--strip);
+  font-size: 12px;
+  font-weight: 650;
+  letter-spacing: 0.2px;
+  margin: 12px -10px 7px;
+  padding: 6px 10px;
+  border-block: 1px solid var(--line);
+}
+.calibration .calhead:first-child {
+  margin-top: 0;
+  border-top: 0;
+}
+.calibration .calfield,
+.calibration .calaxis,
+.calibration .calpair {
+  display: grid;
+  align-items: center;
+  grid-template-columns: minmax(90px, 1.6fr) minmax(48px, 1fr) minmax(75px, 1fr);
+  gap: 5px;
+  margin: 5px 0;
+}
+.calibration .calpair {
+  grid-template-columns: 1.4fr 1fr;
+}
+.calibration input:not([type="checkbox"]),
+.calibration select {
+  width: 100%;
+  padding: 3px 5px;
+}
+.calibration input:not([type="checkbox"]) {
+  font:
+    12px Menlo,
+    monospace;
+  text-align: right;
+}
+.calibration label {
+  display: block;
+  font-size: 12px;
+  margin: 6px 0;
+}
+.calibration input[type="checkbox"] {
+  min-height: 0;
+  vertical-align: middle;
+}
+.calibration .calrow select {
+  width: auto;
+}
+.calibration .applycal {
+  width: 100%;
+  margin-top: 10px;
+  position: sticky;
+  bottom: 0;
+}
+.calibration input[type="range"] {
+  min-height: 16px;
+  accent-color: var(--accent);
+}
+.calibration textarea,
+.calibration pre {
+  display: block;
+  color: var(--ink);
+  background: var(--field);
+  border: 1px solid var(--edge);
+  width: 100%;
+  font:
+    12px/1.55 Menlo,
+    monospace;
+  padding: 8px;
+  white-space: pre;
+  overflow: auto;
+  resize: vertical;
+  max-height: 310px;
+}
+.calibration main {
+  display: block;
+}
+.calpaper {
+  padding: 12px 18px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+  color: var(--blue);
+  background: radial-gradient(var(--drawing) 0.85px, transparent 1px) 0 0/12px
+    12px var(--canvas);
+  border-bottom: 1px solid var(--line);
+  font:
+    12px Menlo,
+    monospace;
+}
+.calpaper h1 {
+  font:
+    600 19px -apple-system,
+    BlinkMacSystemFont,
+    sans-serif;
+  color: var(--ink);
+}
+.calpaper strong {
+  font:
+    600 22px Menlo,
+    monospace;
+  background: var(--canvas);
+  padding: 4px 6px;
+}
+.calpaper small {
+  font-size: 14px;
+}
+.calibration .calchart {
+  margin-top: 8px;
+  border: 1px solid var(--line);
+  background: #080b0d;
+}
+.calchart [role="img"] {
+  height: clamp(240px, 34vh, 430px);
+}
+.calchart .strip {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+.calplots {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+.calibration .calgrid {
+  overflow: auto;
+  max-height: 270px;
+}
+.calibration table {
+  font-size: 12px;
+  width: 100%;
+  border-collapse: collapse;
+}
+.calibration td,
+.calibration th {
+  border: 1px solid var(--line);
+  white-space: nowrap;
+  padding: 5px 9px;
+  text-align: right;
+}
+.calibration td {
+  font-family: Menlo, monospace;
+}
+.calibration th {
+  background: var(--strip);
+  position: sticky;
+  top: 0;
+}
+.calibration th:first-child,
+.calibration td:first-child {
+  text-align: left;
+  font-family: inherit;
+}
+.calibration details {
+  margin: 12px 0;
+  border-top: 1px solid var(--line);
+  padding: 8px 0;
+}
+.calibration summary {
+  color: var(--blue);
+  font-weight: 600;
+  cursor: pointer;
+}
+.calibration small {
+  color: var(--muted);
+}
+.calibration dl {
+  display: flex;
+  flex-wrap: wrap;
+  background: var(--panel);
+  margin: 8px 0;
+  border: 1px solid var(--line);
+}
+.calibration dl > div {
+  padding: 6px 12px;
+  border-right: 1px solid var(--line);
+  font-size: 12px;
+}
+.calibration dd {
+  margin: 0;
+  color: var(--blue);
+  font:
+    600 13px Menlo,
+    monospace;
+}
+.calibration .caution {
+  color: var(--warn);
+  border-left: 2px solid currentColor;
+  padding-left: 8px;
+}
+@container (max-width:760px) {
+  .calibration .calplots {
+    grid-template-columns: 1fr;
+  }
+}
+@media (max-width: 760px) {
+  .workspace.calibration {
+    display: block;
+    overflow: auto;
+  }
+  .calibration aside {
+    width: 100% !important;
+    max-width: none;
+    min-width: 0;
+  }
+  .calibration .divider {
+    display: none;
+  }
+  .calibration main {
+    overflow: visible;
+  }
+  .calnav {
+    gap: 2px;
+  }
+  .calnav button {
+    padding-inline: 4px;
+  }
+  .calibration fieldset {
+    padding: 8px;
+  }
+  .calibration .calplots {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,276 @@
+.stree button {
+  width: 100%;
+  display: flex;
+  justify-content: flex-start;
+  gap: 10px;
+  align-items: center;
+  background: transparent;
+  border-color: transparent;
+  text-align: left;
+  margin: 1px 0;
+}
+.stree button b,
+.pcode {
+  font:
+    600 11px Menlo,
+    monospace;
+  color: var(--blue);
+}
+.pcode {
+  margin-right: 10px;
+}
+.stree button:hover {
+  background: var(--bar);
+}
+.stree button[aria-pressed='true'],
+.physics button.mexample[aria-pressed='true'] {
+  border-color: var(--line);
+  background: var(--select);
+  font-weight: 600;
+}
+.conditional {
+  border-left: 2px solid var(--accent);
+  padding-left: 8px;
+}
+.physics .mnum input {
+  width: 30%;
+}
+.physics .mnum select,
+.physics .mnum small {
+  width: 67px;
+  font-size: 11px;
+}
+.physics .mnum {
+  margin: 9px 0;
+}
+.physics .mleft p,
+.physics .mright p {
+  line-height: 1.5;
+}
+.physics .mexample {
+  padding: 6px;
+}
+.pconfirm {
+  display: block;
+  margin: 9px 0;
+}
+.physmain {
+  font-size: 12px;
+}
+.physmain > * {
+  flex-shrink: 0;
+}
+.pfgrid,
+.study {
+  display: grid;
+  grid-template-columns: 48% 52%;
+  background: #0c161e;
+  color: #cedfed;
+}
+.pfgrid {
+  flex: 1;
+  align-items: center;
+}
+.pprofile {
+  align-self: stretch;
+  border-left: 1px solid #354550;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.pprofile .mbar {
+  background: #16242e;
+  border-color: #374654;
+}
+.ptrace {
+  display: block;
+  width: 100%;
+  fill: #c3d4e0;
+  font:
+    13px Menlo,
+    monospace;
+  background: #09131a;
+}
+.heat {
+  text-align: center;
+  padding: 12px 33px;
+  font:
+    11px/1.6 Menlo,
+    monospace;
+}
+.fieldframe {
+  position: relative;
+  margin: 7px auto;
+  outline: 1px solid #b6c6ce;
+}
+.fieldframe canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+  cursor: crosshair;
+  image-rendering: pixelated;
+}
+.fieldframe i {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  border-left: 1px dashed white;
+  pointer-events: none;
+}
+.zlabel,
+.rim {
+  position: absolute;
+  writing-mode: vertical-rl;
+  top: 50%;
+  white-space: nowrap;
+}
+.zlabel {
+  right: calc(100% + 6px);
+  transform: translateY(-50%) rotate(180deg);
+}
+.rim {
+  left: calc(100% + 6px);
+  transform: translateY(-50%);
+}
+.pcolor {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  margin: 9px -12px;
+}
+.pcolor div {
+  height: 9px;
+  flex: 1;
+  background: linear-gradient(to right, #101f48, #24509f, #1a9fbb, #66d3a4, #f6dd68, #fa7a40);
+}
+.radial {
+  padding: 12px 16px;
+  line-height: 1.5;
+}
+.radial input {
+  width: 100%;
+  accent-color: #80cfff;
+}
+.radial b {
+  color: #94d8f7;
+}
+.radial hr {
+  border: 0;
+  border-top: 1px solid #40525c;
+}
+.pwrap {
+  overflow: auto;
+}
+.pwrap table {
+  font:
+    12px Menlo,
+    monospace;
+  width: 100%;
+  border-collapse: collapse;
+  text-align: right;
+  white-space: nowrap;
+}
+.pwrap td,
+.pwrap th {
+  padding: 6px 8px;
+  color: var(--ink);
+  border: 1px solid var(--line);
+}
+.pwrap th {
+  background: var(--panel);
+  font: 600 12px system-ui;
+}
+.pnotice {
+  padding: 10px 14px;
+  color: var(--muted);
+  line-height: 1.6;
+}
+.pnotice b {
+  color: var(--success);
+}
+.strand {
+  color: var(--blue);
+  background: radial-gradient(var(--drawing) 0.8px, transparent 1px) 0 0/14px 14px;
+}
+.strand svg {
+  display: block;
+  max-height: 230px;
+  width: 100%;
+  fill: currentColor;
+  font:
+    13px Menlo,
+    monospace;
+}
+.pvalue {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  padding: 13px 18px;
+  font:
+    15px Menlo,
+    monospace;
+  background: var(--panel);
+  gap: 12px;
+}
+.pvalue strong {
+  font-size: 21px;
+  color: var(--blue);
+}
+.study {
+  grid-template-columns: 1fr 220px;
+  align-items: center;
+}
+@container (max-width:660px) {
+  .pfgrid,
+  .study {
+    display: block;
+  }
+  .heat {
+    max-width: 430px;
+    margin: auto;
+  }
+  .pprofile {
+    display: block;
+  }
+  .pvalue {
+    font-size: 12px;
+  }
+}
+@media (max-width: 1120px) {
+  .physics .mbody {
+    grid-template-columns: 38% 62%;
+  }
+  .physics main {
+    grid-row: 2;
+    grid-column: 1/-1;
+    display: block;
+    overflow: visible;
+  }
+  .physics .mleft,
+  .physics .mright {
+    grid-row: 1;
+  }
+  .physics .mleft {
+    grid-column: 1;
+  }
+  .physics .mright {
+    grid-column: 2;
+  }
+  .physics .mtools {
+    position: static;
+  }
+}
+@media (max-width: 560px) {
+  .physics .mbody {
+    display: flex;
+    flex-direction: column;
+  }
+  .physics .mright {
+    order: 1;
+  }
+  .physics main {
+    order: 2;
+    flex: none;
+  }
+}

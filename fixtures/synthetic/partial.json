@@ -1,0 +1,145 @@
+{
+  "schema_version": "1.0.0",
+  "id": "SYN-partial",
+  "mode": "teaching",
+  "synthetic": true,
+  "requests": [
+    "M01.loading",
+    "M01.wt",
+    "M01.wv",
+    "M05.field",
+    "M05.ratio"
+  ],
+  "inputs": {
+    "polymer_mass": {
+      "origin": "assumed",
+      "verification": "verified",
+      "source": "SYN-partial-polymer_mass",
+      "value": 0.6,
+      "kind": "polymer_mass",
+      "unit": "g",
+      "original": "0.6 g",
+      "basis": "dry_charged_polymer"
+    },
+    "charged_volume": {
+      "origin": "assumed",
+      "verification": "verified",
+      "source": "SYN-partial-charged_volume",
+      "value": 4,
+      "kind": "charged_volume",
+      "unit": "mL",
+      "original": "4 mL",
+      "basis": "added_solvent"
+    },
+    "final_volume": {
+      "origin": "assumed",
+      "verification": "unknown",
+      "source": "SYN-partial-final_volume",
+      "value": null,
+      "kind": "final_volume",
+      "unit": "mL",
+      "original": "unavailable",
+      "basis": "final_solution",
+      "reason": "not measured"
+    },
+    "voltage": {
+      "origin": "assumed",
+      "verification": "verified",
+      "source": "SYN-partial-voltage",
+      "value": 12,
+      "kind": "voltage",
+      "unit": "kV",
+      "original": "12 kV",
+      "basis": "potential_difference"
+    },
+    "gap": {
+      "origin": "assumed",
+      "verification": "verified",
+      "source": "SYN-partial-gap",
+      "value": 15,
+      "kind": "gap",
+      "unit": "cm",
+      "original": "15 cm",
+      "basis": "electrode_separation"
+    },
+    "test_current": {
+      "origin": "assumed",
+      "verification": "unknown",
+      "source": "SYN-partial-test_current",
+      "value": null,
+      "kind": "current",
+      "unit": "µA",
+      "original": "unavailable",
+      "basis": "jet_current_magnitude",
+      "reason": "not measured"
+    },
+    "ref_current": {
+      "origin": "assumed",
+      "verification": "verified",
+      "source": "SYN-partial-ref_current",
+      "value": 1,
+      "kind": "current",
+      "unit": "µA",
+      "original": "1 µA",
+      "basis": "jet_current_magnitude"
+    },
+    "test_flow": {
+      "origin": "assumed",
+      "verification": "verified",
+      "source": "SYN-partial-test_flow",
+      "value": 1,
+      "kind": "flow",
+      "unit": "mL/h",
+      "original": "1 mL/h",
+      "basis": "jet_volume_rate"
+    },
+    "ref_flow": {
+      "origin": "assumed",
+      "verification": "verified",
+      "source": "SYN-partial-ref_flow",
+      "value": 1,
+      "kind": "flow",
+      "unit": "mL/h",
+      "original": "1 mL/h",
+      "basis": "jet_volume_rate"
+    },
+    "test_tension": {
+      "origin": "assumed",
+      "verification": "verified",
+      "source": "SYN-partial-test_tension",
+      "value": 30,
+      "kind": "tension",
+      "unit": "mN/m",
+      "original": "30 mN/m",
+      "basis": "jet_solution"
+    },
+    "ref_tension": {
+      "origin": "assumed",
+      "verification": "verified",
+      "source": "SYN-partial-ref_tension",
+      "value": 30,
+      "kind": "tension",
+      "unit": "mN/m",
+      "original": "30 mN/m",
+      "basis": "jet_solution"
+    },
+    "comparable_jets": {
+      "origin": "assumed",
+      "verification": "verified",
+      "source": "SYN-partial-comparable_jets",
+      "value": true
+    },
+    "credible_current": {
+      "origin": "assumed",
+      "verification": "verified",
+      "source": "SYN-partial-credible_current",
+      "value": true
+    },
+    "same_medium": {
+      "origin": "assumed",
+      "verification": "verified",
+      "source": "SYN-partial-same_medium",
+      "value": true
+    }
+  }
+}

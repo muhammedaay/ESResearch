@@ -1,0 +1,25 @@
+# Local runtimes and caches
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+node_modules/
+.DS_Store
+Thumbs.db
+.env
+.env.*
+!.env.example
+# Local study output and review-only artifacts
+ES-wheels/
+Scratch/
+FontCache/
+*.log
+*.junit.xml
+private_release_control/
+private_review/
+# Release packages belong in the release asset store, not in the source history.
+ESResearch_*_Review.zip
+ESResearch_*_Verification_Package.zip
+# Do not ignore prototype/dist: the bundled assets are intentional.

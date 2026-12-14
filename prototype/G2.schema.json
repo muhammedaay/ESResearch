@@ -1,0 +1,201 @@
+{
+  "type": "object",
+  "properties": {
+    "version": {
+      "const": "1.0.0"
+    },
+    "synthetic": {
+      "const": true
+    },
+    "mode": {
+      "enum": [
+        "teaching",
+        "research"
+      ]
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^SYN-[A-Za-z0-9_-]{1,48}$"
+    },
+    "revision": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 1000000000
+    },
+    "layers": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 8,
+      "items": {
+        "oneOf": [
+          {
+            "type": "object",
+            "properties": {
+              "mat": {
+                "type": "string",
+                "pattern": "^SYN-[A-Za-z0-9_-]{1,48}$"
+              },
+              "up": {
+                "enum": [
+                  "A",
+                  "B"
+                ]
+              },
+              "label": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 40
+              },
+              "kind": {
+                "const": "manual"
+              },
+              "evidence": {
+                "type": "object",
+                "required": [
+                  "material"
+                ],
+                "propertyNames": {
+                  "enum": [
+                    "material",
+                    "thickness",
+                    "area",
+                    "dry_mass",
+                    "conditioned",
+                    "solid_density",
+                    "void_fraction",
+                    "support_id",
+                    "sem_diameter",
+                    "orientation"
+                  ]
+                }
+              }
+            },
+            "required": [
+              "mat",
+              "up",
+              "label",
+              "kind",
+              "evidence"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "mat": {
+                "type": "string",
+                "pattern": "^SYN-[A-Za-z0-9_-]{1,48}$"
+              },
+              "up": {
+                "enum": [
+                  "A",
+                  "B"
+                ]
+              },
+              "label": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 40
+              },
+              "kind": {
+                "const": "g1"
+              },
+              "digest": {
+                "type": "string",
+                "pattern": "^[a-f0-9]{64}$"
+              }
+            },
+            "required": [
+              "mat",
+              "up",
+              "label",
+              "kind",
+              "digest"
+            ],
+            "additionalProperties": false
+          }
+        ]
+      }
+    },
+    "cases": {
+      "type": "array",
+      "maxItems": 12,
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^C-[a-z0-9]{1,16}$"
+          },
+          "model": {
+            "enum": [
+              "M11.entry",
+              "M11.head",
+              "M11.ramp",
+              "M13.delta"
+            ]
+          },
+          "condition": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 60
+          },
+          "parent": {
+            "type": "string"
+          },
+          "face": {
+            "enum": [
+              "top",
+              "bottom",
+              "both",
+              "A",
+              "B"
+            ]
+          },
+          "target": {
+            "type": "string"
+          },
+          "inputs": {
+            "type": "object"
+          },
+          "context": {
+            "type": "object",
+            "propertyNames": {
+              "enum": [
+                "dose",
+                "aperture",
+                "edge_seal",
+                "gravity_direction",
+                "receiving_face",
+                "protocol"
+              ]
+            }
+          }
+        },
+        "required": [
+          "id",
+          "model",
+          "condition",
+          "parent",
+          "face",
+          "target",
+          "inputs",
+          "context"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": [
+    "version",
+    "synthetic",
+    "mode",
+    "id",
+    "revision",
+    "layers",
+    "cases"
+  ],
+  "additionalProperties": false,
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "description": "G2 1.0.0 scenario. Server verifies complete G1 snapshots by digest, unique IDs, associations, material roles and the 1.1.0 scientific input contract."
+}
