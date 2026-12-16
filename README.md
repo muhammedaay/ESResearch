@@ -1,4 +1,8 @@
-# ESResearch
+<p align="center">
+  <img src="docs/images/esresearch.png" alt="ESR logo" width="100">
+</p>
+
+<h1 align="center">ESResearch</h1>
 
 **Scientific computing and simulation workbench for electrospinning and fibrous membranes.**
 
