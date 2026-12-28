@@ -11,6 +11,7 @@ import webbrowser
 from typing import Literal
 
 import uvicorn
+from lifetime import Lifetime, DesktopServer
 from fastapi import FastAPI, Request
 from fastapi.exceptions import RequestValidationError
 from fastapi.responses import JSONResponse
@@ -105,6 +106,8 @@ def main():
 
         from registry import CATALOG
 
+        life = Lifetime()
+        life.register(app, host, key)
         records = OrderedDict()
         series = OrderedDict()
         publications = OrderedDict()
@@ -181,6 +184,8 @@ def main():
 
         @app.middleware("http")
         async def boundary(req: Request, next_handler):
+            if life.closing:
+                return JSONResponse({"error": "Session closing"}, 503)
             if (
                 any(
                     len(req.headers.getlist(k)) > 1
@@ -242,7 +247,7 @@ def main():
                     "Cache-Control": "no-store",
                     "Referrer-Policy": "no-referrer",
                     "X-Content-Type-Options": "nosniff",
-                    "Content-Security-Policy": "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' data: blob:; connect-src 'self'; frame-ancestors 'none'; object-src 'none'; base-uri 'none'; form-action 'none'",
+                    "Content-Security-Policy": f"default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' data: blob:; connect-src 'self' ws://{host}; frame-ancestors 'none'; object-src 'none'; base-uri 'none'; form-action 'none'",
                 }
             )
             return res
@@ -351,14 +356,8 @@ def main():
             return delivery.deliver(path, files, req.action)
 
         @app.post("/api/quit")
-        def stop():
-            morphology.clear(shutdown=True)
-            physics.clear(end=True)
-            charged.clear(end=True)
-            janus.clear(end=True)
-            transport.clear(end=True)
-            calibration.clear(end=True)
-            server.should_exit = True
+        async def stop():
+            life.closing = True
             return {"closed": True}
 
         # Only the built entry point and immutable direct asset names. No path
@@ -383,7 +382,7 @@ def main():
                 return JSONResponse({"error": "Asset unavailable"}, 404)
             return FileResponse(path)
 
-        server = uvicorn.Server(
+        server = DesktopServer(
             uvicorn.Config(
                 app,
                 host="127.0.0.1",
@@ -392,21 +391,57 @@ def main():
                 limit_concurrency=24,
                 log_level="critical",
                 proxy_headers=False,
-            )
+                ws="websockets",
+                ws_max_size=256,
+                ws_max_queue=2,
+                ws_per_message_deflate=False,
+                ws_ping_interval=12,
+                ws_ping_timeout=45,
+                timeout_graceful_shutdown=30,
+            ),
+            life,
+            [lambda: morphology.clear(shutdown=True)] + [
+                (lambda obj=obj: obj.clear(end=True))
+                for obj in (charged, janus, physics, transport, calibration)
+            ],
         )
         url = origin + "/#" + ticket
         sock.listen()
+        if os.environ.get("ES_DESKTOP_PIPE") == "1":
+            import threading
+
+            def monitor():
+                # EOF also covers a launcher killed by the operating system.
+                try:
+                    os.read(sys.stdin.fileno(), 1)
+                finally:
+                    server.should_exit = True
+
+            threading.Thread(target=monitor, daemon=True).start()
         if options.test_session:
             print(url, flush=True)
         else:
             import threading
 
-            threading.Timer(0.35, lambda: webbrowser.open(url)).start()
+            def launch():
+                try:
+                    if webbrowser.open(url):
+                        return
+                except Exception:
+                    pass
+                server.launch_failed = True
+                server.should_exit = True
+
+            opener = threading.Timer(0.35, launch)
+            opener.daemon = True
+            opener.start()
             print(
-                "ESResearch local workbench. Use End session or Control-C to close.",
+                "ESResearch local workbench. Close the last tab to finish.",
                 flush=True,
             )
         server.run(sockets=[sock])
+        if getattr(server, "launch_failed", False):
+            raise SystemExit("Cannot open the default browser.")
 
 
 if __name__ == "__main__":

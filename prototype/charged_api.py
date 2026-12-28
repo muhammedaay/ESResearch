@@ -149,6 +149,7 @@ class Session:
                     guard(key == self.key, "Cancelled.")
                     proc = subprocess.Popen(
                         [sys.executable, str(Path(charged.__file__).resolve())],
+                        creationflags=getattr(subprocess, "CREATE_NO_WINDOW", 0),
                         stdin=subprocess.PIPE,
                         stdout=subprocess.PIPE,
                         stderr=subprocess.DEVNULL,

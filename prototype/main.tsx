@@ -12,6 +12,7 @@ import React, { useEffect, useRef, useState } from 'react';
 import { createRoot } from 'react-dom/client';
 import {
   api,
+  closePresence,
   Catalog,
   fmt,
   Mode,
@@ -331,10 +332,19 @@ function App() {
           {dark ? 'Graphite' : 'Light'}
         </button>
         <button
+          disabled={!cat}
+          title="Open another tab in this session. Temporary studies are shared."
+          onClick={() => window.open(location.pathname, '_blank')}
+        >
+          New tab
+        </button>
+        <button
+          title="Close all tabs in this session. Closing the last tab also ends it automatically."
           disabled={!!busy || !cat}
           onClick={() =>
             action('Closing', async () => {
               await api('quit');
+              closePresence();
               end(true);
             })
           }

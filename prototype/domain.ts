@@ -110,16 +110,9 @@ export class Problem extends Error {
     super(message);
   }
 }
-let ticket = location.hash.slice(1);
-history.replaceState(null, '', location.pathname);
-const session = fetch('/api/session', {
-  method: 'POST',
-  headers: { Authorization: 'Bearer ' + ticket, 'Content-Type': 'application/json' },
-  body: '{}',
-})
-  .then(async (r) => (r.ok ? (await r.json()).session : null))
-  .catch(() => null);
-ticket = '';
+import { authorize } from './presence';
+export { closePresence } from './presence';
+const session = authorize().catch(() => null);
 export async function request(action: string, body: object): Promise<Response> {
   const key = await session;
   if (!key)

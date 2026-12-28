@@ -20,7 +20,7 @@ def test_readers_and_identity():
         and "101:2008" in sources["gum"]["venue"]
     )
     assert len(studies) == 18 and "deferred" in studies["S3.wet"]["limits"]
-    assert desktop.APP_VERSION == "1.0.0-rc.2"
+    assert desktop.APP_VERSION == "1.0.0-rc.3"
     assert (
         json.loads((ROOT / "package-lock.json").read_text())["packages"][""]["version"]
         == desktop.APP_VERSION

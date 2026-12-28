@@ -42,6 +42,8 @@ pip(
     "prototype/charged-requirements.txt",
     "-r",
     "prototype/build.lock",
+    "-r",
+    "prototype/session.lock",
     *origin,
 )
 pip(

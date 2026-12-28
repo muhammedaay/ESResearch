@@ -6,7 +6,7 @@ type: software
 authors:
   - family-names: Ay
     given-names: Muhammed
-version: "1.0.0-rc.2"
+version: "1.0.0-rc.3"
 license: BSD-3-Clause
 keywords:
   - electrospinning
