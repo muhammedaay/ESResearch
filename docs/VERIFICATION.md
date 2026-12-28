@@ -1,3 +1,27 @@
+# Verification · 1.0.0-rc.3 desktop
+
+Application and test scope are separate from the historical RC2 record below. The source tree for the scientific core, tests under tests/, fixtures, uv.lock, equations and model cards is unchanged from fab5b86. The RC2 application version assertion was advanced and five lifecycle tests were added.
+
+| Check | macOS Apple M4 arm64 | Windows x64 |
+| --- | --- | --- |
+| RC3 source suite | 176 core + 678 application, no failures or skips | 176 core + 678 application, no failures or skips |
+| Science | 8 canonical hashes, 13 G1 and 4 G2 exact replays, all three comparison groups | Same checks passed |
+| Extracted archive | Native application, Chrome and automated WebKit | Native executable, Chrome on Windows Server 2025 |
+
+The local Mac reproduced 849/849 tests on the pre-change checkout. RC3 verification used CPython 3.13.5, NumPy 2.5.5, SciPy 1.18.1 and core 0.1.1. Relative tolerances remain 1e−12 analytical, 1e−9 PDE and 1e−6 adaptive. [Native Windows build and test steps](https://github.com/muhammedaay/ESResearch/actions/runs/52307592419) include the runtime and launcher.
+
+### Scientific and lifecycle probes
+
+The extracted packages ran M05.field at 80,000 V/m, synthetic G1 and all four G2 outputs, calibration, S1 mask equality, S2 convergence, S3 dry diameter and charged subprocess, and S4 reverse arrival at 153.055517 µs. PDF and SVG downloads and the manifest matched archived files byte for byte. The manual quit control remained functional. Production launch opens the default browser. For automation the same launcher passes the private launch URL via a pipe to an isolated browser instead. Tests used temporary Unicode folders and blocked external page requests.
+
+Last-tab and last-window checks require launcher exit, descendant exit and refusal of TCP connections. Further checks cover reload, two tabs, background activity, a forced transport reset, independent instances, killing a dedicated test browser, closing during a native solve and export, invalid startup, ticket reuse, bad WebSocket credentials, unexpected origins and unauthorized quit.
+
+### Limits
+
+Wake recovery and startup expiry use simulated clocks. There was no physical sleep or fresh physically disconnected RC3 campaign. A dropped browser process, discarded tab and prolonged network interruption can all result in session loss. WebKit is engine coverage only. Safari automation was unavailable and the Firefox automation build failed to initialize its profile. No claim is made for these browsers, a physical Windows workstation, institution-specific security policies, or clinical or laboratory validity.
+
+---
+
 # Verification — RC2 baseline
 
 Frozen candidate: `8461433c2f8771143eef608a0e5aa50b0b9375e7` (application `1.0.0-rc.2`, scientific core `0.1.1`). Evidence dated 14–15 December 2026. This is a sanitized baseline summary; a new runtime build requires its own final evidence and identification. This staging package retains all RC2 runtime and test files byte-for-byte; the newly assembled ZIP has not been run on native hosts.
