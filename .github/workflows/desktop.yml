@@ -83,6 +83,14 @@ jobs:
           if [ "$RUNNER_OS" = Windows ]; then
             "$KIT" -u tools/desktop_smoke.py --browser msedge "$EXE"
           fi
+      - name: Verify installed bytes after application shutdown
+        shell: bash
+        run: |
+          set -euo pipefail
+          "$KIT" tools/desktop_integrity.py out/ESResearch-*.zip "Ölçü Test"
+          if [ "$RUNNER_OS" = macOS ]; then
+            codesign --verify --strict "Ölçü Test/ESResearch.app"
+          fi
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
         with:
           name: verified-${{ matrix.os }}

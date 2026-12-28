@@ -231,7 +231,7 @@ class Session(charged_api.Session):
                 with self.lock:
                     guard(self.key == key, "Cancelled.")
                     self.proc = proc = subprocess.Popen(
-                        [sys.executable, str(Path(janus.__file__).resolve())],
+                        [sys.executable, "-E", "-s", "-B", str(Path(janus.__file__).resolve())],
                         creationflags=getattr(subprocess, "CREATE_NO_WINDOW", 0),
                         stdin=subprocess.PIPE,
                         stdout=subprocess.PIPE,
