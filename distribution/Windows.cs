@@ -24,11 +24,17 @@ internal static class Launcher {
             start.UseShellExecute = false;
             start.CreateNoWindow = true;
             start.RedirectStandardInput = true;
-            start.RedirectStandardOutput = test;
+            // A GUI process started from Explorer has no console handles.
+            // Give the Python logging stack real streams in both launch modes.
+            start.RedirectStandardOutput = true;
+            start.RedirectStandardError = true;
             using (var server = Process.Start(start)) {
+                server.BeginErrorReadLine();
                 if (test) {
                     Console.WriteLine(server.StandardOutput.ReadLine());
                     Console.Out.Flush();
+                } else {
+                    server.BeginOutputReadLine();
                 }
                 server.WaitForExit();
                 if (server.ExitCode == 0) return 0;

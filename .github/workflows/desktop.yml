@@ -3,6 +3,9 @@ on:
   workflow_dispatch:
   push:
     branches: [rc3-desktop, main]
+    paths-ignore:
+      - "docs/*.md"
+      - "SHA256SUMS"
 permissions:
   contents: read
 jobs:
@@ -11,7 +14,9 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        os: [windows-2025, macos-26]
+        # Hosted arm64 macOS capacity can be unavailable. Manual builds
+        # exercise both systems. Every code push gates Windows distribution.
+        os: ${{ fromJSON(github.event_name == 'workflow_dispatch' && '["windows-2025","macos-26"]' || '["windows-2025"]') }}
     runs-on: ${{ matrix.os }}
     timeout-minutes: 45
     env:
@@ -69,6 +74,9 @@ jobs:
         run: |
           set -euo pipefail
           "$PY" prototype/verify.py
+      - name: Crash, interruption, concurrent launch, active worker and export
+        shell: bash
+        run: '"$KIT" -u tools/desktop_faults.py "$EXE"'
       - name: Native restart and shutdown stress
         shell: bash
         run: |

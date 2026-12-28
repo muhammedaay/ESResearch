@@ -33,9 +33,11 @@ def run(cmd, home):
         def done(start, limit=11):
             assert proc.wait(timeout=limit) == 0
             assert not psutil.wait_procs(children, timeout=2)[1]
+            # A refused TCP connection on Windows can itself take seconds.
+            elapsed = round(time.monotonic()-start, 3)
             with socket.socket() as sock:
                 assert sock.connect_ex(("127.0.0.1", addr.port)) != 0
-            return round(time.monotonic()-start, 3)
+            return elapsed
 
         yield proc, ready[0], done
     finally:

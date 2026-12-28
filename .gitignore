@@ -23,3 +23,9 @@ private_review/
 ESResearch_*_Review.zip
 ESResearch_*_Verification_Package.zip
 # Do not ignore prototype/dist: the bundled assets are intentional.
+
+# Native distribution scratch
+/.kit/
+/out/
+/Ölçü Test/
+/ESResearch-*.zip
