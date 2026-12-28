@@ -1,10 +1,10 @@
-# Third-party notices · 1.0.0-rc.2
+# Third-party notices · 1.0.0-rc.3
 
 Retain the ThirdParty tree. Original upstream notices control. The root project LICENSE applies only to authorized original project material; it does not replace these notices.
 
 The frontend bundles React, React DOM, Scheduler, Plotly basic and KaTeX, including unmodified SIL OFL 1.1 fonts with reserved names. See ThirdParty/KaTeX for attribution and the license obtained from https://openfontlicense.org/open-font-license-official-text/. Platform esbuild binaries share the same versioned esbuild notice. Build-only and optional npm entries are included for provenance.
 
-INVENTORY.json lists origins, versions, hashes, license metadata, native binaries, wheel inclusions and notice paths. Wheels are acquired separately. Preserve all bundled terms including SciPy, NumPy and BLAS compiler runtime notices. Metadata alone does not establish distribution rights. Audit embedded code and licenses before distribution.
+INVENTORY.json lists origins, versions, hashes, license metadata, native binaries, wheel inclusions and notice paths. Source setup acquires wheels separately. Preserve all bundled terms including SciPy, NumPy and BLAS compiler runtime notices. Metadata alone does not establish distribution rights. Audit embedded code and licenses before distribution.
 
 | Artifact | Reported license or terms | First notice (full list in inventory) |
 |---|---|---|
@@ -177,5 +177,6 @@ INVENTORY.json lists origins, versions, hashes, license metadata, native binarie
 
 - The shipment contains application source, compiled JS and CSS, local fonts and notices. Plotly embeds further MIT notices for native-promise-only, polybooljs and object-assign. See ThirdParty/npm/plotly.js-basic-dist-min/BUNDLED.txt. Retain the upstream Plotly license together with these notices. Embedded revisions are identified only where the original bundle declares them.
 - KaTeX code and CSS carry MIT terms. The three font formats are unmodified upstream files. Retain the separate OFL text, copyrights and reserved-name declarations, including the Design Science and Khan Academy credits. The built inventory maps files to source fonts and content hashes.
-- Python and native wheels, compiler tools, browsers and Microsoft runtimes are not bundled. The platform inventory lists individual extension, support, font and native library members, parent attribution and hashes for the verified wheels. Wheel notices cover additional embedded libraries even when no separate shared file is present. No independent repackaging permission is inferred.
+- Source setup downloads wheels. Standalone archives include CPython 3.13.5 and the runtime packages listed in Resources/components.json. Keep original licenses in the runtime and ThirdParty directories, including numerical library, font and native runtime terms.
+- Windows uses the [CPython embeddable distribution](https://www.python.org/downloads/release/python-3135/) and its LICENSE.txt. Mac uses the [Astral standalone build](https://github.com/astral-sh/python-build-standalone/releases/tag/20250723) with ThirdParty/python/licenses. Both distributions include [websockets 16.0](https://pypi.org/project/websockets/16.0/) under [BSD-3-Clause](ThirdParty/websockets/LICENSE). Browsers and build tools are separate.
 - Retain all component-specific credits including the FreeType Project (https://freetype.org/), Matplotlib font terms, Pillow codecs, NumPy, SciPy, BLAS/LAPACK, Qhull and compiler support licenses. Verify runtime exceptions, source availability, relinking and Microsoft distribution rights separately before ever offering binaries or wheelhouses. System fonts and user-supplied content are outside this package.

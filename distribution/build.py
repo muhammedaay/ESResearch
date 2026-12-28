@@ -1,4 +1,5 @@
 """Build from a clean checkout + setup.py's hash-locked venv, on the target OS."""
+import base64
 import hashlib
 import json
 import os
@@ -120,9 +121,10 @@ copy(P("distribution/start.py"),root/"start.py")
 # editable .pth file, wheel installer paths, console scripts or local bytecode.
 import importlib.metadata as md
 components = {}
+upstream = {}
 for dep in md.distributions(path=[str(venv)]):
     key = dep.name.lower().replace("_","-")
-    if key in {"pytest","pygments","pluggy","iniconfig","colorama","pip","setuptools","wheel"}:
+    if key in {"pytest","pygments","pluggy","iniconfig","pip","setuptools","wheel"}:
         continue
     components[key] = dep.version
     for f in dep.files or []:
@@ -133,13 +135,23 @@ for dep in md.distributions(path=[str(venv)]):
         if f.parts[0] in ("tests","_pytest") or "tests" in f.parts:
             continue
         copy(venv/f,site/f)
+        if f.hash and f.hash.mode == "sha256" and key != "esresearch":
+            upstream[site/f] = f.hash.value
 assert components["websockets"] == "16.0" and components["numpy"] == "2.5.5"
 (root/"components.json").write_text(json.dumps(components,indent=2,sort_keys=True))
 windows() if WIN else mac()
 for p in root.rglob("*"):
     if p.is_file():
         content = p.read_bytes()
-        assert os.fsencode(P.cwd()) not in content and os.fsencode(P.home()) not in content, p.name
+        assert os.fsencode(P.cwd()) not in content, p.name
+        if os.fsencode(P.home()) in content:
+            # Hosted Windows builds share a generic profile with upstream CI.
+            # Only accept exact upstream wheel bytes on that runner.
+            assert WIN and os.environ.get("GITHUB_ACTIONS") == "true"
+            assert P.home().as_posix().lower() == "c:/users/runneradmin"
+            digest = base64.urlsafe_b64encode(hashlib.sha256(content).digest()).decode().rstrip("=")
+            assert upstream.get(p) == digest, p.name
+            print("Unmodified upstream wheel build metadata",p.name)
 dest = out/f"ESResearch-{version}-{target}.zip"
 with zipfile.ZipFile(dest,"w",zipfile.ZIP_DEFLATED,compresslevel=6) as z:
     for p in sorted(stage.rglob("*")):

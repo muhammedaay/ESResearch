@@ -6,7 +6,7 @@
     "component": {
       "type": "application",
       "name": "ESResearch",
-      "version": "1.0.0-rc.2"
+      "version": "1.0.0-rc.3"
     }
   },
   "components": [
@@ -36,7 +36,7 @@
         },
         {
           "name": "esresearch:use",
-          "value": "Installed from separate hash-pinned wheel. Not included in distribution ZIP."
+          "value": "Included in matching desktop runtime"
         }
       ],
       "purl": "pkg:pypi/annotated-doc@0.0.7"
@@ -67,7 +67,7 @@
         },
         {
           "name": "esresearch:use",
-          "value": "Installed from separate hash-pinned wheel. Not included in distribution ZIP."
+          "value": "Included in matching desktop runtime"
         }
       ],
       "purl": "pkg:pypi/annotated-types@0.8.0"
@@ -98,7 +98,7 @@
         },
         {
           "name": "esresearch:use",
-          "value": "Installed from separate hash-pinned wheel. Not included in distribution ZIP."
+          "value": "Included in matching desktop runtime"
         }
       ],
       "purl": "pkg:pypi/anyio@4.16.0"
@@ -129,7 +129,7 @@
         },
         {
           "name": "esresearch:use",
-          "value": "Installed from separate hash-pinned wheel. Not included in distribution ZIP."
+          "value": "Included in matching desktop runtime"
         }
       ],
       "purl": "pkg:pypi/click@8.5.1"
@@ -160,7 +160,7 @@
         },
         {
           "name": "esresearch:use",
-          "value": "Installed from separate hash-pinned wheel. Not included in distribution ZIP."
+          "value": "Included in matching desktop runtime"
         }
       ],
       "purl": "pkg:pypi/contourpy@1.4.0"
@@ -191,7 +191,7 @@
         },
         {
           "name": "esresearch:use",
-          "value": "Installed from separate hash-pinned wheel. Not included in distribution ZIP."
+          "value": "Included in matching desktop runtime"
         }
       ],
       "purl": "pkg:pypi/cycler@0.12.1"
@@ -222,7 +222,7 @@
         },
         {
           "name": "esresearch:use",
-          "value": "Installed from separate hash-pinned wheel. Not included in distribution ZIP."
+          "value": "Included in matching desktop runtime"
         }
       ],
       "purl": "pkg:pypi/fastapi@0.135.4"
@@ -253,7 +253,7 @@
         },
         {
           "name": "esresearch:use",
-          "value": "Installed from separate hash-pinned wheel. Not included in distribution ZIP."
+          "value": "Included in matching desktop runtime"
         }
       ],
       "purl": "pkg:pypi/flexcache@0.3"
@@ -284,7 +284,7 @@
         },
         {
           "name": "esresearch:use",
-          "value": "Installed from separate hash-pinned wheel. Not included in distribution ZIP."
+          "value": "Included in matching desktop runtime"
         }
       ],
       "purl": "pkg:pypi/flexparser@0.4"
@@ -319,7 +319,7 @@
         },
         {
           "name": "esresearch:use",
-          "value": "Installed from separate hash-pinned wheel. Not included in distribution ZIP."
+          "value": "Included in matching desktop runtime"
         }
       ],
       "purl": "pkg:pypi/fonttools@4.69.1"
@@ -350,7 +350,7 @@
         },
         {
           "name": "esresearch:use",
-          "value": "Installed from separate hash-pinned wheel. Not included in distribution ZIP."
+          "value": "Included in matching desktop runtime"
         }
       ],
       "purl": "pkg:pypi/h11@0.16.0"
@@ -381,7 +381,7 @@
         },
         {
           "name": "esresearch:use",
-          "value": "Installed from separate hash-pinned wheel. Not included in distribution ZIP."
+          "value": "Included in matching desktop runtime"
         }
       ],
       "purl": "pkg:pypi/idna@3.22"
@@ -412,7 +412,7 @@
         },
         {
           "name": "esresearch:use",
-          "value": "Installed from separate hash-pinned wheel. Not included in distribution ZIP."
+          "value": "Build and verification only"
         }
       ],
       "purl": "pkg:pypi/iniconfig@2.3.1"
@@ -443,7 +443,7 @@
         },
         {
           "name": "esresearch:use",
-          "value": "Installed from separate hash-pinned wheel. Not included in distribution ZIP."
+          "value": "Included in matching desktop runtime"
         }
       ],
       "purl": "pkg:pypi/kiwisolver@1.5.1"
@@ -486,7 +486,7 @@
         },
         {
           "name": "esresearch:use",
-          "value": "Installed from separate hash-pinned wheel. Not included in distribution ZIP."
+          "value": "Included in matching desktop runtime"
         }
       ],
       "purl": "pkg:pypi/matplotlib@3.10.8"
@@ -593,7 +593,7 @@
         },
         {
           "name": "esresearch:use",
-          "value": "Installed from separate hash-pinned wheel. Not included in distribution ZIP."
+          "value": "Included in matching desktop runtime"
         }
       ],
       "purl": "pkg:pypi/numpy@2.5.5"
@@ -640,7 +640,7 @@
         },
         {
           "name": "esresearch:use",
-          "value": "Installed from separate hash-pinned wheel. Not included in distribution ZIP."
+          "value": "Included in matching desktop runtime"
         }
       ],
       "purl": "pkg:pypi/packaging@26.4"
@@ -671,7 +671,7 @@
         },
         {
           "name": "esresearch:use",
-          "value": "Installed from separate hash-pinned wheel. Not included in distribution ZIP."
+          "value": "Included in matching desktop runtime"
         }
       ],
       "purl": "pkg:pypi/pillow@13.0.0"
@@ -706,7 +706,7 @@
         },
         {
           "name": "esresearch:use",
-          "value": "Installed from separate hash-pinned wheel. Not included in distribution ZIP."
+          "value": "Included in matching desktop runtime"
         }
       ],
       "purl": "pkg:pypi/pint@0.26.2"
@@ -737,7 +737,7 @@
         },
         {
           "name": "esresearch:use",
-          "value": "Installed from separate hash-pinned wheel. Not included in distribution ZIP."
+          "value": "Included in matching desktop runtime"
         }
       ],
       "purl": "pkg:pypi/platformdirs@4.14.10"
@@ -768,7 +768,7 @@
         },
         {
           "name": "esresearch:use",
-          "value": "Installed from separate hash-pinned wheel. Not included in distribution ZIP."
+          "value": "Build and verification only"
         }
       ],
       "purl": "pkg:pypi/pluggy@1.7.0"
@@ -799,7 +799,7 @@
         },
         {
           "name": "esresearch:use",
-          "value": "Installed from separate hash-pinned wheel. Not included in distribution ZIP."
+          "value": "Included in matching desktop runtime"
         }
       ],
       "purl": "pkg:pypi/pydantic@2.14.4"
@@ -830,7 +830,7 @@
         },
         {
           "name": "esresearch:use",
-          "value": "Installed from separate hash-pinned wheel. Not included in distribution ZIP."
+          "value": "Included in matching desktop runtime"
         }
       ],
       "purl": "pkg:pypi/pydantic-core@2.50.5"
@@ -865,7 +865,7 @@
         },
         {
           "name": "esresearch:use",
-          "value": "Installed from separate hash-pinned wheel. Not included in distribution ZIP."
+          "value": "Build and verification only"
         }
       ],
       "purl": "pkg:pypi/pygments@2.21.0"
@@ -896,7 +896,7 @@
         },
         {
           "name": "esresearch:use",
-          "value": "Installed from separate hash-pinned wheel. Not included in distribution ZIP."
+          "value": "Included in matching desktop runtime"
         }
       ],
       "purl": "pkg:pypi/pyparsing@3.3.3"
@@ -927,7 +927,7 @@
         },
         {
           "name": "esresearch:use",
-          "value": "Installed from separate hash-pinned wheel. Not included in distribution ZIP."
+          "value": "Build and verification only"
         }
       ],
       "purl": "pkg:pypi/pytest@9.2.0"
@@ -962,7 +962,7 @@
         },
         {
           "name": "esresearch:use",
-          "value": "Installed from separate hash-pinned wheel. Not included in distribution ZIP."
+          "value": "Included in matching desktop runtime"
         }
       ],
       "purl": "pkg:pypi/python-dateutil@4.0.0"
@@ -1009,7 +1009,7 @@
         },
         {
           "name": "esresearch:use",
-          "value": "Installed from separate hash-pinned wheel. Not included in distribution ZIP."
+          "value": "Included in matching desktop runtime"
         }
       ],
       "purl": "pkg:pypi/scipy@1.18.1"
@@ -1112,7 +1112,7 @@
         },
         {
           "name": "esresearch:use",
-          "value": "Installed from separate hash-pinned wheel. Not included in distribution ZIP."
+          "value": "Build and verification only"
         }
       ],
       "purl": "pkg:pypi/setuptools@84.1.0"
@@ -1143,7 +1143,7 @@
         },
         {
           "name": "esresearch:use",
-          "value": "Installed from separate hash-pinned wheel. Not included in distribution ZIP."
+          "value": "Included in matching desktop runtime"
         }
       ],
       "purl": "pkg:pypi/starlette@1.3.1"
@@ -1174,7 +1174,7 @@
         },
         {
           "name": "esresearch:use",
-          "value": "Installed from separate hash-pinned wheel. Not included in distribution ZIP."
+          "value": "Included in matching desktop runtime"
         }
       ],
       "purl": "pkg:pypi/typing-extensions@4.16.0"
@@ -1205,7 +1205,7 @@
         },
         {
           "name": "esresearch:use",
-          "value": "Installed from separate hash-pinned wheel. Not included in distribution ZIP."
+          "value": "Included in matching desktop runtime"
         }
       ],
       "purl": "pkg:pypi/typing-inspection@0.4.5"
@@ -1240,7 +1240,7 @@
         },
         {
           "name": "esresearch:use",
-          "value": "Installed from separate hash-pinned wheel. Not included in distribution ZIP."
+          "value": "Included in matching desktop runtime"
         }
       ],
       "purl": "pkg:pypi/tzdata@2026.6"
@@ -1271,7 +1271,7 @@
         },
         {
           "name": "esresearch:use",
-          "value": "Installed from separate hash-pinned wheel. Not included in distribution ZIP."
+          "value": "Included in matching desktop runtime"
         }
       ],
       "purl": "pkg:pypi/uvicorn@0.40.0"
@@ -1302,7 +1302,7 @@
         },
         {
           "name": "esresearch:use",
-          "value": "Installed from separate hash-pinned wheel. Not included in distribution ZIP."
+          "value": "Included in matching desktop runtime"
         }
       ],
       "purl": "pkg:pypi/annotated-doc@0.0.7"
@@ -1333,7 +1333,7 @@
         },
         {
           "name": "esresearch:use",
-          "value": "Installed from separate hash-pinned wheel. Not included in distribution ZIP."
+          "value": "Included in matching desktop runtime"
         }
       ],
       "purl": "pkg:pypi/annotated-types@0.8.0"
@@ -1364,7 +1364,7 @@
         },
         {
           "name": "esresearch:use",
-          "value": "Installed from separate hash-pinned wheel. Not included in distribution ZIP."
+          "value": "Included in matching desktop runtime"
         }
       ],
       "purl": "pkg:pypi/anyio@4.16.0"
@@ -1395,7 +1395,7 @@
         },
         {
           "name": "esresearch:use",
-          "value": "Installed from separate hash-pinned wheel. Not included in distribution ZIP."
+          "value": "Included in matching desktop runtime"
         }
       ],
       "purl": "pkg:pypi/click@8.5.1"
@@ -1426,7 +1426,7 @@
         },
         {
           "name": "esresearch:use",
-          "value": "Installed from separate hash-pinned wheel. Not included in distribution ZIP."
+          "value": "Included in matching desktop runtime"
         }
       ],
       "purl": "pkg:pypi/colorama@0.4.6"
@@ -1457,7 +1457,7 @@
         },
         {
           "name": "esresearch:use",
-          "value": "Installed from separate hash-pinned wheel. Not included in distribution ZIP."
+          "value": "Included in matching desktop runtime"
         }
       ],
       "purl": "pkg:pypi/contourpy@1.4.0"
@@ -1488,7 +1488,7 @@
         },
         {
           "name": "esresearch:use",
-          "value": "Installed from separate hash-pinned wheel. Not included in distribution ZIP."
+          "value": "Included in matching desktop runtime"
         }
       ],
       "purl": "pkg:pypi/cycler@0.12.1"
@@ -1519,7 +1519,7 @@
         },
         {
           "name": "esresearch:use",
-          "value": "Installed from separate hash-pinned wheel. Not included in distribution ZIP."
+          "value": "Included in matching desktop runtime"
         }
       ],
       "purl": "pkg:pypi/fastapi@0.135.4"
@@ -1550,7 +1550,7 @@
         },
         {
           "name": "esresearch:use",
-          "value": "Installed from separate hash-pinned wheel. Not included in distribution ZIP."
+          "value": "Included in matching desktop runtime"
         }
       ],
       "purl": "pkg:pypi/flexcache@0.3"
@@ -1581,7 +1581,7 @@
         },
         {
           "name": "esresearch:use",
-          "value": "Installed from separate hash-pinned wheel. Not included in distribution ZIP."
+          "value": "Included in matching desktop runtime"
         }
       ],
       "purl": "pkg:pypi/flexparser@0.4"
@@ -1616,7 +1616,7 @@
         },
         {
           "name": "esresearch:use",
-          "value": "Installed from separate hash-pinned wheel. Not included in distribution ZIP."
+          "value": "Included in matching desktop runtime"
         }
       ],
       "purl": "pkg:pypi/fonttools@4.69.1"
@@ -1647,7 +1647,7 @@
         },
         {
           "name": "esresearch:use",
-          "value": "Installed from separate hash-pinned wheel. Not included in distribution ZIP."
+          "value": "Included in matching desktop runtime"
         }
       ],
       "purl": "pkg:pypi/h11@0.16.0"
@@ -1678,7 +1678,7 @@
         },
         {
           "name": "esresearch:use",
-          "value": "Installed from separate hash-pinned wheel. Not included in distribution ZIP."
+          "value": "Included in matching desktop runtime"
         }
       ],
       "purl": "pkg:pypi/idna@3.22"
@@ -1709,7 +1709,7 @@
         },
         {
           "name": "esresearch:use",
-          "value": "Installed from separate hash-pinned wheel. Not included in distribution ZIP."
+          "value": "Build and verification only"
         }
       ],
       "purl": "pkg:pypi/iniconfig@2.3.1"
@@ -1740,7 +1740,7 @@
         },
         {
           "name": "esresearch:use",
-          "value": "Installed from separate hash-pinned wheel. Not included in distribution ZIP."
+          "value": "Included in matching desktop runtime"
         }
       ],
       "purl": "pkg:pypi/kiwisolver@1.5.1"
@@ -1783,7 +1783,7 @@
         },
         {
           "name": "esresearch:use",
-          "value": "Installed from separate hash-pinned wheel. Not included in distribution ZIP."
+          "value": "Included in matching desktop runtime"
         }
       ],
       "purl": "pkg:pypi/matplotlib@3.10.8"
@@ -1890,7 +1890,7 @@
         },
         {
           "name": "esresearch:use",
-          "value": "Installed from separate hash-pinned wheel. Not included in distribution ZIP."
+          "value": "Included in matching desktop runtime"
         }
       ],
       "purl": "pkg:pypi/numpy@2.5.5"
@@ -1937,7 +1937,7 @@
         },
         {
           "name": "esresearch:use",
-          "value": "Installed from separate hash-pinned wheel. Not included in distribution ZIP."
+          "value": "Included in matching desktop runtime"
         }
       ],
       "purl": "pkg:pypi/packaging@26.4"
@@ -1968,7 +1968,7 @@
         },
         {
           "name": "esresearch:use",
-          "value": "Installed from separate hash-pinned wheel. Not included in distribution ZIP."
+          "value": "Included in matching desktop runtime"
         }
       ],
       "purl": "pkg:pypi/pillow@13.0.0"
@@ -2003,7 +2003,7 @@
         },
         {
           "name": "esresearch:use",
-          "value": "Installed from separate hash-pinned wheel. Not included in distribution ZIP."
+          "value": "Included in matching desktop runtime"
         }
       ],
       "purl": "pkg:pypi/pint@0.26.2"
@@ -2034,7 +2034,7 @@
         },
         {
           "name": "esresearch:use",
-          "value": "Installed from separate hash-pinned wheel. Not included in distribution ZIP."
+          "value": "Included in matching desktop runtime"
         }
       ],
       "purl": "pkg:pypi/platformdirs@4.14.10"
@@ -2065,7 +2065,7 @@
         },
         {
           "name": "esresearch:use",
-          "value": "Installed from separate hash-pinned wheel. Not included in distribution ZIP."
+          "value": "Build and verification only"
         }
       ],
       "purl": "pkg:pypi/pluggy@1.7.0"
@@ -2096,7 +2096,7 @@
         },
         {
           "name": "esresearch:use",
-          "value": "Installed from separate hash-pinned wheel. Not included in distribution ZIP."
+          "value": "Included in matching desktop runtime"
         }
       ],
       "purl": "pkg:pypi/pydantic@2.14.4"
@@ -2127,7 +2127,7 @@
         },
         {
           "name": "esresearch:use",
-          "value": "Installed from separate hash-pinned wheel. Not included in distribution ZIP."
+          "value": "Included in matching desktop runtime"
         }
       ],
       "purl": "pkg:pypi/pydantic-core@2.50.5"
@@ -2162,7 +2162,7 @@
         },
         {
           "name": "esresearch:use",
-          "value": "Installed from separate hash-pinned wheel. Not included in distribution ZIP."
+          "value": "Build and verification only"
         }
       ],
       "purl": "pkg:pypi/pygments@2.21.0"
@@ -2193,7 +2193,7 @@
         },
         {
           "name": "esresearch:use",
-          "value": "Installed from separate hash-pinned wheel. Not included in distribution ZIP."
+          "value": "Included in matching desktop runtime"
         }
       ],
       "purl": "pkg:pypi/pyparsing@3.3.3"
@@ -2224,7 +2224,7 @@
         },
         {
           "name": "esresearch:use",
-          "value": "Installed from separate hash-pinned wheel. Not included in distribution ZIP."
+          "value": "Build and verification only"
         }
       ],
       "purl": "pkg:pypi/pytest@9.2.0"
@@ -2259,7 +2259,7 @@
         },
         {
           "name": "esresearch:use",
-          "value": "Installed from separate hash-pinned wheel. Not included in distribution ZIP."
+          "value": "Included in matching desktop runtime"
         }
       ],
       "purl": "pkg:pypi/python-dateutil@4.0.0"
@@ -2306,7 +2306,7 @@
         },
         {
           "name": "esresearch:use",
-          "value": "Installed from separate hash-pinned wheel. Not included in distribution ZIP."
+          "value": "Included in matching desktop runtime"
         }
       ],
       "purl": "pkg:pypi/scipy@1.18.1"
@@ -2409,7 +2409,7 @@
         },
         {
           "name": "esresearch:use",
-          "value": "Installed from separate hash-pinned wheel. Not included in distribution ZIP."
+          "value": "Build and verification only"
         }
       ],
       "purl": "pkg:pypi/setuptools@84.1.0"
@@ -2440,7 +2440,7 @@
         },
         {
           "name": "esresearch:use",
-          "value": "Installed from separate hash-pinned wheel. Not included in distribution ZIP."
+          "value": "Included in matching desktop runtime"
         }
       ],
       "purl": "pkg:pypi/starlette@1.3.1"
@@ -2471,7 +2471,7 @@
         },
         {
           "name": "esresearch:use",
-          "value": "Installed from separate hash-pinned wheel. Not included in distribution ZIP."
+          "value": "Included in matching desktop runtime"
         }
       ],
       "purl": "pkg:pypi/typing-extensions@4.16.0"
@@ -2502,7 +2502,7 @@
         },
         {
           "name": "esresearch:use",
-          "value": "Installed from separate hash-pinned wheel. Not included in distribution ZIP."
+          "value": "Included in matching desktop runtime"
         }
       ],
       "purl": "pkg:pypi/typing-inspection@0.4.5"
@@ -2537,7 +2537,7 @@
         },
         {
           "name": "esresearch:use",
-          "value": "Installed from separate hash-pinned wheel. Not included in distribution ZIP."
+          "value": "Included in matching desktop runtime"
         }
       ],
       "purl": "pkg:pypi/tzdata@2026.6"
@@ -2568,7 +2568,7 @@
         },
         {
           "name": "esresearch:use",
-          "value": "Installed from separate hash-pinned wheel. Not included in distribution ZIP."
+          "value": "Included in matching desktop runtime"
         }
       ],
       "purl": "pkg:pypi/uvicorn@0.40.0"
@@ -5579,6 +5579,86 @@
         {
           "name": "esresearch:use",
           "value": "Unmodified client fonts, retain reserved names, attribution and OFL"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "mac:websockets@16.0",
+      "name": "websockets",
+      "version": "16.0",
+      "group": "mac",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "e6578ed5b6981005df1860a56e3617f14a6c307e6a71b4fff8c48fdc50f3ed2c"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause"
+          }
+        }
+      ],
+      "purl": "pkg:pypi/websockets@16.0"
+    },
+    {
+      "type": "application",
+      "bom-ref": "mac:cpython@3.13.5",
+      "name": "CPython",
+      "version": "3.13.5",
+      "group": "mac",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "29017c37612d28fd705a35f3a435aae23b271eb7d35886ebf0e384954c7f9f0d"
+        }
+      ],
+      "properties": [
+        {
+          "name": "esresearch:use",
+          "value": "Interpreter archive for packaging, see distribution/build.py"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "windows:websockets@16.0",
+      "name": "websockets",
+      "version": "16.0",
+      "group": "windows",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "3425ac5cf448801335d6fdc7ae1eb22072055417a96cc6b31b3861f455fbc156"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause"
+          }
+        }
+      ],
+      "purl": "pkg:pypi/websockets@16.0"
+    },
+    {
+      "type": "application",
+      "bom-ref": "windows:cpython@3.13.5",
+      "name": "CPython",
+      "version": "3.13.5",
+      "group": "windows",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "7d2650fd9d1b9d002d4a315d5f354247fd6a44f30517c7ef577b08f57a0fb6d9"
+        }
+      ],
+      "properties": [
+        {
+          "name": "esresearch:use",
+          "value": "Interpreter archive for packaging, see distribution/build.py"
         }
       ]
     }
