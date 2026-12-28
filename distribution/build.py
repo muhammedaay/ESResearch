@@ -145,10 +145,10 @@ for p in root.rglob("*"):
         content = p.read_bytes()
         assert os.fsencode(P.cwd()) not in content, p.name
         if os.fsencode(P.home()) in content:
-            # Hosted Windows builds share a generic profile with upstream CI.
+            # Hosted builds can share a generic profile with upstream CI.
             # Only accept exact upstream wheel bytes on that runner.
-            assert WIN and os.environ.get("GITHUB_ACTIONS") == "true"
-            assert P.home().as_posix().lower() == "c:/users/runneradmin"
+            assert os.environ.get("GITHUB_ACTIONS") == "true"
+            assert P.home().as_posix().lower() == ("c:/users/runneradmin" if WIN else "/users/runner")
             digest = base64.urlsafe_b64encode(hashlib.sha256(content).digest()).decode().rstrip("=")
             assert upstream.get(p) == digest, p.name
             print("Unmodified upstream wheel build metadata",p.name)
