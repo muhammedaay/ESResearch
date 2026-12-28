@@ -20,14 +20,26 @@ Last-tab and last-window checks require launcher exit, descendant exit and refus
 
 | Extracted ZIP | Chrome cycles | Minimum / median / maximum (s) | Additional browser | End session (s) |
 | --- | ---: | ---: | --- | ---: |
-| Local M4, macOS 27.2.1 | 20/20 | 7.242 / 7.345 / 7.383 | Playwright WebKit 26.0, 9.338 s | 0.456 |
-| Windows Server 2025 x64 | 20/20 | 7.214 / 7.270 / 7.334 | Microsoft Edge 159, 7.347 s | 0.336 |
+| Local M4, macOS 27.2.1 | 20/20 | 7.221 / 7.315 / 7.382 | Playwright WebKit 26.0, 9.292 s | 0.417 |
+| Windows Server 2025 x64 | 20/20 | 7.201 / 7.274 / 7.452 | Microsoft Edge 159, 7.418 s | 0.457 |
 
-Times start immediately before closing the page or browser context and stop after process exit. The separate TCP refusal probe is excluded. Chrome 159 was used on both platforms. WebKit and Edge were single additional cycles. A dedicated Chrome crash took 7.261 s on Mac and 9.255 s on Windows. Closing during the charged solve took 7.348 s and 7.306 s respectively. Closing at export took 7.402 s and 7.334 s with the archived figures intact. Mac application Quit with a connected tab released the service in 0.633 s.
+Times start immediately before closing the page or browser context and stop after process exit. The separate TCP refusal probe is excluded. Chrome 159 was used on both platforms. WebKit and Edge were single additional cycles. A dedicated Chrome crash took 7.353 s on Mac and 9.250 s on Windows. Closing during the charged solve took 7.341 s and 7.259 s respectively. Closing at export took 7.369 s and 7.316 s with the archived figures intact. Mac application Quit with a connected tab released the service in 0.312 s.
 
-The first Mac run completed all 20 application shutdown checks but Playwright 1.56 stalled closing its own browser. That driver was stopped. The table uses the complete clean rerun with 1.66.1. A further Mac study run with a system-only PATH and no development environment passed. The initial hosted builds exposed checkout newline conversion, mismatched archive selection, compiler path handling and generic runner paths embedded in upstream binaries. Checkouts now preserve exact bytes and generic runner paths are accepted only in files matching the original wheel RECORD.
+An earlier Mac run completed all 20 application shutdown checks but Playwright 1.56 stalled closing its own browser. That driver was stopped. Chrome measurements use the clean rerun with Playwright 1.66.1. The WebKit 26 check used its matching 1.56 driver. A further Mac study run with a system-only PATH and no development environment passed. The initial hosted builds exposed checkout newline conversion, mismatched archive selection, compiler path handling and generic runner paths embedded in upstream binaries. Checkouts now preserve exact bytes and generic runner paths are accepted only in files matching the original wheel RECORD.
 
-[Windows build job](https://github.com/muhammedaay/ESResearch/actions/runs/52308828695/job/161773947654) on cdb7371 built and exercised the distributed Windows ZIP. The distributed Mac ZIP was built and tested locally on Apple Silicon. The hosted Mac job is a separate replication attempt. Later verification text and checksum edits do not change executable inputs. Use SHA256SUMS.txt for the release assets and SHA256SUMS for the extracted source.
+[Windows build job](https://github.com/muhammedaay/ESResearch/actions/runs/52312232813/job/161785443773) on 32aecef built and exercised the distributed Windows ZIP. The distributed Mac ZIP was built and tested locally on Apple Silicon. The hosted Mac job is a separate replication attempt. Later verification text and checksum edits do not change executable inputs. Use SHA256SUMS.txt for the release assets and SHA256SUMS for the extracted source.
+
+### Reset connections on Windows
+
+A pre-publication Windows run passed 176 core and 677 application tests but exceeded the unchanged ten-second exit check in test_session. The trace showed WinError 10054 in the CPython 3.13.5 proactor transport shutdown, before its server detach step. The socket service now selects the asyncio selector loop explicitly. Solver subprocesses still use synchronous Popen. The final Windows workflow repeated the same two-session test three extra times after the full suite. The timing limit, malformed requests and authorization checks remain unchanged.
+
+### Installation integrity after use
+
+The pre-publication Mac check found that a child Python process could create bytecode inside the app, invalidating its ad hoc signature after use. Both scientific subprocesses now disable bytecode generation and ignore ambient Python configuration and user packages. The final installation checks compare every file to the original archive after the workloads. All 4,534 Mac files and 4,105 Windows files matched. On the M4 the charged-jet and Janus subprocesses ran and the ad hoc signature still verified. This check is separate from Apple notarization.
+
+### Hosted Mac timing observation
+
+An earlier hosted macOS job on 12ce3e5 passed 176 core and 677 application tests but failed physics_test.test_expire once. Its 80 ms timer had not cleared the temporary study at the 160 ms observation. A delayed callback is plausible, but the trace does not establish the cause. The original test and timer implementation are unchanged from RC2. The final native M4 suite passed and 100 additional direct calls to the original test passed in 16.73 seconds. This unresolved timing observation is separate from last-tab shutdown.
 
 ### Limits
 
