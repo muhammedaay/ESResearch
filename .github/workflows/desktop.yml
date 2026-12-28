@@ -72,6 +72,14 @@ jobs:
         run: |
           set -euo pipefail
           "$PY" prototype/verify.py
+      - name: Repeat malformed-request and ten-second exit checks on Windows
+        if: runner.os == 'Windows'
+        shell: bash
+        run: |
+          set -euo pipefail
+          for attempt in 1 2 3; do
+            "$PY" -m pytest -q prototype/test_session.py::test_session
+          done
       - name: Crash, interruption, concurrent launch, active worker and export
         shell: bash
         run: '"$KIT" -u tools/desktop_faults.py "$EXE"'

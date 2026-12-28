@@ -388,6 +388,10 @@ def main():
                 host="127.0.0.1",
                 port=sock.getsockname()[1],
                 access_log=False,
+                # CPython 3.13.5 Proactor can raise WSAECONNRESET before
+                # detaching a reset client, stranding Server.wait_closed().
+                # This loop serves sockets only. Workers use synchronous Popen.
+                loop="asyncio:SelectorEventLoop",
                 limit_concurrency=24,
                 log_level="critical",
                 proxy_headers=False,
