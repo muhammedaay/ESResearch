@@ -152,7 +152,7 @@ def main():
     run("dependencies", "uv", "pip", "check", "--offline", "--python", py)
     run("environment", "uv", "pip", "list", "--offline", "--python", py)
     run("science", py, "prototype/check_service.py")
-    for name, folder, count in [("core", "tests", 176), ("app", "prototype", 673)]:
+    for name, folder, count in [("core", "tests", 176), ("app", "prototype", 678)]:
         xml = ev / (name + ".xml")
         run(
             name,
