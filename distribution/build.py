@@ -98,10 +98,10 @@ def windows():
     (runtime / "python313._pth").write_text("python313.zip\n.\npackages\n../prototype\n", encoding="ascii")
     compiler = P(os.environ["WINDIR"]) / "Microsoft.NET/Framework64/v4.0.30319/csc.exe"
     subprocess.run([P(".venv/Scripts/python.exe"),"-c",
-        "from PIL import Image;Image.open('docs/images/esresearch.png').save(r'"+str(out/"esr.ico")+"',sizes=[(n,n) for n in (16,24,32,48,64,128,256)])"],check=True)
+        "from PIL import Image;import sys;Image.open(sys.argv[1]).save(sys.argv[2],sizes=[(n,n) for n in (16,24,32,48,64,128,256)])",logo,out/"esr.ico"],check=True)
     subprocess.run([compiler,"/nologo","/target:winexe","/platform:x64","/optimize+",
         "/reference:System.Windows.Forms.dll","/win32icon:"+str(out/"esr.ico"),
-        "/out:"+str(stage/"ESResearch.exe"),"distribution/Windows.cs"],check=True)
+        "/out:"+str(stage/"ESResearch.exe"),P("distribution/Windows.cs").resolve()],check=True)
 
 
 # Only version-controlled application material. Exclude review tools and fixtures

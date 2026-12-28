@@ -11,7 +11,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        os: [windows-2025, macos-15]
+        os: [windows-2025, macos-26]
     runs-on: ${{ matrix.os }}
     timeout-minutes: 45
     env:
@@ -46,11 +46,6 @@ jobs:
           set -euo pipefail
           "$PY" prototype/setup.py
           uv pip install --python "$KIT" --only-binary :all: -r distribution/tools.txt
-      - name: Verify core, application, scientific identities and replays
-        shell: bash
-        run: |
-          set -euo pipefail
-          "$PY" prototype/verify.py
       - name: Build and extract clean application
         shell: bash
         run: |
@@ -69,6 +64,11 @@ jobs:
         run: |
           set -euo pipefail
           "$KIT" -u tools/desktop_studies.py "$EXE"
+      - name: Verify core, application, scientific identities and replays
+        shell: bash
+        run: |
+          set -euo pipefail
+          "$PY" prototype/verify.py
       - name: Native restart and shutdown stress
         shell: bash
         run: |
