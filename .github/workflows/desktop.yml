@@ -52,10 +52,10 @@ jobs:
           set -euo pipefail
           "$KIT" distribution/build.py out
           if [ "$RUNNER_OS" = Windows ]; then
-            "$KIT" -m zipfile -e out/*.zip "Ölçü Test"
+            "$KIT" -m zipfile -e out/ESResearch-*.zip "Ölçü Test"
             echo "EXE=Ölçü Test/ESResearch/ESResearch.exe" >> "$GITHUB_ENV"
           else
-            ditto -x -k out/*.zip "Ölçü Test"
+            ditto -x -k out/ESResearch-*.zip "Ölçü Test"
             codesign --verify --strict "Ölçü Test/ESResearch.app"
             echo "EXE=Ölçü Test/ESResearch.app/Contents/MacOS/ESResearch" >> "$GITHUB_ENV"
           fi
@@ -80,7 +80,7 @@ jobs:
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
         with:
           name: verified-${{ matrix.os }}
-          path: out/*.zip
+          path: out/ESResearch-*.zip
           if-no-files-found: error
           compression-level: 0
           retention-days: 7
