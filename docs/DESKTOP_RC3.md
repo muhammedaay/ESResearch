@@ -7,7 +7,7 @@ This addendum replaces the setup and shutdown directions in the RC2 manuals. The
 | Windows x64 | Right-click the ZIP, choose **Extract All** in a short local path under your user folder and double-click **ESResearch.exe**. Keep **Resources** beside it. |
 | Apple Silicon, macOS 14+ | Expand the ZIP in Finder. Move the entire **ESResearch.app** into a local folder you own and double-click it. |
 
-No terminal or system Python is required. Keep your usual browser and loopback connections enabled. The Windows launcher uses the system .NET Framework. It has no publisher signature. The Mac app is signed ad hoc without Developer ID or notarization. If blocked, keep protections in place and contact your institution's IT team. Do not run as administrator.
+No terminal or system Python is required. Keep your usual browser and loopback connections enabled. The Windows launcher targets current x64 Windows with the system .NET Framework and Universal C Runtime. See [CPython embedding requirements](https://docs.python.org/3.13/using/windows.html#the-embeddable-package). It has no publisher signature. The Mac app is signed ad hoc without Developer ID or notarization. If blocked, keep protections in place and contact your institution's IT team. Do not run as administrator.
 
 ## Try the workbench
 
@@ -31,4 +31,4 @@ A normal departure starts a seven-second grace period. Unmarked disconnections g
 
 The desktop folders pair small native launchers with isolated CPython 3.13.5 and pinned wheels. Unlike single-file extraction this keeps libraries, fonts, source fingerprints and worker interpreter paths stable. A frozen executable would require additional worker dispatch and data hooks. The packaged interpreter runs the same Python entry point and dependency checks as source installations.
 
-For reproduction see [the workflow](../.github/workflows/desktop.yml). Build on the target architecture with the pinned setup environment and a separate kit using distribution/tools.txt. The builder checks interpreter archive digests and copies allow-listed resources, metadata and licenses. Test only the extracted ZIP. See [verification](VERIFICATION.md) for measured results and limitations.
+For reproduction see [the workflow](../.github/workflows/desktop.yml). Build on the target architecture with the pinned setup environment and a separate kit using distribution/tools.txt. PyInstaller and Nuitka were considered. Keeping the isolated interpreter preserves subprocess entry points and runtime source hashing without bootstrap or resource-discovery hooks. The builder checks interpreter archive digests and copies allow-listed resources, metadata and licenses. Test only the extracted ZIP. See [verification](VERIFICATION.md) for measured results and limitations.

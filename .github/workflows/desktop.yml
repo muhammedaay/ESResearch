@@ -2,7 +2,7 @@ name: Desktop verification
 on:
   workflow_dispatch:
   push:
-    branches: [rc3-desktop, main]
+    branches: [main]
     paths-ignore:
       - "docs/*.md"
       - "SHA256SUMS"
@@ -14,9 +14,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        # Hosted arm64 macOS capacity can be unavailable. Manual builds
-        # exercise both systems. Every code push gates Windows distribution.
-        os: ${{ fromJSON(github.event_name == 'workflow_dispatch' && '["windows-2025","macos-26"]' || '["windows-2025"]') }}
+        os: [windows-2025, macos-26]
     runs-on: ${{ matrix.os }}
     timeout-minutes: 45
     env:
