@@ -8,6 +8,8 @@ authors:
     given-names: Muhammed
 version: "1.0.0-rc.3"
 license: BSD-3-Clause
+repository-code: "https://github.com/muhammedaay/ESResearch"
+url: "https://github.com/muhammedaay/ESResearch/releases/tag/v1.0.0-rc.3"
 keywords:
   - electrospinning
   - fibrous membranes

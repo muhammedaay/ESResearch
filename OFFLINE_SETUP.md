@@ -1,4 +1,6 @@
-# ESResearch 1.0.0-rc.2 · pre-release setup
+# ESResearch 1.0.0-rc.3 · source-only setup
+
+For desktop use follow [the RC3 guide](docs/DESKTOP_RC3.md). The following commands are for developers.
 
 Use a new, short, local user-owned directory with no links, junctions or shared writers. Verify the detached ZIP hash from the trusted release source before extraction. Check SHA256SUMS before setup. Do not install over existing .venv or copy a prior environment or data. Extract on a local drive with space for wheels, source, environment, test scratch and downloads. Only Apple Silicon and Windows amd64 are targets. Both targets have RC2 native evidence; see docs/VERIFICATION.md.
 
@@ -20,16 +22,16 @@ Check each exit before continuing. Setup acquires verified binary pins directly 
 Use a separate disposable native 3.13.5 preparation environment with pip (reference 26.3). Supply a new empty directory. On Mac from the source root run
 
 ```sh
-python3.13 -m pip download --index-url https://pypi.org/simple --only-binary=:all: --no-deps --require-hashes -r prototype/requirements.lock -r prototype/charged-requirements.txt -r prototype/build.lock -d "$HOME/ES-wheels"
+python3.13 -m pip download --index-url https://pypi.org/simple --only-binary=:all: --no-deps --require-hashes -r prototype/requirements.lock -r prototype/charged-requirements.txt -r prototype/build.lock -r prototype/session.lock -d "$HOME/ES-wheels"
 ```
 
 On Windows from PowerShell use
 
 ```powershell
-py -3.13 -m pip download --index-url https://pypi.org/simple --only-binary=:all: --no-deps --require-hashes -r prototype/windows.lock -r prototype/charged-requirements.txt -r prototype/build.lock -d "$HOME\ES-wheels"
+py -3.13 -m pip download --index-url https://pypi.org/simple --only-binary=:all: --no-deps --require-hashes -r prototype/windows.lock -r prototype/charged-requirements.txt -r prototype/build.lock -r prototype/session.lock -d "$HOME\ES-wheels"
 ```
 
-Compare each wheel name and SHA256 with INVENTORY.json for the target (34 Mac or 35 Windows). Prepare native interpreter, uv, browser and source separately. The ZIP does not contain wheels, an OS, an interpreter or caches. Move the complete wheel directory with the checked source. Disconnect network adapters. In another fresh extraction run **instead of online setup**
+Compare each wheel name and SHA256 with INVENTORY.json for the target (35 Mac or 36 Windows). Prepare native interpreter, uv, browser and source separately. The source ZIP does not contain wheels, an OS, an interpreter or caches. Move the complete wheel directory with the checked source. Disconnect network adapters. In another fresh extraction run **instead of online setup**
 
 ```sh
 zsh prototype/setup.command --offline "$HOME/ES-wheels"

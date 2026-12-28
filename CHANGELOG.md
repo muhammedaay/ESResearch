@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.0.0-rc.3 · Standalone desktop and automatic session shutdown
+
+- Bundle an isolated CPython runtime and a native windowless launcher for Windows x64 and Apple Silicon.
+- Track authenticated workbench tabs across refresh and temporary disconnects. Close the final tab to end the session. End session remains available.
+- Preserve scientific core 0.1.1, all RC2 numerical oracles, the original 849 tests and prior user data locations. Update the application version assertion and add five lifecycle tests.
+- Add native build workflows, browser tests and a versioned manual addendum. Historical RC2 guides remain available.
+
 ## First public pre-release candidate — 1.0.0-rc.2 (staged)
 
 - 17 scientific model outputs; G1 and G2 linked workflows.

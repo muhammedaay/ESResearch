@@ -12,7 +12,8 @@ ESResearch connects physical models, numerical experiments, and reproducible sci
 
 *Stochastic morphology studio, captured in the verified RC2 build. The rendered structure is synthetic, not a microscopy image.*
 
-**Version: 1.0.0-rc.2 (pre-release). Scientific core: 0.1.1.** This packaging-only staging copy retains the tested RC2 runtime, scientific source, lockfiles and built browser assets. It has not been independently executed as a newly assembled distribution.
+**Desktop pre-release 1.0.0-rc.3 · Scientific core 0.1.1**
+The portable editions include the interpreter, numerical libraries, fonts and built workbench. Use an up-to-date browser on the same computer.
 
 ## Scientific scope
 
@@ -34,38 +35,19 @@ The workbench uses a Python scientific core, NumPy/SciPy numerical solvers, a lo
 
 ## Getting started
 
-Use the versioned ESResearch RC2 source distribution (when published), rather than an old review archive. The distribution includes prebuilt browser assets, hash-locked dependency requirements and verification scripts. It does not include Python, uv, a browser or offline dependency wheels.
+[Open the RC3 release](https://github.com/muhammedaay/ESResearch/releases/tag/v1.0.0-rc.3) and choose the ZIP that matches your computer. Only packages listed under **Assets** are available. The desktop editions run locally without installing Python, uv, Node or Git.
 
-Supported targets: **Apple Silicon macOS (arm64)** and **Windows (AMD64)**. Native CPython **3.13.5** and **uv 0.13.13** are the reference prerequisites. No Node installation is needed for normal use. Other architectures and operating systems are not verified targets.
+### Windows x64
 
-Extract to a fresh, local, user-owned directory. Verify the distribution SHA-256 against the separately published digest before extraction; then check its internal `SHA256SUMS`. Do not install over an existing environment or study directory.
+1. Download **ESResearch-1.0.0-rc.3-Windows-x64.zip**. Right-click it and select **Extract All** into a local folder you own.
+2. Open the extracted ESResearch folder and double-click **ESResearch.exe**. Keep the Resources folder beside it.
+3. Wait for the default browser. Indexing fonts can delay the first start. Keep the launch link private.
 
-### macOS
+### Apple Silicon Mac
 
-From the extracted root in Terminal:
+Open **ESResearch-1.0.0-rc.3-macOS-arm64.zip** in Finder. Move **ESResearch.app** to a local folder you own and double-click it. Use macOS 14 or later. The build has a local ad hoc signature only. It has no Developer ID signature or Apple notarization.
 
-```sh
-shasum -a 256 -c SHA256SUMS
-uv python find --offline 3.13.5
-zsh prototype/setup.command
-zsh prototype/verify.command
-zsh prototype/launch.command
-```
-
-Stop if any step fails. Invoking the scripts through `zsh` also works when an extraction utility has discarded executable permissions.
-
-### Windows
-
-From the extracted root in a standard-user PowerShell session:
-
-```powershell
-uv python find --offline 3.13.5
-.\prototype\setup.cmd
-.\prototype\verify.cmd
-.\prototype\launch.cmd
-```
-
-Check `$LASTEXITCODE` after each step and stop on failure. The security-test fixtures require permission to create symbolic links; Developer Mode may be needed for **verification**, not normal use. Do not bypass failed security tests or run the workbench elevated as a workaround. See [OFFLINE_SETUP.md](OFFLINE_SETUP.md) for prepared-wheel installation and platform-specific manifest checks. A normal connected installation downloads locked wheels; prepared offline installation needs the matching verified inventory in advance.
+The Windows executable has no publisher signature. If your system blocks either package, leave security protections enabled and ask your IT administrator. See the [desktop addendum](docs/DESKTOP_RC3.md) for data locations and troubleshooting. For a **source** installation use [OFFLINE_SETUP.md](OFFLINE_SETUP.md) and the [Windows verification checklist](WINDOWS_OWNER_CHECKLIST.md).
 
 ### First study
 
@@ -73,9 +55,11 @@ Check `$LASTEXITCODE` after each step and stop on failure. The security-test fix
 2. Read the assumptions, units, applicability warnings and **Method & Literature** entries.
 3. Explore a G-Series workflow, generate an S1 synthetic morphology, or run an independent S4 transport example.
 4. Export a result and its reproducibility manifest explicitly. Retain the inputs, version, units and warnings.
-5. Use **End session** to shut down the local service.
+5. Finish downloads and close the last workbench tab. The service exits automatically. **End session** stops all tabs in that session immediately.
 
 ## Documentation
+
+- [RC3 user manual addendum](docs/DESKTOP_RC3.md) supersedes the RC2 setup and shutdown instructions.
 
 - [Scientific Reference Manual](docs/ESResearch_Scientific_Reference.pdf) — governing equations, assumptions, discretization, model and method reference, numerical evidence.
 - [User Manual](docs/ESResearch_User_Manual.pdf) — platform setup, guided studies, exports and troubleshooting.
@@ -85,7 +69,7 @@ Check `$LASTEXITCODE` after each step and stop on failure. The security-test fix
 
 ## Reproducibility and evidence
 
-The RC2 baseline recorded 849 automated tests (176 core and 673 application) on each reference platform, including prepared physically disconnected installation runs, eight canonical scientific digests, 13 G1 and four G2 local replays, and cross-platform numerical tolerance checks. These are software and numerical verification results, not independent laboratory validation. The Windows disconnected supplementary run was elevated; its connected run used ordinary privileges. These results apply to the frozen RC2 runtime. This documentation/licensing overlay has been checked for byte identity of runtime files, but not rerun on native hosts.
+The RC2 baseline recorded 849 automated tests (176 core and 673 application) on each reference platform, including prepared physically disconnected installation runs, eight canonical scientific digests, 13 G1 and four G2 local replays, and cross-platform numerical tolerance checks. These are software and numerical verification results, not independent laboratory validation. The Windows disconnected supplementary run was elevated; its connected run used ordinary privileges. These results apply to the frozen RC2 runtime. See the separate [RC3 verification record](docs/VERIFICATION.md) and the release checksums for this build.
 
 ## Local data and safety
 
