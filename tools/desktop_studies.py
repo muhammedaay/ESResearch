@@ -43,8 +43,13 @@ def suite(browser, cmd, home):
         svg = download("Download SVG")
         z = zipfile.ZipFile(io.BytesIO(download("Download export ZIP")))
         assert pdf.startswith(b"%PDF") and ElementTree.fromstring(svg).tag.endswith("svg")
-        assert z.testzip() is None and z.read("figure.pdf")==pdf and z.read("figure.svg")==svg
-        manifest = z.read("manifest.json")
+        folder = next((home / "Figures").iterdir())
+        assert sorted(z.namelist()) == sorted(folder.name + "/" + n for n in ("figure.pdf","figure.svg","manifest.json"))
+        assert z.testzip() is None
+        assert z.read(folder.name+"/figure.pdf") == pdf == (folder/"figure.pdf").read_bytes()
+        assert z.read(folder.name+"/figure.svg") == svg == (folder/"figure.svg").read_bytes()
+        manifest = z.read(folder.name+"/manifest.json")
+        assert manifest == (folder/"manifest.json").read_bytes()
         assert json.loads(manifest)
         print("PDF, SVG and manifest archive integrity",len(pdf),len(svg),hashlib.sha256(manifest).hexdigest())
         click("G-Series")

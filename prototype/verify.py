@@ -144,6 +144,11 @@ def main():
             p = subprocess.run(args, stdout=out, stderr=subprocess.STDOUT)
         print(name, "exit", p.returncode, flush=True)
         if p.returncode:
+            if os.environ.get("GITHUB_ACTIONS") == "true":
+                # CI uses only synthetic fixtures. Keep capability URLs out of logs.
+                import re
+                log = (ev / (name + ".log")).read_text("utf8", errors="replace")
+                print(re.sub(r"[A-Za-z0-9_-]{42,}|http://127\.0\.0\.1:\d+/[^ ]*", "[redacted]", log[-4800:]))
             raise SystemExit(p.returncode)
 
     py = sys.executable
